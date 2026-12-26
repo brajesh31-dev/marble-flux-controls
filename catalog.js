@@ -83,5 +83,8 @@ export const ITEMS=[
 {"slug": "marble-line-spacing", "tag": "marble-line-spacing", "title": "Line Spacing", "description": "The measuring rails and text rhythm follow the actual numeric CSS line-height."},
 {"slug": "marble-rotation-plate", "tag": "marble-rotation-plate", "title": "Rotation Plate", "description": "An engraved glass plate rotates by the actual selected degree value."},
 {"slug": "marble-magnification-ring", "tag": "marble-magnification-ring", "title": "Magnification Ring", "description": "The optical ring compares the original target with a real magnified specimen."},
-{"slug": "marble-pan-carriage", "tag": "marble-pan-carriage", "title": "Pan Carriage", "description": "Drag the illustrated scene under its glass aperture or set exact horizontal and vertical offsets."}
+{"slug": "marble-pan-carriage", "tag": "marble-pan-carriage", "title": "Pan Carriage", "description": "Drag the illustrated scene under its glass aperture or set exact horizontal and vertical offsets."},
+{"slug": "marble-crop-jaws", "tag": "marble-crop-jaws", "title": "Crop Jaws", "description": "Two bounded jaws clip the actual original landscape to the selected horizontal interval."},
+{"slug": "marble-precision-decimal", "tag": "marble-precision-decimal", "title": "Precision Decimal", "description": "The mechanical drums display integer-backed hundredths without accumulated floating-point errors."},
+{"slug": "marble-pressure-preference", "tag": "marble-pressure-preference", "title": "Pressure Preference", "description": "The glass press follows the selected local normalized pressure preference, not a sensor reading."}
 ];
