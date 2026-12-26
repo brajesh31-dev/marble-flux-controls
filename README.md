@@ -5,7 +5,7 @@
 - [Installation](docs/INSTALL.md) · [API](docs/API.md) · [Individual commands](docs/COMMANDS.md) · [Motion design](docs/CHOREOGRAPHY.md) · [Accessibility](docs/ACCESSIBILITY.md) · [Architecture](docs/ARCHITECTURE.md) · [Testing](docs/TESTING.md)
 
 ## Catalog
-135 of 217 planned controls. This number describes the source catalog, not release status.
+138 of 217 planned controls. This number describes the source catalog, not release status.
 
 | No. | Control | Function |
 |---:|---|---|
@@ -144,6 +144,9 @@
 | 133 | [Calendar Step](demo.html?control=marble-calendar-step) | Move one actual civil date at a time, including leap-day and year transitions. |
 | 134 | [Elapsed Display](demo.html?control=marble-elapsed-display) | Glass odometer drums display an actual host-supplied elapsed seconds value. |
 | 135 | [Deadline Marker](demo.html?control=marble-deadline-marker) | The glass marker represents the true signed day difference from a supplied reference date. |
+| 136 | [Transfer Progress](demo.html?control=marble-transfer-progress) | Host-supplied bytes control a real determinate or indeterminate progress display. |
+| 137 | [Completion Tally](demo.html?control=marble-completion-tally) | Actual bounded completion count fills glass sockets with add/undo/reset. |
+| 138 | [Compare Lens](demo.html?control=marble-compare-lens) | Two original illustrated views reveal the actual percentage selected with a native comparison slider. |
 
 ## Use in any website
 Download a single module, load it with `type="module"`, and use its custom element inside your real form. MIT · Brajesh Kumar.
