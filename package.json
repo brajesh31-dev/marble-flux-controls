@@ -198,7 +198,11 @@
     "./marble-range-reset": "./controls/marble-range-reset.js",
     "./marble-focus-return": "./controls/marble-focus-return.js",
     "./marble-drag-reorder": "./controls/marble-drag-reorder.js",
-    "./marble-keyboard-reorder": "./controls/marble-keyboard-reorder.js"
+    "./marble-keyboard-reorder": "./controls/marble-keyboard-reorder.js",
+    "./marble-chip-shift": "./controls/marble-chip-shift.js",
+    "./marble-item-swap": "./controls/marble-item-swap.js",
+    "./marble-slot-allocation": "./controls/marble-slot-allocation.js",
+    "./marble-capacity-counter": "./controls/marble-capacity-counter.js"
   },
   "files": [
     "controls",
