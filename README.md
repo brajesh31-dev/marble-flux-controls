@@ -5,7 +5,7 @@
 - [Installation](docs/INSTALL.md) · [API](docs/API.md) · [Individual commands](docs/COMMANDS.md) · [Motion design](docs/CHOREOGRAPHY.md) · [Accessibility](docs/ACCESSIBILITY.md) · [Architecture](docs/ARCHITECTURE.md) · [Testing](docs/TESTING.md)
 
 ## Catalog
-96 of 217 planned controls. This number describes the source catalog, not release status.
+99 of 217 planned controls. This number describes the source catalog, not release status.
 
 | No. | Control | Function |
 |---:|---|---|
@@ -105,6 +105,9 @@
 | 94 | [Drop Menu](demo.html?control=marble-drop-menu) | A glass latch opens an actual keyboard-operable single-choice menu. |
 | 95 | [Context Funnel](demo.html?control=marble-context-funnel) | A category selection filters actual host-supplied records and reveals matching glass beads. |
 | 96 | [Tooltip Shutter](demo.html?control=marble-tooltip-shutter) | A real accessible tooltip opens with focus or hover and dismisses with Escape or tap. |
+| 97 | [Breadcrumb Path](demo.html?control=marble-breadcrumb-path) | Glass markers highlight the actual selected navigable fragment path. |
+| 98 | [Page Wheel](demo.html?control=marble-page-wheel) | The glass wheel rotates to the real bounded page number. |
+| 99 | [Mobile Nav Gate](demo.html?control=marble-mobile-nav-gate) | A mechanical gate opens actual fragment links with native keyboard dismissal. |
 
 ## Use in any website
 Download a single module, load it with `type="module"`, and use its custom element inside your real form. MIT · Brajesh Kumar.
