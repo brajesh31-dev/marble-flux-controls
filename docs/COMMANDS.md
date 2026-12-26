@@ -19,3 +19,6 @@ Umbrella: `npm install @brajesh31-dev/marble-flux-controls`.
 | Pendulum Balance | `npm install @brajesh31-dev/marble-pendulum-balance` | `<marble-pendulum-balance>` |
 | Split Track | `npm install @brajesh31-dev/marble-split-track` | `<marble-split-track>` |
 | Disc Token Choice | `npm install @brajesh31-dev/marble-disc-token-choice` | `<marble-disc-token-choice>` |
+| Loop Reticle | `npm install @brajesh31-dev/marble-loop-reticle` | `<marble-loop-reticle>` |
+| Stop Gate | `npm install @brajesh31-dev/marble-stop-gate` | `<marble-stop-gate>` |
+| Magnetic Undo | `npm install @brajesh31-dev/marble-magnetic-undo` | `<marble-magnetic-undo>` |
