@@ -58,7 +58,10 @@ const tests={
 'marble-icon-selector':async(c)=>{await c.getByRole('radio',{name:'star'}).check();assert.equal(await c.evaluate(e=>e.glyph),'☆');await c.getByRole('radio',{name:'circle'}).check();assert.equal(await c.evaluate(e=>e.glyph),'○')},
 'marble-badge-picker':async(c)=>{await c.getByRole('radio',{name:'Featured'}).check();assert.equal(await c.evaluate(e=>e.value),'featured');assert.equal(await c.locator('.stamp').textContent(),'✦');await c.getByRole('radio',{name:'New'}).check();assert.equal(await c.evaluate(e=>e.value),'new')},
 'marble-avatar-lens':async(c)=>{await c.getByRole('radio',{name:'reef'}).check();assert.equal(await c.evaluate(e=>e.value),'reef');assert.equal(await c.locator('.lens rect').getAttribute('fill'),'#8ecbbd');await c.getByRole('radio',{name:'orbit'}).check();assert.equal(await c.evaluate(e=>e.value),'orbit')},
-'marble-tag-tray':async(c)=>{await c.getByRole('checkbox',{name:'review'}).check();assert.deepEqual(await c.evaluate(e=>e.selected),['draft','review']);await c.getByRole('checkbox',{name:'draft'}).uncheck();assert.deepEqual(await c.evaluate(e=>e.selected),['review']);assert.equal(await c.locator('.well[data-active]').count(),1)}
+'marble-tag-tray':async(c)=>{await c.getByRole('checkbox',{name:'review'}).check();assert.deepEqual(await c.evaluate(e=>e.selected),['draft','review']);await c.getByRole('checkbox',{name:'draft'}).uncheck();assert.deepEqual(await c.evaluate(e=>e.selected),['review']);assert.equal(await c.locator('.well[data-active]').count(),1)},
+'marble-weekday-rail':async(c)=>{await c.getByRole('checkbox',{name:'Tue'}).check();assert.deepEqual(await c.evaluate(e=>e.weekdays),['Mon','Tue','Wed','Fri']);await c.getByRole('checkbox',{name:'Mon'}).uncheck();assert.deepEqual(await c.evaluate(e=>e.weekdays),['Tue','Wed','Fri'])},
+'marble-size-ring':async(c)=>{await c.getByRole('radio',{name:'64 pixels'}).check();assert.equal(await c.evaluate(e=>e.value),64);assert.equal(await c.locator('.orb').evaluate(e=>e.style.getPropertyValue('--diameter')),'64px');await c.getByRole('radio',{name:'16 pixels'}).check();assert.equal(await c.evaluate(e=>e.value),16)},
+'marble-aspect-frame':async(c)=>{await c.getByRole('radio',{name:'16:9'}).check();assert.equal(await c.evaluate(e=>e.ratio),16/9);await c.getByRole('radio',{name:'9:16'}).check();assert.equal(await c.evaluate(e=>e.ratio),9/16)}
 
 
 };
