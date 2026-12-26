@@ -118,3 +118,6 @@ Umbrella: `npm install @brajesh31-dev/marble-flux-controls`.
 | Section Compass | `npm install @brajesh31-dev/marble-section-compass` | `<marble-section-compass>` |
 | Page Dial | `npm install @brajesh31-dev/marble-page-dial` | `<marble-page-dial>` |
 | Step Trail | `npm install @brajesh31-dev/marble-step-trail` | `<marble-step-trail>` |
+| Carousel Rail | `npm install @brajesh31-dev/marble-carousel-rail` | `<marble-carousel-rail>` |
+| Pager Gauge | `npm install @brajesh31-dev/marble-pager-gauge` | `<marble-pager-gauge>` |
+| Filter Clear | `npm install @brajesh31-dev/marble-filter-clear` | `<marble-filter-clear>` |
