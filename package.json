@@ -96,7 +96,10 @@
     "./marble-pan-carriage": "./controls/marble-pan-carriage.js",
     "./marble-crop-jaws": "./controls/marble-crop-jaws.js",
     "./marble-precision-decimal": "./controls/marble-precision-decimal.js",
-    "./marble-pressure-preference": "./controls/marble-pressure-preference.js"
+    "./marble-pressure-preference": "./controls/marble-pressure-preference.js",
+    "./marble-relative-gain": "./controls/marble-relative-gain.js",
+    "./marble-signed-offset": "./controls/marble-signed-offset.js",
+    "./marble-unit-range": "./controls/marble-unit-range.js"
   },
   "files": [
     "controls",
