@@ -5,7 +5,7 @@
 - [Installation](docs/INSTALL.md) · [API](docs/API.md) · [Individual commands](docs/COMMANDS.md) · [Motion design](docs/CHOREOGRAPHY.md) · [Accessibility](docs/ACCESSIBILITY.md) · [Architecture](docs/ARCHITECTURE.md) · [Testing](docs/TESTING.md)
 
 ## Catalog
-24 of 217 planned controls. This number describes the source catalog, not release status.
+27 of 217 planned controls. This number describes the source catalog, not release status.
 
 | No. | Control | Function |
 |---:|---|---|
@@ -33,6 +33,9 @@
 | 22 | [Bookmark Bead](demo.html?control=marble-bookmark-bead) | The glass bookmark token docks precisely on a genuine native bookmark state. |
 | 23 | [Mute Clutch](demo.html?control=marble-mute-clutch) | The clutch separates on real mute preference, optionally controlling a caller-supplied media element. |
 | 24 | [Lock Cam](demo.html?control=marble-lock-cam) | A glass cam rotates and shackle seats to reflect actual local lock preference. |
+| 25 | [Pin Socket](demo.html?control=marble-pin-socket) | A glass-headed pin seats into its socket following genuine native pinned state. |
+| 26 | [Retry Bearing](demo.html?control=marble-retry-bearing) | A bearing rotates only during a real caller-supplied asynchronous operation, reporting the actual outcome. |
+| 27 | [Refresh Turbine](demo.html?control=marble-refresh-turbine) | A glass turbine turns with actual refresh request events and activation count. |
 
 ## Use in any website
 Download a single module, load it with `type="module"`, and use its custom element inside your real form. MIT · Brajesh Kumar.
