@@ -5,7 +5,7 @@
 - [Installation](docs/INSTALL.md) · [API](docs/API.md) · [Individual commands](docs/COMMANDS.md) · [Motion design](docs/CHOREOGRAPHY.md) · [Accessibility](docs/ACCESSIBILITY.md) · [Architecture](docs/ARCHITECTURE.md) · [Testing](docs/TESTING.md)
 
 ## Catalog
-162 of 217 planned controls. This number describes the source catalog, not release status.
+165 of 217 planned controls. This number describes the source catalog, not release status.
 
 | No. | Control | Function |
 |---:|---|---|
@@ -171,6 +171,9 @@
 | 160 | [Password Iris](demo.html?control=marble-password-iris) | A glass iris opens and closes actual password visibility; the demo hides submitted text. |
 | 161 | [Copy Value](demo.html?control=marble-copy-value) | A glass stack seats when an explicit local clipboard write actually succeeds. |
 | 162 | [Input Clear](demo.html?control=marble-input-clear) | The glass bead moves when actual input is cleared, then restores the preceding value on undo. |
+| 163 | [Email Seal](demo.html?control=marble-email-seal) | A real email-format result seats the glass seal; it does not verify address ownership. |
+| 164 | [URL Bridge](demo.html?control=marble-url-bridge) | Two glass bridge spans connect when the supplied HTTP(S) address has valid syntax. |
+| 165 | [Number Entry](demo.html?control=marble-number-entry) | A native integer field moves a glass bead within real bounds and reports invalid input. |
 
 ## Use in any website
 Download a single module, load it with `type="module"`, and use its custom element inside your real form. MIT · Brajesh Kumar.
