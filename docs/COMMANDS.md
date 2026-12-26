@@ -142,3 +142,6 @@ Umbrella: `npm install @brajesh31-dev/marble-flux-controls`.
 | Schedule Preference | `npm install @brajesh31-dev/marble-schedule-preference` | `<marble-schedule-preference>` |
 | Recurrence Disc | `npm install @brajesh31-dev/marble-recurrence-disc` | `<marble-recurrence-disc>` |
 | Repeat Days | `npm install @brajesh31-dev/marble-repeat-days` | `<marble-repeat-days>` |
+| Calendar Step | `npm install @brajesh31-dev/marble-calendar-step` | `<marble-calendar-step>` |
+| Elapsed Display | `npm install @brajesh31-dev/marble-elapsed-display` | `<marble-elapsed-display>` |
+| Deadline Marker | `npm install @brajesh31-dev/marble-deadline-marker` | `<marble-deadline-marker>` |
