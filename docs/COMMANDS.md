@@ -22,3 +22,6 @@ Umbrella: `npm install @brajesh31-dev/marble-flux-controls`.
 | Loop Reticle | `npm install @brajesh31-dev/marble-loop-reticle` | `<marble-loop-reticle>` |
 | Stop Gate | `npm install @brajesh31-dev/marble-stop-gate` | `<marble-stop-gate>` |
 | Magnetic Undo | `npm install @brajesh31-dev/marble-magnetic-undo` | `<marble-magnetic-undo>` |
+| Return Orbit | `npm install @brajesh31-dev/marble-return-orbit` | `<marble-return-orbit>` |
+| Snap Confirm | `npm install @brajesh31-dev/marble-snap-confirm` | `<marble-snap-confirm>` |
+| Cancel Chute | `npm install @brajesh31-dev/marble-cancel-chute` | `<marble-cancel-chute>` |
