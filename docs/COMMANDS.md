@@ -28,3 +28,6 @@ Umbrella: `npm install @brajesh31-dev/marble-flux-controls`.
 | Push Release | `npm install @brajesh31-dev/marble-push-release` | `<marble-push-release>` |
 | Twin Tap | `npm install @brajesh31-dev/marble-twin-tap` | `<marble-twin-tap>` |
 | Repeat Press | `npm install @brajesh31-dev/marble-repeat-press` | `<marble-repeat-press>` |
+| Focus Shutter | `npm install @brajesh31-dev/marble-focus-shutter` | `<marble-focus-shutter>` |
+| Reveal Window | `npm install @brajesh31-dev/marble-reveal-window` | `<marble-reveal-window>` |
+| Hide Lens | `npm install @brajesh31-dev/marble-hide-lens` | `<marble-hide-lens>` |
