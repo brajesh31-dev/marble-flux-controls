@@ -155,5 +155,8 @@ export const ITEMS=[
 {"slug": "marble-text-case", "tag": "marble-text-case", "title": "Text Case", "description": "A glass type roller reversibly changes real CSS text case."},
 {"slug": "marble-bold-latch", "tag": "marble-bold-latch", "title": "Bold Latch", "description": "A glass platen engages a real bold font weight and releases on reversal."},
 {"slug": "marble-underline-rail", "tag": "marble-underline-rail", "title": "Underline Rail", "description": "A bead rolls along its rail as real text decoration is enabled or disabled."},
-{"slug": "marble-font-weight", "tag": "marble-font-weight", "title": "Font Weight", "description": "A pair of glass dies compress according to actual CSS font weight."}
+{"slug": "marble-font-weight", "tag": "marble-font-weight", "title": "Font Weight", "description": "A pair of glass dies compress according to actual CSS font weight."},
+{"slug": "marble-letter-tracking", "tag": "marble-letter-tracking", "title": "Letter Tracking", "description": "Glass calipers indicate actual CSS letter spacing in half-pixel increments."},
+{"slug": "marble-wrap-preference", "tag": "marble-wrap-preference", "title": "Wrap Preference", "description": "A moving glass roller toggles actual text wrapping without deleting content."},
+{"slug": "marble-character-counter", "tag": "marble-character-counter", "title": "Character Counter", "description": "A glass fill rail counts real Unicode code points and reports over-limit input."}
 ];
