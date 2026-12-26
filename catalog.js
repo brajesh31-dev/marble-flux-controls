@@ -80,5 +80,8 @@ export const ITEMS=[
 {"slug": "marble-gap-caliper", "tag": "marble-gap-caliper", "title": "Gap Caliper", "description": "Two glass jaws move apart by the actual chosen pixel gap."},
 {"slug": "marble-radius-cam", "tag": "marble-radius-cam", "title": "Radius Cam", "description": "A calibrated glass die changes its actual CSS corner radius in pixels."},
 {"slug": "marble-text-scale", "tag": "marble-text-scale", "title": "Text Scale", "description": "The specimen displays its actual selected pixel font size."},
-{"slug": "marble-line-spacing", "tag": "marble-line-spacing", "title": "Line Spacing", "description": "The measuring rails and text rhythm follow the actual numeric CSS line-height."}
+{"slug": "marble-line-spacing", "tag": "marble-line-spacing", "title": "Line Spacing", "description": "The measuring rails and text rhythm follow the actual numeric CSS line-height."},
+{"slug": "marble-rotation-plate", "tag": "marble-rotation-plate", "title": "Rotation Plate", "description": "An engraved glass plate rotates by the actual selected degree value."},
+{"slug": "marble-magnification-ring", "tag": "marble-magnification-ring", "title": "Magnification Ring", "description": "The optical ring compares the original target with a real magnified specimen."},
+{"slug": "marble-pan-carriage", "tag": "marble-pan-carriage", "title": "Pan Carriage", "description": "Drag the illustrated scene under its glass aperture or set exact horizontal and vertical offsets."}
 ];
