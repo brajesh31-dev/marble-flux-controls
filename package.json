@@ -78,7 +78,10 @@
     "./marble-coordinate-grid": "./controls/marble-coordinate-grid.js",
     "./marble-distance-counter": "./controls/marble-distance-counter.js",
     "./marble-quantity-cylinder": "./controls/marble-quantity-cylinder.js",
-    "./marble-volume-resonator": "./controls/marble-volume-resonator.js"
+    "./marble-volume-resonator": "./controls/marble-volume-resonator.js",
+    "./marble-speed-scale": "./controls/marble-speed-scale.js",
+    "./marble-temperature-column": "./controls/marble-temperature-column.js",
+    "./marble-percent-tube": "./controls/marble-percent-tube.js"
   },
   "files": [
     "controls",
