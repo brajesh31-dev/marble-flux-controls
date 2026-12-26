@@ -152,5 +152,8 @@ export const ITEMS=[
 {"slug": "marble-layer-clutch", "tag": "marble-layer-clutch", "title": "Layer Clutch", "description": "A translucent optical layer separates or returns with a real visibility switch."},
 {"slug": "marble-focus-depth", "tag": "marble-focus-depth", "title": "Focus Depth", "description": "An optical reticle selects a real clear focal plane while other glass beads blur."},
 {"slug": "marble-text-alignment", "tag": "marble-text-alignment", "title": "Text Alignment", "description": "A moving registration bead marks the actual alignment of supplied text."},
-{"slug": "marble-text-case", "tag": "marble-text-case", "title": "Text Case", "description": "A glass type roller reversibly changes real CSS text case."}
+{"slug": "marble-text-case", "tag": "marble-text-case", "title": "Text Case", "description": "A glass type roller reversibly changes real CSS text case."},
+{"slug": "marble-bold-latch", "tag": "marble-bold-latch", "title": "Bold Latch", "description": "A glass platen engages a real bold font weight and releases on reversal."},
+{"slug": "marble-underline-rail", "tag": "marble-underline-rail", "title": "Underline Rail", "description": "A bead rolls along its rail as real text decoration is enabled or disabled."},
+{"slug": "marble-font-weight", "tag": "marble-font-weight", "title": "Font Weight", "description": "A pair of glass dies compress according to actual CSS font weight."}
 ];
