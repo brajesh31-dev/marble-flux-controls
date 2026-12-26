@@ -44,5 +44,8 @@ export const ITEMS=[
 {"slug": "marble-typeface-sample", "tag": "marble-typeface-sample", "title": "Typeface Sample", "description": "A glass magnifier travels across text as its actual system typeface changes."},
 {"slug": "marble-locale-ring", "tag": "marble-locale-ring", "title": "Locale Ring", "description": "Real Intl number and date formatting follows the selected native locale."},
 {"slug": "marble-currency-formatter", "tag": "marble-currency-formatter", "title": "Currency Formatter", "description": "A glass coin changes with real currency formatting, never exchange-rate conversion."},
-{"slug": "marble-unit-converter", "tag": "marble-unit-converter", "title": "Unit Converter", "description": "A glass ruler changes scale as the true canonical length converts across units."}
+{"slug": "marble-unit-converter", "tag": "marble-unit-converter", "title": "Unit Converter", "description": "A glass ruler changes scale as the true canonical length converts across units."},
+{"slug": "marble-priority-weight", "tag": "marble-priority-weight", "title": "Priority Weight", "description": "A weighted glass rocker reflects native low, normal and high priority."},
+{"slug": "marble-status-socket", "tag": "marble-status-socket", "title": "Status Socket", "description": "A glass contact seats into the chosen status socket."},
+{"slug": "marble-icon-selector", "tag": "marble-icon-selector", "title": "Icon Selector", "description": "The selected glyph is etched onto an optical bead that rotates between choices."}
 ];
