@@ -49,3 +49,6 @@ Umbrella: `npm install @brajesh31-dev/marble-flux-controls`.
 | Select All Tray | `npm install @brajesh31-dev/marble-select-all-tray` | `<marble-select-all-tray>` |
 | Mixed State Clutch | `npm install @brajesh31-dev/marble-mixed-state-clutch` | `<marble-mixed-state-clutch>` |
 | Token Radio | `npm install @brajesh31-dev/marble-token-radio` | `<marble-token-radio>` |
+| Color Lens Choice | `npm install @brajesh31-dev/marble-color-lens-choice` | `<marble-color-lens-choice>` |
+| Theme Disc | `npm install @brajesh31-dev/marble-theme-disc` | `<marble-theme-disc>` |
+| Typeface Sample | `npm install @brajesh31-dev/marble-typeface-sample` | `<marble-typeface-sample>` |
