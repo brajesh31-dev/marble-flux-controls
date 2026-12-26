@@ -181,3 +181,6 @@ Umbrella: `npm install @brajesh31-dev/marble-flux-controls`.
 | Validation Seal | `npm install @brajesh31-dev/marble-validation-seal` | `<marble-validation-seal>` |
 | Reference Code | `npm install @brajesh31-dev/marble-reference-code` | `<marble-reference-code>` |
 | Text Area | `npm install @brajesh31-dev/marble-text-area` | `<marble-text-area>` |
+| Tag Entry | `npm install @brajesh31-dev/marble-tag-entry` | `<marble-tag-entry>` |
+| File Intake | `npm install @brajesh31-dev/marble-file-intake` | `<marble-file-intake>` |
+| File Remove | `npm install @brajesh31-dev/marble-file-remove` | `<marble-file-remove>` |
