@@ -14,5 +14,8 @@ export const ITEMS=[
 {"slug": "marble-magnetic-undo", "tag": "marble-magnetic-undo", "title": "Magnetic Undo", "description": "A glass bead returns to a genuinely preserved previous local value."},
 {"slug": "marble-return-orbit", "tag": "marble-return-orbit", "title": "Return Orbit", "description": "A glass bead follows actual back and redo through supplied local history."},
 {"slug": "marble-snap-confirm", "tag": "marble-snap-confirm", "title": "Snap Confirm", "description": "Two glass halves seat into one sphere on real local confirmation and reverse on revocation."},
-{"slug": "marble-cancel-chute", "tag": "marble-cancel-chute", "title": "Cancel Chute", "description": "The glass ball follows actual cancellation and restoration of a local pending action."}
+{"slug": "marble-cancel-chute", "tag": "marble-cancel-chute", "title": "Cancel Chute", "description": "The glass ball follows actual cancellation and restoration of a local pending action."},
+{"slug": "marble-push-release", "tag": "marble-push-release", "title": "Push Release", "description": "A glass plunger compresses only while a genuine momentary input is pressed."},
+{"slug": "marble-twin-tap", "tag": "marble-twin-tap", "title": "Twin Tap", "description": "The bead travels through two detents only on real successive native taps within 1.2 seconds."},
+{"slug": "marble-repeat-press", "tag": "marble-repeat-press", "title": "Repeat Press", "description": "An actual bounded count fills a marble tray while a press is held, then stops upon release."}
 ];
