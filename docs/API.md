@@ -89,3 +89,45 @@ Native form serialization uses strings; property getters may return numbers, arr
   });
 </script>
 ```
+
+## Extended measurement and geometry (61–90)
+
+| Control | Form value and additional interface |
+|---|---|
+| Lightness Iris | 0–100 percent; `color` HSL string |
+| Opacity Lens | Exact 0–1 alpha, serialized in hundredths |
+| Contrast Gauge | Comma-separated text/background hex colors; `ratio`, `passesNormalText` |
+| Optical Zoom | 100–300 percent, `zoom` multiplier |
+| Angle Detent | 0,45,…315 degrees; assignment wraps to nearest detent |
+| Coordinate Grid | x,y from 0–4; `coordinates` |
+| Distance Counter | Integer meters, 100-meter steps; `kilometers` |
+| Quantity Cylinder | Integer 0–12 |
+| Volume Resonator | 0–1 volume; optional host `media` property; never plays audio |
+| Speed Scale | 0–160 km/h in 5-unit steps; `mph` |
+| Temperature Column | -20…60°C; `fahrenheit` |
+| Percent Tube | 0–100; `fraction` |
+| Capacity Split | Left allocation 0–12; `allocation` complementary totals |
+| Threshold Gate | close,open,reading,openFlag; `thresholds`, `reading`, `open`; state retained between the two thresholds |
+| Step Quantizer | raw,step; `raw`, `step`, `quantized` computed without overwriting raw |
+| Frame Nudge | signed x,y pixel offsets -20…20; `offset` |
+| Cell Grid Size | rows,columns 2–8; `dimensions`, `cells` |
+| Gap Caliper | Gap 0–40 px |
+| Radius Cam | Corner radius 0–34 px |
+| Text Scale | Font size 12–36 px |
+| Line Spacing | 1.0–2.0 unitless line-height in tenths |
+| Rotation Plate | Continuous angle 0–359 degrees |
+| Magnification Ring | 1–4× fixed optical multiplier |
+| Pan Carriage | x,y signed pixel offsets -30…30; `offset` |
+| Crop Jaws | left,right percent bounds, minimum 1%; `crop` |
+| Precision Decimal | 0.00–9.99 exact hundredths, integer-backed |
+| Pressure Preference | light / medium / firm; normalized `preference` (not a force sensor) |
+| Relative Gain | -12…12 dB; `gain = 10^(dB/20)` |
+| Signed Offset | -60…60 px |
+| Unit Range | lower,upper,unit; canonical centimeter `bounds`, display `converted` |
+
+### Navigation and disclosure
+- Accordion Pivot: one of `details`, `specifications`, `care`, or `none`; named slots supply actual section content. Arrow keys, Home and End move the heading focus without changing selection.
+- Disclosure Hinge: `open` boolean; native details/summary with `label` slot and default content slot. Escape when open closes and focuses the summary.
+- Drawer Bearing: `open` boolean; default content slot. The local drawer is not a modal; Escape and close return focus to the toggle.
+
+The contrast ratio uses the sRGB relative luminance coefficients and a 4.5:1 AA normal-text threshold. It does not certify an entire interface. The gain display is an arithmetic illustration, not an audio meter. The pressure preference is a setting and never represents a measured physical force.
