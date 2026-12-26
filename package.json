@@ -99,7 +99,10 @@
     "./marble-pressure-preference": "./controls/marble-pressure-preference.js",
     "./marble-relative-gain": "./controls/marble-relative-gain.js",
     "./marble-signed-offset": "./controls/marble-signed-offset.js",
-    "./marble-unit-range": "./controls/marble-unit-range.js"
+    "./marble-unit-range": "./controls/marble-unit-range.js",
+    "./marble-accordion-pivot": "./controls/marble-accordion-pivot.js",
+    "./marble-disclosure-hinge": "./controls/marble-disclosure-hinge.js",
+    "./marble-drawer-bearing": "./controls/marble-drawer-bearing.js"
   },
   "files": [
     "controls",
