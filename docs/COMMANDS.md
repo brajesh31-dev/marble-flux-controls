@@ -121,3 +121,6 @@ Umbrella: `npm install @brajesh31-dev/marble-flux-controls`.
 | Carousel Rail | `npm install @brajesh31-dev/marble-carousel-rail` | `<marble-carousel-rail>` |
 | Pager Gauge | `npm install @brajesh31-dev/marble-pager-gauge` | `<marble-pager-gauge>` |
 | Filter Clear | `npm install @brajesh31-dev/marble-filter-clear` | `<marble-filter-clear>` |
+| Horizontal Tab Rail | `npm install @brajesh31-dev/marble-horizontal-tab-rail` | `<marble-horizontal-tab-rail>` |
+| Vertical Tab Rail | `npm install @brajesh31-dev/marble-vertical-tab-rail` | `<marble-vertical-tab-rail>` |
+| Anchor Lift | `npm install @brajesh31-dev/marble-anchor-lift` | `<marble-anchor-lift>` |
