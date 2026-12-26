@@ -192,7 +192,10 @@
     "./marble-text-download": "./controls/marble-text-download.js",
     "./marble-json-download": "./controls/marble-json-download.js",
     "./marble-csv-download": "./controls/marble-csv-download.js",
-    "./marble-record-choice": "./controls/marble-record-choice.js"
+    "./marble-record-choice": "./controls/marble-record-choice.js",
+    "./marble-row-check": "./controls/marble-row-check.js",
+    "./marble-form-reset": "./controls/marble-form-reset.js",
+    "./marble-range-reset": "./controls/marble-range-reset.js"
   },
   "files": [
     "controls",
