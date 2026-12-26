@@ -131,5 +131,8 @@ export const ITEMS=[
 {"slug": "marble-interval-selector", "tag": "marble-interval-selector", "title": "Interval Selector", "description": "The selected recurring interval computes actual intervals per hour without triggering background work."},
 {"slug": "marble-schedule-preference", "tag": "marble-schedule-preference", "title": "Schedule Preference", "description": "A glass marker highlights an actual selected civil time window preference."},
 {"slug": "marble-recurrence-disc", "tag": "marble-recurrence-disc", "title": "Recurrence Disc", "description": "A glass orbit selects a real daily, weekly or calendar-month recurrence and computes next date."},
-{"slug": "marble-repeat-days", "tag": "marble-repeat-days", "title": "Repeat Days", "description": "An orbital weekday chooser computes the next actual repeat dates after a reference."}
+{"slug": "marble-repeat-days", "tag": "marble-repeat-days", "title": "Repeat Days", "description": "An orbital weekday chooser computes the next actual repeat dates after a reference."},
+{"slug": "marble-calendar-step", "tag": "marble-calendar-step", "title": "Calendar Step", "description": "Move one actual civil date at a time, including leap-day and year transitions."},
+{"slug": "marble-elapsed-display", "tag": "marble-elapsed-display", "title": "Elapsed Display", "description": "Glass odometer drums display an actual host-supplied elapsed seconds value."},
+{"slug": "marble-deadline-marker", "tag": "marble-deadline-marker", "title": "Deadline Marker", "description": "The glass marker represents the true signed day difference from a supplied reference date."}
 ];
