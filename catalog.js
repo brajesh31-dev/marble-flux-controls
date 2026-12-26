@@ -107,5 +107,8 @@ export const ITEMS=[
 {"slug": "marble-skip-focus", "tag": "marble-skip-focus", "title": "Skip Focus", "description": "The glass route represents an actual successful keyboard-focus jump."},
 {"slug": "marble-section-compass", "tag": "marble-section-compass", "title": "Section Compass", "description": "The glass compass points to an actual selected local section link."},
 {"slug": "marble-page-dial", "tag": "marble-page-dial", "title": "Page Dial", "description": "Enter a real page number or use a native slider to move the optical dial."},
-{"slug": "marble-step-trail", "tag": "marble-step-trail", "title": "Step Trail", "description": "The glass trail shows true completed prerequisites and reversible ordered step state."}
+{"slug": "marble-step-trail", "tag": "marble-step-trail", "title": "Step Trail", "description": "The glass trail shows true completed prerequisites and reversible ordered step state."},
+{"slug": "marble-carousel-rail", "tag": "marble-carousel-rail", "title": "Carousel Rail", "description": "Three original illustrated slides move under real bounded carousel navigation."},
+{"slug": "marble-pager-gauge", "tag": "marble-pager-gauge", "title": "Pager Gauge", "description": "Page size determines actual page count and visible record interval."},
+{"slug": "marble-filter-clear", "tag": "marble-filter-clear", "title": "Filter Clear", "description": "Clears true selected facets and restores the exact previous selection on Undo."}
 ];
