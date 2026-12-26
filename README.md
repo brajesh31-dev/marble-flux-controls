@@ -5,7 +5,7 @@
 - [Installation](docs/INSTALL.md) · [API](docs/API.md) · [Individual commands](docs/COMMANDS.md) · [Motion design](docs/CHOREOGRAPHY.md) · [Accessibility](docs/ACCESSIBILITY.md) · [Architecture](docs/ARCHITECTURE.md) · [Testing](docs/TESTING.md)
 
 ## Catalog
-18 of 217 planned controls. This number describes the source catalog, not release status.
+21 of 217 planned controls. This number describes the source catalog, not release status.
 
 | No. | Control | Function |
 |---:|---|---|
@@ -27,6 +27,9 @@
 | 16 | [Push Release](demo.html?control=marble-push-release) | A glass plunger compresses only while a genuine momentary input is pressed. |
 | 17 | [Twin Tap](demo.html?control=marble-twin-tap) | The bead travels through two detents only on real successive native taps within 1.2 seconds. |
 | 18 | [Repeat Press](demo.html?control=marble-repeat-press) | An actual bounded count fills a marble tray while a press is held, then stops upon release. |
+| 19 | [Focus Shutter](demo.html?control=marble-focus-shutter) | A glass shutter hides or returns actual secondary slotted content with the native focus preference. |
+| 20 | [Reveal Window](demo.html?control=marble-reveal-window) | Glass-ball shutters expose genuine supplied disclosure content and reverse on close. |
+| 21 | [Hide Lens](demo.html?control=marble-hide-lens) | An opaque moving lens masks actual supplied text visually, not as encryption. |
 
 ## Use in any website
 Download a single module, load it with `type="module"`, and use its custom element inside your real form. MIT · Brajesh Kumar.
