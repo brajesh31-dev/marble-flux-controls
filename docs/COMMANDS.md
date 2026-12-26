@@ -70,3 +70,6 @@ Umbrella: `npm install @brajesh31-dev/marble-flux-controls`.
 | Two-Axis Tilt Pad | `npm install @brajesh31-dev/marble-two-axis-tilt-pad` | `<marble-two-axis-tilt-pad>` |
 | Hue Refraction | `npm install @brajesh31-dev/marble-hue-refraction` | `<marble-hue-refraction>` |
 | Saturation Depth | `npm install @brajesh31-dev/marble-saturation-depth` | `<marble-saturation-depth>` |
+| Lightness Iris | `npm install @brajesh31-dev/marble-lightness-iris` | `<marble-lightness-iris>` |
+| Opacity Lens | `npm install @brajesh31-dev/marble-opacity-lens` | `<marble-opacity-lens>` |
+| Contrast Gauge | `npm install @brajesh31-dev/marble-contrast-gauge` | `<marble-contrast-gauge>` |
