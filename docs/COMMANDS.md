@@ -223,3 +223,7 @@ Umbrella: `npm install @brajesh31-dev/marble-flux-controls`.
 | Action History | `npm install @brajesh31-dev/marble-action-history` | `<marble-action-history>` |
 | Selection Count | `npm install @brajesh31-dev/marble-selection-count` | `<marble-selection-count>` |
 | Preference Group | `npm install @brajesh31-dev/marble-preference-group` | `<marble-preference-group>` |
+| Snapshot Store | `npm install @brajesh31-dev/marble-snapshot-store` | `<marble-snapshot-store>` |
+| Value Restore | `npm install @brajesh31-dev/marble-value-restore` | `<marble-value-restore>` |
+| Review Summary | `npm install @brajesh31-dev/marble-review-summary` | `<marble-review-summary>` |
+| Final Review | `npm install @brajesh31-dev/marble-final-review` | `<marble-final-review>` |
