@@ -185,5 +185,8 @@ export const ITEMS=[
 {"slug": "marble-record-choice", "tag": "marble-record-choice", "title": "Record Choice", "description": "Glass beads seat beside the actual unique caller-supplied record ID."},
 {"slug": "marble-row-check", "tag": "marble-row-check", "title": "Row Check", "description": "Independent glass beads track actual selected record IDs without duplicates."},
 {"slug": "marble-form-reset", "tag": "marble-form-reset", "title": "Form Reset", "description": "A glass rewind button invokes genuine native reset of its associated form."},
-{"slug": "marble-range-reset", "tag": "marble-range-reset", "title": "Range Reset", "description": "A glass bead returns to its exact caller-supplied reference value."}
+{"slug": "marble-range-reset", "tag": "marble-range-reset", "title": "Range Reset", "description": "A glass bead returns to its exact caller-supplied reference value."},
+{"slug": "marble-focus-return", "tag": "marble-focus-return", "title": "Focus Return", "description": "A glass bead moves with real focus transfer and return, including Escape."},
+{"slug": "marble-drag-reorder", "tag": "marble-drag-reorder", "title": "Drag Reorder", "description": "Move real glass tokens through an ordered list using pointer or keyboard, with bounded reversal."},
+{"slug": "marble-keyboard-reorder", "tag": "marble-keyboard-reorder", "title": "Keyboard Reorder", "description": "Native buttons and Alt-arrow keys reorder actual tasks while preserving focus."}
 ];
