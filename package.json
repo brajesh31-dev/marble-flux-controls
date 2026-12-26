@@ -57,7 +57,10 @@
     "./marble-unit-converter": "./controls/marble-unit-converter.js",
     "./marble-priority-weight": "./controls/marble-priority-weight.js",
     "./marble-status-socket": "./controls/marble-status-socket.js",
-    "./marble-icon-selector": "./controls/marble-icon-selector.js"
+    "./marble-icon-selector": "./controls/marble-icon-selector.js",
+    "./marble-badge-picker": "./controls/marble-badge-picker.js",
+    "./marble-avatar-lens": "./controls/marble-avatar-lens.js",
+    "./marble-tag-tray": "./controls/marble-tag-tray.js"
   },
   "files": [
     "controls",
