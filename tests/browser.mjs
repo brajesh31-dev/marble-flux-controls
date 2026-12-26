@@ -145,7 +145,10 @@ const tests={
 'marble-deadline-marker':async(c)=>{await c.evaluate(e=>e.setAttribute('reference','2026-12-26'));await c.locator('input').fill('2026-12-25');assert.equal(await c.evaluate(e=>e.days),-1);await c.locator('input').fill('2027-01-02');assert.equal(await c.evaluate(e=>e.days),7)},
 'marble-transfer-progress':async(c)=>{await c.evaluate(e=>{e.total=200;e.loaded=150});assert.equal(await c.evaluate(e=>e.percent),75);await c.evaluate(e=>e.total=0);assert.equal(await c.evaluate(e=>e.percent),null);assert.equal(await c.locator('progress').getAttribute('value'),null)},
 'marble-completion-tally':async(c)=>{await c.getByRole('button',{name:'Add',exact:true}).click();assert.equal(await c.evaluate(e=>e.value),1);assert.equal(await c.locator('.well[data-filled]').count(),1);await c.getByRole('button',{name:'Undo',exact:true}).click();assert.equal(await c.evaluate(e=>e.value),0)},
-'marble-compare-lens':async(c)=>{let a=c.getByRole('slider',{name:'Image comparison position'});await a.press('End');assert.equal(await c.evaluate(e=>e.value),100);assert.equal(await c.locator('.view').evaluate(e=>e.style.getPropertyValue('--p')),'100%');await a.press('Home');assert.equal(await c.evaluate(e=>e.value),0)}
+'marble-compare-lens':async(c)=>{let a=c.getByRole('slider',{name:'Image comparison position'});await a.press('End');assert.equal(await c.evaluate(e=>e.value),100);assert.equal(await c.locator('.view').evaluate(e=>e.style.getPropertyValue('--p')),'100%');await a.press('Home');assert.equal(await c.evaluate(e=>e.value),0)},
+'marble-film-scrubber':async(c)=>{let a=c.getByRole('slider',{name:'Film frame'});await a.press('End');assert.equal(await c.evaluate(e=>e.value),59);assert.equal(await c.evaluate(e=>e.seconds),59/30);await a.press('Home');assert.equal(await c.evaluate(e=>e.value),0)},
+'marble-trim-in':async(c)=>{let a=c.getByRole('slider',{name:'Trim in'});await a.press('End');assert.equal(await c.evaluate(e=>e.value),59);assert.equal(await c.evaluate(e=>e.remainingFrames),1);await a.press('Home');assert.equal(await c.evaluate(e=>e.remainingFrames),60)},
+'marble-trim-out':async(c)=>{let a=c.getByRole('slider',{name:'Trim out'});await a.press('Home');assert.equal(await c.evaluate(e=>e.value),13);assert.equal(await c.evaluate(e=>e.remainingFrames),1);await a.press('End');assert.equal(await c.evaluate(e=>e.remainingFrames),48)}
 
 
 };
