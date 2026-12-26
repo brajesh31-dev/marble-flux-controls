@@ -5,7 +5,7 @@
 - [Installation](docs/INSTALL.md) · [API](docs/API.md) · [Individual commands](docs/COMMANDS.md) · [Motion design](docs/CHOREOGRAPHY.md) · [Accessibility](docs/ACCESSIBILITY.md) · [Architecture](docs/ARCHITECTURE.md) · [Testing](docs/TESTING.md)
 
 ## Catalog
-165 of 217 planned controls. This number describes the source catalog, not release status.
+168 of 217 planned controls. This number describes the source catalog, not release status.
 
 | No. | Control | Function |
 |---:|---|---|
@@ -174,6 +174,9 @@
 | 163 | [Email Seal](demo.html?control=marble-email-seal) | A real email-format result seats the glass seal; it does not verify address ownership. |
 | 164 | [URL Bridge](demo.html?control=marble-url-bridge) | Two glass bridge spans connect when the supplied HTTP(S) address has valid syntax. |
 | 165 | [Number Entry](demo.html?control=marble-number-entry) | A native integer field moves a glass bead within real bounds and reports invalid input. |
+| 166 | [Phone Format](demo.html?control=marble-phone-format) | Ten glass sockets fill with actual local numeric digits and display grouped formatting. |
+| 167 | [Inventory Mask](demo.html?control=marble-inventory-mask) | Glass cells show the literal local inventory code and validate the AA-0000 pattern. |
+| 168 | [Required Latch](demo.html?control=marble-required-latch) | A glass lock seats only when a real required local acknowledgement is checked. |
 
 ## Use in any website
 Download a single module, load it with `type="module"`, and use its custom element inside your real form. MIT · Brajesh Kumar.
