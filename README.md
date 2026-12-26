@@ -5,7 +5,7 @@
 - [Installation](docs/INSTALL.md) · [API](docs/API.md) · [Individual commands](docs/COMMANDS.md) · [Motion design](docs/CHOREOGRAPHY.md) · [Accessibility](docs/ACCESSIBILITY.md) · [Architecture](docs/ARCHITECTURE.md) · [Testing](docs/TESTING.md)
 
 ## Catalog
-84 of 217 planned controls. This number describes the source catalog, not release status.
+87 of 217 planned controls. This number describes the source catalog, not release status.
 
 | No. | Control | Function |
 |---:|---|---|
@@ -93,6 +93,9 @@
 | 82 | [Rotation Plate](demo.html?control=marble-rotation-plate) | An engraved glass plate rotates by the actual selected degree value. |
 | 83 | [Magnification Ring](demo.html?control=marble-magnification-ring) | The optical ring compares the original target with a real magnified specimen. |
 | 84 | [Pan Carriage](demo.html?control=marble-pan-carriage) | Drag the illustrated scene under its glass aperture or set exact horizontal and vertical offsets. |
+| 85 | [Crop Jaws](demo.html?control=marble-crop-jaws) | Two bounded jaws clip the actual original landscape to the selected horizontal interval. |
+| 86 | [Precision Decimal](demo.html?control=marble-precision-decimal) | The mechanical drums display integer-backed hundredths without accumulated floating-point errors. |
+| 87 | [Pressure Preference](demo.html?control=marble-pressure-preference) | The glass press follows the selected local normalized pressure preference, not a sensor reading. |
 
 ## Use in any website
 Download a single module, load it with `type="module"`, and use its custom element inside your real form. MIT · Brajesh Kumar.
