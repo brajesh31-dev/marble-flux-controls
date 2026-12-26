@@ -139,3 +139,6 @@ Umbrella: `npm install @brajesh31-dev/marble-flux-controls`.
 | Week Compass | `npm install @brajesh31-dev/marble-week-compass` | `<marble-week-compass>` |
 | Duration Nudge | `npm install @brajesh31-dev/marble-duration-nudge` | `<marble-duration-nudge>` |
 | Interval Selector | `npm install @brajesh31-dev/marble-interval-selector` | `<marble-interval-selector>` |
+| Schedule Preference | `npm install @brajesh31-dev/marble-schedule-preference` | `<marble-schedule-preference>` |
+| Recurrence Disc | `npm install @brajesh31-dev/marble-recurrence-disc` | `<marble-recurrence-disc>` |
+| Repeat Days | `npm install @brajesh31-dev/marble-repeat-days` | `<marble-repeat-days>` |
