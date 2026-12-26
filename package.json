@@ -120,7 +120,10 @@
     "./marble-step-trail": "./controls/marble-step-trail.js",
     "./marble-carousel-rail": "./controls/marble-carousel-rail.js",
     "./marble-pager-gauge": "./controls/marble-pager-gauge.js",
-    "./marble-filter-clear": "./controls/marble-filter-clear.js"
+    "./marble-filter-clear": "./controls/marble-filter-clear.js",
+    "./marble-horizontal-tab-rail": "./controls/marble-horizontal-tab-rail.js",
+    "./marble-vertical-tab-rail": "./controls/marble-vertical-tab-rail.js",
+    "./marble-anchor-lift": "./controls/marble-anchor-lift.js"
   },
   "files": [
     "controls",
