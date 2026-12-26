@@ -18,7 +18,10 @@
     "./marble-rail-stepper": "./controls/marble-rail-stepper.js",
     "./marble-pendulum-balance": "./controls/marble-pendulum-balance.js",
     "./marble-split-track": "./controls/marble-split-track.js",
-    "./marble-disc-token-choice": "./controls/marble-disc-token-choice.js"
+    "./marble-disc-token-choice": "./controls/marble-disc-token-choice.js",
+    "./marble-loop-reticle": "./controls/marble-loop-reticle.js",
+    "./marble-stop-gate": "./controls/marble-stop-gate.js",
+    "./marble-magnetic-undo": "./controls/marble-magnetic-undo.js"
   },
   "files": [
     "controls",
