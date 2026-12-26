@@ -1,0 +1,1 @@
+Marble Flux Controls is a catalog of independent, single-file kinetic glass-marble controls. Each module registers one custom element and contains its own styles and artwork. Each real form value is local and no module requests a remote asset. See docs/API.md, docs/CHOREOGRAPHY.md and docs/INSTALL.md.
