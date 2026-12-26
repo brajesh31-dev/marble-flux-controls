@@ -5,7 +5,7 @@
 - [Installation](docs/INSTALL.md) · [API](docs/API.md) · [Individual commands](docs/COMMANDS.md) · [Motion design](docs/CHOREOGRAPHY.md) · [Accessibility](docs/ACCESSIBILITY.md) · [Architecture](docs/ARCHITECTURE.md) · [Testing](docs/TESTING.md)
 
 ## Catalog
-30 of 217 planned controls. This number describes the source catalog, not release status.
+33 of 217 planned controls. This number describes the source catalog, not release status.
 
 | No. | Control | Function |
 |---:|---|---|
@@ -39,6 +39,9 @@
 | 28 | [Play Freeze](demo.html?control=marble-play-freeze) | A glass orb advances only during actual local monotonic playback, and freezes on pause. |
 | 29 | [Reset Spring](demo.html?control=marble-reset-spring) | An actual accumulated local charge compresses a working spring indicator and releases to zero. |
 | 30 | [Press Momentum](demo.html?control=marble-press-momentum) | Measured hold duration determines the actual 0–100 committed intensity on release. |
+| 31 | [Three-Well Choice](demo.html?control=marble-three-well-choice) | One glass selection bead travels vertically to a real native depth choice. |
+| 32 | [Five-Well Rating](demo.html?control=marble-five-well-rating) | Five original amber wells fill according to actual native integer rating. |
+| 33 | [Half-Step Rating](demo.html?control=marble-half-step-rating) | The optical glass wells fill exactly to the actual native half-step rating. |
 
 ## Use in any website
 Download a single module, load it with `type="module"`, and use its custom element inside your real form. MIT · Brajesh Kumar.
