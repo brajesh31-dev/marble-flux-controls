@@ -67,3 +67,6 @@ Umbrella: `npm install @brajesh31-dev/marble-flux-controls`.
 | Speed Profile | `npm install @brajesh31-dev/marble-speed-profile` | `<marble-speed-profile>` |
 | Intensity Preset | `npm install @brajesh31-dev/marble-intensity-preset` | `<marble-intensity-preset>` |
 | Fine Rail Slider | `npm install @brajesh31-dev/marble-fine-rail-slider` | `<marble-fine-rail-slider>` |
+| Two-Axis Tilt Pad | `npm install @brajesh31-dev/marble-two-axis-tilt-pad` | `<marble-two-axis-tilt-pad>` |
+| Hue Refraction | `npm install @brajesh31-dev/marble-hue-refraction` | `<marble-hue-refraction>` |
+| Saturation Depth | `npm install @brajesh31-dev/marble-saturation-depth` | `<marble-saturation-depth>` |
