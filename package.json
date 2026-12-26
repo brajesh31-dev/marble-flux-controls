@@ -48,7 +48,10 @@
     "./marble-multi-bead-select": "./controls/marble-multi-bead-select.js",
     "./marble-select-all-tray": "./controls/marble-select-all-tray.js",
     "./marble-mixed-state-clutch": "./controls/marble-mixed-state-clutch.js",
-    "./marble-token-radio": "./controls/marble-token-radio.js"
+    "./marble-token-radio": "./controls/marble-token-radio.js",
+    "./marble-color-lens-choice": "./controls/marble-color-lens-choice.js",
+    "./marble-theme-disc": "./controls/marble-theme-disc.js",
+    "./marble-typeface-sample": "./controls/marble-typeface-sample.js"
   },
   "files": [
     "controls",
