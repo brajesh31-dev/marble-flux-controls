@@ -23,5 +23,8 @@ export const ITEMS=[
 {"slug": "marble-hide-lens", "tag": "marble-hide-lens", "title": "Hide Lens", "description": "An opaque moving lens masks actual supplied text visually, not as encryption."},
 {"slug": "marble-bookmark-bead", "tag": "marble-bookmark-bead", "title": "Bookmark Bead", "description": "The glass bookmark token docks precisely on a genuine native bookmark state."},
 {"slug": "marble-mute-clutch", "tag": "marble-mute-clutch", "title": "Mute Clutch", "description": "The clutch separates on real mute preference, optionally controlling a caller-supplied media element."},
-{"slug": "marble-lock-cam", "tag": "marble-lock-cam", "title": "Lock Cam", "description": "A glass cam rotates and shackle seats to reflect actual local lock preference."}
+{"slug": "marble-lock-cam", "tag": "marble-lock-cam", "title": "Lock Cam", "description": "A glass cam rotates and shackle seats to reflect actual local lock preference."},
+{"slug": "marble-pin-socket", "tag": "marble-pin-socket", "title": "Pin Socket", "description": "A glass-headed pin seats into its socket following genuine native pinned state."},
+{"slug": "marble-retry-bearing", "tag": "marble-retry-bearing", "title": "Retry Bearing", "description": "A bearing rotates only during a real caller-supplied asynchronous operation, reporting the actual outcome."},
+{"slug": "marble-refresh-turbine", "tag": "marble-refresh-turbine", "title": "Refresh Turbine", "description": "A glass turbine turns with actual refresh request events and activation count."}
 ];
