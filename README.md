@@ -5,7 +5,7 @@
 - [Installation](docs/INSTALL.md) · [API](docs/API.md) · [Individual commands](docs/COMMANDS.md) · [Motion design](docs/CHOREOGRAPHY.md) · [Accessibility](docs/ACCESSIBILITY.md) · [Architecture](docs/ARCHITECTURE.md) · [Testing](docs/TESTING.md)
 
 ## Catalog
-42 of 217 planned controls. This number describes the source catalog, not release status.
+45 of 217 planned controls. This number describes the source catalog, not release status.
 
 | No. | Control | Function |
 |---:|---|---|
@@ -51,6 +51,9 @@
 | 40 | [Color Lens Choice](demo.html?control=marble-color-lens-choice) | Actual native hex selection refracts the original glass lens with the chosen color. |
 | 41 | [Theme Disc](demo.html?control=marble-theme-disc) | A glass disc and real palette sample follow light, dark or system auto preference. |
 | 42 | [Typeface Sample](demo.html?control=marble-typeface-sample) | A glass magnifier travels across text as its actual system typeface changes. |
+| 43 | [Locale Ring](demo.html?control=marble-locale-ring) | Real Intl number and date formatting follows the selected native locale. |
+| 44 | [Currency Formatter](demo.html?control=marble-currency-formatter) | A glass coin changes with real currency formatting, never exchange-rate conversion. |
+| 45 | [Unit Converter](demo.html?control=marble-unit-converter) | A glass ruler changes scale as the true canonical length converts across units. |
 
 ## Use in any website
 Download a single module, load it with `type="module"`, and use its custom element inside your real form. MIT · Brajesh Kumar.
