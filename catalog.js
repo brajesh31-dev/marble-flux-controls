@@ -11,5 +11,8 @@ export const ITEMS=[
 {"slug": "marble-disc-token-choice", "tag": "marble-disc-token-choice", "title": "Disc Token Choice", "description": "Three original glass discs physically seat as actual token IDs are selected."},
 {"slug": "marble-loop-reticle", "tag": "marble-loop-reticle", "title": "Loop Reticle", "description": "A glass reticle orbits the exact native 0\u2013360\u00b0 angle, with direct pointer and keyboard control."},
 {"slug": "marble-stop-gate", "tag": "marble-stop-gate", "title": "Stop Gate", "description": "A gate closes only when the supplied reading actually exceeds the selected threshold."},
-{"slug": "marble-magnetic-undo", "tag": "marble-magnetic-undo", "title": "Magnetic Undo", "description": "A glass bead returns to a genuinely preserved previous local value."}
+{"slug": "marble-magnetic-undo", "tag": "marble-magnetic-undo", "title": "Magnetic Undo", "description": "A glass bead returns to a genuinely preserved previous local value."},
+{"slug": "marble-return-orbit", "tag": "marble-return-orbit", "title": "Return Orbit", "description": "A glass bead follows actual back and redo through supplied local history."},
+{"slug": "marble-snap-confirm", "tag": "marble-snap-confirm", "title": "Snap Confirm", "description": "Two glass halves seat into one sphere on real local confirmation and reverse on revocation."},
+{"slug": "marble-cancel-chute", "tag": "marble-cancel-chute", "title": "Cancel Chute", "description": "The glass ball follows actual cancellation and restoration of a local pending action."}
 ];
