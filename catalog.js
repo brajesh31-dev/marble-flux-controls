@@ -119,5 +119,8 @@ export const ITEMS=[
 {"slug": "marble-stopwatch-ring", "tag": "marble-stopwatch-ring", "title": "Stopwatch Ring", "description": "A glass marker travels with actual elapsed monotonic time and stops when paused."},
 {"slug": "marble-split-marker", "tag": "marble-split-marker", "title": "Split Marker", "description": "Records actual elapsed split timestamps and interval differences from monotonic time."},
 {"slug": "marble-lap-socket", "tag": "marble-lap-socket", "title": "Lap Socket", "description": "Records and reverses real timed lap intervals with glass sockets."},
-{"slug": "marble-progress-column", "tag": "marble-progress-column", "title": "Progress Column", "description": "The glass column reflects an actual supplied progress value and native progress element."}
+{"slug": "marble-progress-column", "tag": "marble-progress-column", "title": "Progress Column", "description": "The glass column reflects an actual supplied progress value and native progress element."},
+{"slug": "marble-complete-stage", "tag": "marble-complete-stage", "title": "Complete Stage", "description": "The glass socket latches actual local completion only when host readiness permits."},
+{"slug": "marble-date-disc", "tag": "marble-date-disc", "title": "Date Disc", "description": "An actual validated ISO civil date drives the day disc and calendar month length."},
+{"slug": "marble-month-wheel", "tag": "marble-month-wheel", "title": "Month Wheel", "description": "The real month and configurable year determine actual month length and the optical marker."}
 ];
