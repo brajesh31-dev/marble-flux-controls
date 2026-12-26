@@ -5,7 +5,7 @@
 - [Installation](docs/INSTALL.md) · [API](docs/API.md) · [Individual commands](docs/COMMANDS.md) · [Motion design](docs/CHOREOGRAPHY.md) · [Accessibility](docs/ACCESSIBILITY.md) · [Architecture](docs/ARCHITECTURE.md) · [Testing](docs/TESTING.md)
 
 ## Catalog
-54 of 217 planned controls. This number describes the source catalog, not release status.
+57 of 217 planned controls. This number describes the source catalog, not release status.
 
 | No. | Control | Function |
 |---:|---|---|
@@ -63,6 +63,9 @@
 | 52 | [Weekday Rail](demo.html?control=marble-weekday-rail) | Recurring weekday checkboxes roll selected beads into the weekly track. |
 | 53 | [Size Ring](demo.html?control=marble-size-ring) | A glass specimen expands to the exact chosen pixel diameter. |
 | 54 | [Aspect Frame](demo.html?control=marble-aspect-frame) | Optical glass jaws shape a preview to the actual selected aspect ratio. |
+| 55 | [Speed Profile](demo.html?control=marble-speed-profile) | The marble traverses a real sample track at the selected duration. |
+| 56 | [Intensity Preset](demo.html?control=marble-intensity-preset) | The glass iris visibly follows the selected normalized light intensity. |
+| 57 | [Fine Rail Slider](demo.html?control=marble-fine-rail-slider) | A glass vernier thumb sets exact hundredths on a native continuous range. |
 
 ## Use in any website
 Download a single module, load it with `type="module"`, and use its custom element inside your real form. MIT · Brajesh Kumar.
