@@ -5,7 +5,7 @@
 - [Installation](docs/INSTALL.md) · [API](docs/API.md) · [Individual commands](docs/COMMANDS.md) · [Motion design](docs/CHOREOGRAPHY.md) · [Accessibility](docs/ACCESSIBILITY.md) · [Architecture](docs/ARCHITECTURE.md) · [Testing](docs/TESTING.md)
 
 ## Catalog
-138 of 217 planned controls. This number describes the source catalog, not release status.
+141 of 217 planned controls. This number describes the source catalog, not release status.
 
 | No. | Control | Function |
 |---:|---|---|
@@ -147,6 +147,9 @@
 | 136 | [Transfer Progress](demo.html?control=marble-transfer-progress) | Host-supplied bytes control a real determinate or indeterminate progress display. |
 | 137 | [Completion Tally](demo.html?control=marble-completion-tally) | Actual bounded completion count fills glass sockets with add/undo/reset. |
 | 138 | [Compare Lens](demo.html?control=marble-compare-lens) | Two original illustrated views reveal the actual percentage selected with a native comparison slider. |
+| 139 | [Film Scrubber](demo.html?control=marble-film-scrubber) | The selected real frame updates an original illustrated scene, with optional host media seeking. |
+| 140 | [Trim In](demo.html?control=marble-trim-in) | The moving glass jaw marks the actual bounded start before an exclusive end. |
+| 141 | [Trim Out](demo.html?control=marble-trim-out) | The right glass jaw marks an actual bounded exclusive end after the start. |
 
 ## Use in any website
 Download a single module, load it with `type="module"`, and use its custom element inside your real form. MIT · Brajesh Kumar.
