@@ -211,3 +211,7 @@ Umbrella: `npm install @brajesh31-dev/marble-flux-controls`.
 | Draft Restore | `npm install @brajesh31-dev/marble-draft-restore` | `<marble-draft-restore>` |
 | Editable Caption | `npm install @brajesh31-dev/marble-editable-caption` | `<marble-editable-caption>` |
 | Record Search | `npm install @brajesh31-dev/marble-record-search` | `<marble-record-search>` |
+| Stable Sort | `npm install @brajesh31-dev/marble-stable-sort` | `<marble-stable-sort>` |
+| Category Filter | `npm install @brajesh31-dev/marble-category-filter` | `<marble-category-filter>` |
+| Record Bookmark | `npm install @brajesh31-dev/marble-record-bookmark` | `<marble-record-bookmark>` |
+| Notice Dismiss | `npm install @brajesh31-dev/marble-notice-dismiss` | `<marble-notice-dismiss>` |
