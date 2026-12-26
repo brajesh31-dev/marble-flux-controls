@@ -156,7 +156,10 @@
     "./marble-loop-toggle": "./controls/marble-loop-toggle.js",
     "./marble-direction-reverse": "./controls/marble-direction-reverse.js",
     "./marble-timeline-lens": "./controls/marble-timeline-lens.js",
-    "./marble-subtitle-shutter": "./controls/marble-subtitle-shutter.js"
+    "./marble-subtitle-shutter": "./controls/marble-subtitle-shutter.js",
+    "./marble-image-fit-frame": "./controls/marble-image-fit-frame.js",
+    "./marble-caption-anchor": "./controls/marble-caption-anchor.js",
+    "./marble-layer-clutch": "./controls/marble-layer-clutch.js"
   },
   "files": [
     "controls",
