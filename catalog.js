@@ -29,5 +29,8 @@ export const ITEMS=[
 {"slug": "marble-refresh-turbine", "tag": "marble-refresh-turbine", "title": "Refresh Turbine", "description": "A glass turbine turns with actual refresh request events and activation count."},
 {"slug": "marble-play-freeze", "tag": "marble-play-freeze", "title": "Play Freeze", "description": "A glass orb advances only during actual local monotonic playback, and freezes on pause."},
 {"slug": "marble-reset-spring", "tag": "marble-reset-spring", "title": "Reset Spring", "description": "An actual accumulated local charge compresses a working spring indicator and releases to zero."},
-{"slug": "marble-press-momentum", "tag": "marble-press-momentum", "title": "Press Momentum", "description": "Measured hold duration determines the actual 0\u2013100 committed intensity on release."}
+{"slug": "marble-press-momentum", "tag": "marble-press-momentum", "title": "Press Momentum", "description": "Measured hold duration determines the actual 0\u2013100 committed intensity on release."},
+{"slug": "marble-three-well-choice", "tag": "marble-three-well-choice", "title": "Three-Well Choice", "description": "One glass selection bead travels vertically to a real native depth choice."},
+{"slug": "marble-five-well-rating", "tag": "marble-five-well-rating", "title": "Five-Well Rating", "description": "Five original amber wells fill according to actual native integer rating."},
+{"slug": "marble-half-step-rating", "tag": "marble-half-step-rating", "title": "Half-Step Rating", "description": "The optical glass wells fill exactly to the actual native half-step rating."}
 ];
