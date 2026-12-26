@@ -50,5 +50,8 @@ export const ITEMS=[
 {"slug": "marble-icon-selector", "tag": "marble-icon-selector", "title": "Icon Selector", "description": "The selected glyph is etched onto an optical bead that rotates between choices."},
 {"slug": "marble-badge-picker", "tag": "marble-badge-picker", "title": "Badge Picker", "description": "A glass stamp prints the actual selected badge on a local medallion."},
 {"slug": "marble-avatar-lens", "tag": "marble-avatar-lens", "title": "Avatar Lens", "description": "An optical lens flips between original SVG avatar choices."},
-{"slug": "marble-tag-tray", "tag": "marble-tag-tray", "title": "Tag Tray", "description": "Native multi-selection tags seat individual glass chips into a tray."}
+{"slug": "marble-tag-tray", "tag": "marble-tag-tray", "title": "Tag Tray", "description": "Native multi-selection tags seat individual glass chips into a tray."},
+{"slug": "marble-weekday-rail", "tag": "marble-weekday-rail", "title": "Weekday Rail", "description": "Recurring weekday checkboxes roll selected beads into the weekly track."},
+{"slug": "marble-size-ring", "tag": "marble-size-ring", "title": "Size Ring", "description": "A glass specimen expands to the exact chosen pixel diameter."},
+{"slug": "marble-aspect-frame", "tag": "marble-aspect-frame", "title": "Aspect Frame", "description": "Optical glass jaws shape a preview to the actual selected aspect ratio."}
 ];
