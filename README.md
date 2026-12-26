@@ -5,7 +5,7 @@
 - [Installation](docs/INSTALL.md) · [API](docs/API.md) · [Individual commands](docs/COMMANDS.md) · [Motion design](docs/CHOREOGRAPHY.md) · [Accessibility](docs/ACCESSIBILITY.md) · [Architecture](docs/ARCHITECTURE.md) · [Testing](docs/TESTING.md)
 
 ## Catalog
-126 of 217 planned controls. This number describes the source catalog, not release status.
+129 of 217 planned controls. This number describes the source catalog, not release status.
 
 | No. | Control | Function |
 |---:|---|---|
@@ -135,6 +135,9 @@
 | 124 | [Year Drum](demo.html?control=marble-year-drum) | Four glass odometer drums show the chosen civil year and real leap-year day count. |
 | 125 | [Time Dial](demo.html?control=marble-time-dial) | Clock hands rotate with the actual native minute-precision time value. |
 | 126 | [Time Interval](demo.html?control=marble-time-interval) | A 24-hour glass dial displays the true duration of a civil time interval, including overnight. |
+| 127 | [Week Compass](demo.html?control=marble-week-compass) | Native ISO week selection computes actual Monday and Sunday dates. |
+| 128 | [Duration Nudge](demo.html?control=marble-duration-nudge) | Exact integer-minute changes drive the glass duration position and formatted display. |
+| 129 | [Interval Selector](demo.html?control=marble-interval-selector) | The selected recurring interval computes actual intervals per hour without triggering background work. |
 
 ## Use in any website
 Download a single module, load it with `type="module"`, and use its custom element inside your real form. MIT · Brajesh Kumar.
