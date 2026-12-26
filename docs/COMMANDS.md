@@ -190,3 +190,6 @@ Umbrella: `npm install @brajesh31-dev/marble-flux-controls`.
 | JSON Validation | `npm install @brajesh31-dev/marble-json-validation` | `<marble-json-validation>` |
 | CSV Validation | `npm install @brajesh31-dev/marble-csv-validation` | `<marble-csv-validation>` |
 | Text Download | `npm install @brajesh31-dev/marble-text-download` | `<marble-text-download>` |
+| JSON Download | `npm install @brajesh31-dev/marble-json-download` | `<marble-json-download>` |
+| CSV Download | `npm install @brajesh31-dev/marble-csv-download` | `<marble-csv-download>` |
+| Record Choice | `npm install @brajesh31-dev/marble-record-choice` | `<marble-record-choice>` |
