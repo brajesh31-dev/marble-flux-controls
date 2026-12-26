@@ -100,3 +100,6 @@ Umbrella: `npm install @brajesh31-dev/marble-flux-controls`.
 | Relative Gain | `npm install @brajesh31-dev/marble-relative-gain` | `<marble-relative-gain>` |
 | Signed Offset | `npm install @brajesh31-dev/marble-signed-offset` | `<marble-signed-offset>` |
 | Unit Range | `npm install @brajesh31-dev/marble-unit-range` | `<marble-unit-range>` |
+| Accordion Pivot | `npm install @brajesh31-dev/marble-accordion-pivot` | `<marble-accordion-pivot>` |
+| Disclosure Hinge | `npm install @brajesh31-dev/marble-disclosure-hinge` | `<marble-disclosure-hinge>` |
+| Drawer Bearing | `npm install @brajesh31-dev/marble-drawer-bearing` | `<marble-drawer-bearing>` |
