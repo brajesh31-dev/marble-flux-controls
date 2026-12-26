@@ -193,3 +193,6 @@ Umbrella: `npm install @brajesh31-dev/marble-flux-controls`.
 | JSON Download | `npm install @brajesh31-dev/marble-json-download` | `<marble-json-download>` |
 | CSV Download | `npm install @brajesh31-dev/marble-csv-download` | `<marble-csv-download>` |
 | Record Choice | `npm install @brajesh31-dev/marble-record-choice` | `<marble-record-choice>` |
+| Row Check | `npm install @brajesh31-dev/marble-row-check` | `<marble-row-check>` |
+| Form Reset | `npm install @brajesh31-dev/marble-form-reset` | `<marble-form-reset>` |
+| Range Reset | `npm install @brajesh31-dev/marble-range-reset` | `<marble-range-reset>` |
