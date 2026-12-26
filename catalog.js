@@ -56,5 +56,8 @@ export const ITEMS=[
 {"slug": "marble-aspect-frame", "tag": "marble-aspect-frame", "title": "Aspect Frame", "description": "Optical glass jaws shape a preview to the actual selected aspect ratio."},
 {"slug": "marble-speed-profile", "tag": "marble-speed-profile", "title": "Speed Profile", "description": "The marble traverses a real sample track at the selected duration."},
 {"slug": "marble-intensity-preset", "tag": "marble-intensity-preset", "title": "Intensity Preset", "description": "The glass iris visibly follows the selected normalized light intensity."},
-{"slug": "marble-fine-rail-slider", "tag": "marble-fine-rail-slider", "title": "Fine Rail Slider", "description": "A glass vernier thumb sets exact hundredths on a native continuous range."}
+{"slug": "marble-fine-rail-slider", "tag": "marble-fine-rail-slider", "title": "Fine Rail Slider", "description": "A glass vernier thumb sets exact hundredths on a native continuous range."},
+{"slug": "marble-two-axis-tilt-pad", "tag": "marble-two-axis-tilt-pad", "title": "Two-Axis Tilt Pad", "description": "Drag a glass sphere across a calibrated plane or adjust signed X/Y values with native sliders."},
+{"slug": "marble-hue-refraction", "tag": "marble-hue-refraction", "title": "Hue Refraction", "description": "The optical dial selects actual hue degrees through a pointer gesture or native keys."},
+{"slug": "marble-saturation-depth", "tag": "marble-saturation-depth", "title": "Saturation Depth", "description": "The vertical glass bead changes actual HSL saturation as it travels."}
 ];
