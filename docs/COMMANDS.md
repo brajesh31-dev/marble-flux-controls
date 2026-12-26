@@ -82,3 +82,6 @@ Umbrella: `npm install @brajesh31-dev/marble-flux-controls`.
 | Speed Scale | `npm install @brajesh31-dev/marble-speed-scale` | `<marble-speed-scale>` |
 | Temperature Column | `npm install @brajesh31-dev/marble-temperature-column` | `<marble-temperature-column>` |
 | Percent Tube | `npm install @brajesh31-dev/marble-percent-tube` | `<marble-percent-tube>` |
+| Capacity Split | `npm install @brajesh31-dev/marble-capacity-split` | `<marble-capacity-split>` |
+| Threshold Gate | `npm install @brajesh31-dev/marble-threshold-gate` | `<marble-threshold-gate>` |
+| Step Quantizer | `npm install @brajesh31-dev/marble-step-quantizer` | `<marble-step-quantizer>` |
