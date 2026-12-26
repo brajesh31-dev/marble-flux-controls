@@ -204,5 +204,9 @@ export const ITEMS=[
 {"slug": "marble-stable-sort", "tag": "marble-stable-sort", "title": "Stable Sort", "description": "Glass tracks represent actual numeric records in stable ascending, descending or original order."},
 {"slug": "marble-category-filter", "tag": "marble-category-filter", "title": "Category Filter", "description": "Local category filtering seats only matching record tokens, preserving source data."},
 {"slug": "marble-record-bookmark", "tag": "marble-record-bookmark", "title": "Record Bookmark", "description": "Glass bookmark tokens seat only for real selected record IDs."},
-{"slug": "marble-notice-dismiss", "tag": "marble-notice-dismiss", "title": "Notice Dismiss", "description": "An actual local notice slides out of view and returns on request."}
+{"slug": "marble-notice-dismiss", "tag": "marble-notice-dismiss", "title": "Notice Dismiss", "description": "An actual local notice slides out of view and returns on request."},
+{"slug": "marble-notice-undo", "tag": "marble-notice-undo", "title": "Notice Undo", "description": "Restore the exact last dismissed local notice and original position."},
+{"slug": "marble-checklist-review", "tag": "marble-checklist-review", "title": "Checklist Review", "description": "Glass checklist wells seat with actual completion and review is enabled only when ready."},
+{"slug": "marble-checklist-reset", "tag": "marble-checklist-reset", "title": "Checklist Reset", "description": "Clear actual checked IDs and undo to the exact preceding snapshot."},
+{"slug": "marble-review-confirm", "tag": "marble-review-confirm", "title": "Review Confirm", "description": "A glass seal joins at real review, then changes state only on explicit confirmation."}
 ];
