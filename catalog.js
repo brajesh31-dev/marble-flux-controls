@@ -101,5 +101,8 @@ export const ITEMS=[
 {"slug": "marble-mobile-nav-gate", "tag": "marble-mobile-nav-gate", "title": "Mobile Nav Gate", "description": "A mechanical gate opens actual fragment links with native keyboard dismissal."},
 {"slug": "marble-search-aperture", "tag": "marble-search-aperture", "title": "Search Aperture", "description": "An optical iris opens as real local search matches host-provided labels."},
 {"slug": "marble-suggestion-track", "tag": "marble-suggestion-track", "title": "Suggestion Track", "description": "Editable native input with an accessible local suggestions list and keyboard selection."},
-{"slug": "marble-history-return", "tag": "marble-history-return", "title": "History Return", "description": "A glass marker follows real local back and forward history, including branching."}
+{"slug": "marble-history-return", "tag": "marble-history-return", "title": "History Return", "description": "A glass marker follows real local back and forward history, including branching."},
+{"slug": "marble-history-advance", "tag": "marble-history-advance", "title": "History Advance", "description": "A glass marker advances and reverses through actual user-supplied recorded steps."},
+{"slug": "marble-scroll-return", "tag": "marble-scroll-return", "title": "Scroll Return", "description": "A glass bearing moves as a real scroll position jumps to top and restores."},
+{"slug": "marble-skip-focus", "tag": "marble-skip-focus", "title": "Skip Focus", "description": "The glass route represents an actual successful keyboard-focus jump."}
 ];
