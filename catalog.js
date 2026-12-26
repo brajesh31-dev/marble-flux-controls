@@ -200,5 +200,9 @@ export const ITEMS=[
 {"slug": "marble-draft-save", "tag": "marble-draft-save", "title": "Draft Save", "description": "A glass bead seats only when the local draft is explicitly committed to its snapshot."},
 {"slug": "marble-draft-restore", "tag": "marble-draft-restore", "title": "Draft Restore", "description": "A glass return rail restores the exact supplied local snapshot to the editable draft."},
 {"slug": "marble-editable-caption", "tag": "marble-editable-caption", "title": "Editable Caption", "description": "A live original scene shows real plain-text caption edits and hides empty captions."},
-{"slug": "marble-record-search", "tag": "marble-record-search", "title": "Record Search", "description": "An optical lens reacts to real local record filtering, without network access."}
+{"slug": "marble-record-search", "tag": "marble-record-search", "title": "Record Search", "description": "An optical lens reacts to real local record filtering, without network access."},
+{"slug": "marble-stable-sort", "tag": "marble-stable-sort", "title": "Stable Sort", "description": "Glass tracks represent actual numeric records in stable ascending, descending or original order."},
+{"slug": "marble-category-filter", "tag": "marble-category-filter", "title": "Category Filter", "description": "Local category filtering seats only matching record tokens, preserving source data."},
+{"slug": "marble-record-bookmark", "tag": "marble-record-bookmark", "title": "Record Bookmark", "description": "Glass bookmark tokens seat only for real selected record IDs."},
+{"slug": "marble-notice-dismiss", "tag": "marble-notice-dismiss", "title": "Notice Dismiss", "description": "An actual local notice slides out of view and returns on request."}
 ];
