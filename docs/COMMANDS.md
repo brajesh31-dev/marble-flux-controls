@@ -154,3 +154,6 @@ Umbrella: `npm install @brajesh31-dev/marble-flux-controls`.
 | Frame Stepper | `npm install @brajesh31-dev/marble-frame-stepper` | `<marble-frame-stepper>` |
 | Play Pause Lens | `npm install @brajesh31-dev/marble-play-pause-lens` | `<marble-play-pause-lens>` |
 | Loop Toggle | `npm install @brajesh31-dev/marble-loop-toggle` | `<marble-loop-toggle>` |
+| Direction Reverse | `npm install @brajesh31-dev/marble-direction-reverse` | `<marble-direction-reverse>` |
+| Timeline Lens | `npm install @brajesh31-dev/marble-timeline-lens` | `<marble-timeline-lens>` |
+| Subtitle Shutter | `npm install @brajesh31-dev/marble-subtitle-shutter` | `<marble-subtitle-shutter>` |
