@@ -13,3 +13,6 @@ Umbrella: `npm install @brajesh31-dev/marble-flux-controls`.
 | Marble Track Toggle | `npm install @brajesh31-dev/marble-track-toggle` | `<marble-track-toggle>` |
 | Orbital Range | `npm install @brajesh31-dev/marble-orbital-range` | `<marble-orbital-range>` |
 | Gate Latch Check | `npm install @brajesh31-dev/marble-gate-latch-check` | `<marble-gate-latch-check>` |
+| Double Detent | `npm install @brajesh31-dev/marble-double-detent` | `<marble-double-detent>` |
+| Roll Hold | `npm install @brajesh31-dev/marble-roll-hold` | `<marble-roll-hold>` |
+| Rail Stepper | `npm install @brajesh31-dev/marble-rail-stepper` | `<marble-rail-stepper>` |
