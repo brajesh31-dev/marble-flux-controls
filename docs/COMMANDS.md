@@ -103,3 +103,6 @@ Umbrella: `npm install @brajesh31-dev/marble-flux-controls`.
 | Accordion Pivot | `npm install @brajesh31-dev/marble-accordion-pivot` | `<marble-accordion-pivot>` |
 | Disclosure Hinge | `npm install @brajesh31-dev/marble-disclosure-hinge` | `<marble-disclosure-hinge>` |
 | Drawer Bearing | `npm install @brajesh31-dev/marble-drawer-bearing` | `<marble-drawer-bearing>` |
+| Drop Menu | `npm install @brajesh31-dev/marble-drop-menu` | `<marble-drop-menu>` |
+| Context Funnel | `npm install @brajesh31-dev/marble-context-funnel` | `<marble-context-funnel>` |
+| Tooltip Shutter | `npm install @brajesh31-dev/marble-tooltip-shutter` | `<marble-tooltip-shutter>` |
