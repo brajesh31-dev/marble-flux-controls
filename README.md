@@ -5,7 +5,7 @@
 - [Installation](docs/INSTALL.md) · [API](docs/API.md) · [Individual commands](docs/COMMANDS.md) · [Motion design](docs/CHOREOGRAPHY.md) · [Accessibility](docs/ACCESSIBILITY.md) · [Architecture](docs/ARCHITECTURE.md) · [Testing](docs/TESTING.md)
 
 ## Catalog
-144 of 217 planned controls. This number describes the source catalog, not release status.
+147 of 217 planned controls. This number describes the source catalog, not release status.
 
 | No. | Control | Function |
 |---:|---|---|
@@ -153,6 +153,9 @@
 | 142 | [Frame Stepper](demo.html?control=marble-frame-stepper) | A glass film frame moves through exact bounded frame indices and frame-time conversion. |
 | 143 | [Play Pause Lens](demo.html?control=marble-play-pause-lens) | A real local illustrated animation runs at monotonic frame timing and freezes on pause. |
 | 144 | [Loop Toggle](demo.html?control=marble-loop-toggle) | A glass repeat switch sets actual local state and an optional supplied media loop property. |
+| 145 | [Direction Reverse](demo.html?control=marble-direction-reverse) | Reverse the actual signed direction and step the glass frame in either direction. |
+| 146 | [Timeline Lens](demo.html?control=marble-timeline-lens) | A glass timeline lens maps actual seconds to frame numbers with a bounded scrubber. |
+| 147 | [Subtitle Shutter](demo.html?control=marble-subtitle-shutter) | A glass shutter reveals or restores actual caller-supplied captions. |
 
 ## Use in any website
 Download a single module, load it with `type="module"`, and use its custom element inside your real form. MIT · Brajesh Kumar.
