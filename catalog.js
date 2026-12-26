@@ -137,5 +137,8 @@ export const ITEMS=[
 {"slug": "marble-deadline-marker", "tag": "marble-deadline-marker", "title": "Deadline Marker", "description": "The glass marker represents the true signed day difference from a supplied reference date."},
 {"slug": "marble-transfer-progress", "tag": "marble-transfer-progress", "title": "Transfer Progress", "description": "Host-supplied bytes control a real determinate or indeterminate progress display."},
 {"slug": "marble-completion-tally", "tag": "marble-completion-tally", "title": "Completion Tally", "description": "Actual bounded completion count fills glass sockets with add/undo/reset."},
-{"slug": "marble-compare-lens", "tag": "marble-compare-lens", "title": "Compare Lens", "description": "Two original illustrated views reveal the actual percentage selected with a native comparison slider."}
+{"slug": "marble-compare-lens", "tag": "marble-compare-lens", "title": "Compare Lens", "description": "Two original illustrated views reveal the actual percentage selected with a native comparison slider."},
+{"slug": "marble-film-scrubber", "tag": "marble-film-scrubber", "title": "Film Scrubber", "description": "The selected real frame updates an original illustrated scene, with optional host media seeking."},
+{"slug": "marble-trim-in", "tag": "marble-trim-in", "title": "Trim In", "description": "The moving glass jaw marks the actual bounded start before an exclusive end."},
+{"slug": "marble-trim-out", "tag": "marble-trim-out", "title": "Trim Out", "description": "The right glass jaw marks an actual bounded exclusive end after the start."}
 ];
