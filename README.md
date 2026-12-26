@@ -5,7 +5,7 @@
 - [Installation](docs/INSTALL.md) · [API](docs/API.md) · [Individual commands](docs/COMMANDS.md) · [Motion design](docs/CHOREOGRAPHY.md) · [Accessibility](docs/ACCESSIBILITY.md) · [Architecture](docs/ARCHITECTURE.md) · [Testing](docs/TESTING.md)
 
 ## Catalog
-111 of 217 planned controls. This number describes the source catalog, not release status.
+114 of 217 planned controls. This number describes the source catalog, not release status.
 
 | No. | Control | Function |
 |---:|---|---|
@@ -120,6 +120,9 @@
 | 109 | [Carousel Rail](demo.html?control=marble-carousel-rail) | Three original illustrated slides move under real bounded carousel navigation. |
 | 110 | [Pager Gauge](demo.html?control=marble-pager-gauge) | Page size determines actual page count and visible record interval. |
 | 111 | [Filter Clear](demo.html?control=marble-filter-clear) | Clears true selected facets and restores the exact previous selection on Undo. |
+| 112 | [Horizontal Tab Rail](demo.html?control=marble-horizontal-tab-rail) | A glass bead slides along actual horizontal accessible tabs. |
+| 113 | [Vertical Tab Rail](demo.html?control=marble-vertical-tab-rail) | The glass bead descends a shaft as the selected real vertical panel changes. |
+| 114 | [Anchor Lift](demo.html?control=marble-anchor-lift) | A glass lift moves with named sections as an actual local scroll container changes position. |
 
 ## Use in any website
 Download a single module, load it with `type="module"`, and use its custom element inside your real form. MIT · Brajesh Kumar.
