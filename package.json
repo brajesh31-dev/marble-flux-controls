@@ -60,7 +60,10 @@
     "./marble-icon-selector": "./controls/marble-icon-selector.js",
     "./marble-badge-picker": "./controls/marble-badge-picker.js",
     "./marble-avatar-lens": "./controls/marble-avatar-lens.js",
-    "./marble-tag-tray": "./controls/marble-tag-tray.js"
+    "./marble-tag-tray": "./controls/marble-tag-tray.js",
+    "./marble-weekday-rail": "./controls/marble-weekday-rail.js",
+    "./marble-size-ring": "./controls/marble-size-ring.js",
+    "./marble-aspect-frame": "./controls/marble-aspect-frame.js"
   },
   "files": [
     "controls",
