@@ -150,7 +150,10 @@
     "./marble-compare-lens": "./controls/marble-compare-lens.js",
     "./marble-film-scrubber": "./controls/marble-film-scrubber.js",
     "./marble-trim-in": "./controls/marble-trim-in.js",
-    "./marble-trim-out": "./controls/marble-trim-out.js"
+    "./marble-trim-out": "./controls/marble-trim-out.js",
+    "./marble-frame-stepper": "./controls/marble-frame-stepper.js",
+    "./marble-play-pause-lens": "./controls/marble-play-pause-lens.js",
+    "./marble-loop-toggle": "./controls/marble-loop-toggle.js"
   },
   "files": [
     "controls",
