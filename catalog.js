@@ -146,5 +146,8 @@ export const ITEMS=[
 {"slug": "marble-loop-toggle", "tag": "marble-loop-toggle", "title": "Loop Toggle", "description": "A glass repeat switch sets actual local state and an optional supplied media loop property."},
 {"slug": "marble-direction-reverse", "tag": "marble-direction-reverse", "title": "Direction Reverse", "description": "Reverse the actual signed direction and step the glass frame in either direction."},
 {"slug": "marble-timeline-lens", "tag": "marble-timeline-lens", "title": "Timeline Lens", "description": "A glass timeline lens maps actual seconds to frame numbers with a bounded scrubber."},
-{"slug": "marble-subtitle-shutter", "tag": "marble-subtitle-shutter", "title": "Subtitle Shutter", "description": "A glass shutter reveals or restores actual caller-supplied captions."}
+{"slug": "marble-subtitle-shutter", "tag": "marble-subtitle-shutter", "title": "Subtitle Shutter", "description": "A glass shutter reveals or restores actual caller-supplied captions."},
+{"slug": "marble-image-fit-frame", "tag": "marble-image-fit-frame", "title": "Image Fit Frame", "description": "A porcelain frame changes actual SVG viewport fit sizing of an original illustration."},
+{"slug": "marble-caption-anchor", "tag": "marble-caption-anchor", "title": "Caption Anchor", "description": "A native position selector moves real slotted captions across a glass viewport."},
+{"slug": "marble-layer-clutch", "tag": "marble-layer-clutch", "title": "Layer Clutch", "description": "A translucent optical layer separates or returns with a real visibility switch."}
 ];
