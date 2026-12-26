@@ -104,5 +104,8 @@ export const ITEMS=[
 {"slug": "marble-history-return", "tag": "marble-history-return", "title": "History Return", "description": "A glass marker follows real local back and forward history, including branching."},
 {"slug": "marble-history-advance", "tag": "marble-history-advance", "title": "History Advance", "description": "A glass marker advances and reverses through actual user-supplied recorded steps."},
 {"slug": "marble-scroll-return", "tag": "marble-scroll-return", "title": "Scroll Return", "description": "A glass bearing moves as a real scroll position jumps to top and restores."},
-{"slug": "marble-skip-focus", "tag": "marble-skip-focus", "title": "Skip Focus", "description": "The glass route represents an actual successful keyboard-focus jump."}
+{"slug": "marble-skip-focus", "tag": "marble-skip-focus", "title": "Skip Focus", "description": "The glass route represents an actual successful keyboard-focus jump."},
+{"slug": "marble-section-compass", "tag": "marble-section-compass", "title": "Section Compass", "description": "The glass compass points to an actual selected local section link."},
+{"slug": "marble-page-dial", "tag": "marble-page-dial", "title": "Page Dial", "description": "Enter a real page number or use a native slider to move the optical dial."},
+{"slug": "marble-step-trail", "tag": "marble-step-trail", "title": "Step Trail", "description": "The glass trail shows true completed prerequisites and reversible ordered step state."}
 ];
