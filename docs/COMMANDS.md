@@ -91,3 +91,6 @@ Umbrella: `npm install @brajesh31-dev/marble-flux-controls`.
 | Radius Cam | `npm install @brajesh31-dev/marble-radius-cam` | `<marble-radius-cam>` |
 | Text Scale | `npm install @brajesh31-dev/marble-text-scale` | `<marble-text-scale>` |
 | Line Spacing | `npm install @brajesh31-dev/marble-line-spacing` | `<marble-line-spacing>` |
+| Rotation Plate | `npm install @brajesh31-dev/marble-rotation-plate` | `<marble-rotation-plate>` |
+| Magnification Ring | `npm install @brajesh31-dev/marble-magnification-ring` | `<marble-magnification-ring>` |
+| Pan Carriage | `npm install @brajesh31-dev/marble-pan-carriage` | `<marble-pan-carriage>` |
