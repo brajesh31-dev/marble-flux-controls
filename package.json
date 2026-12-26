@@ -72,7 +72,10 @@
     "./marble-saturation-depth": "./controls/marble-saturation-depth.js",
     "./marble-lightness-iris": "./controls/marble-lightness-iris.js",
     "./marble-opacity-lens": "./controls/marble-opacity-lens.js",
-    "./marble-contrast-gauge": "./controls/marble-contrast-gauge.js"
+    "./marble-contrast-gauge": "./controls/marble-contrast-gauge.js",
+    "./marble-optical-zoom": "./controls/marble-optical-zoom.js",
+    "./marble-angle-detent": "./controls/marble-angle-detent.js",
+    "./marble-coordinate-grid": "./controls/marble-coordinate-grid.js"
   },
   "files": [
     "controls",
