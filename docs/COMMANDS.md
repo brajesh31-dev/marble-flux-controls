@@ -58,3 +58,6 @@ Umbrella: `npm install @brajesh31-dev/marble-flux-controls`.
 | Priority Weight | `npm install @brajesh31-dev/marble-priority-weight` | `<marble-priority-weight>` |
 | Status Socket | `npm install @brajesh31-dev/marble-status-socket` | `<marble-status-socket>` |
 | Icon Selector | `npm install @brajesh31-dev/marble-icon-selector` | `<marble-icon-selector>` |
+| Badge Picker | `npm install @brajesh31-dev/marble-badge-picker` | `<marble-badge-picker>` |
+| Avatar Lens | `npm install @brajesh31-dev/marble-avatar-lens` | `<marble-avatar-lens>` |
+| Tag Tray | `npm install @brajesh31-dev/marble-tag-tray` | `<marble-tag-tray>` |
