@@ -131,3 +131,29 @@ Native form serialization uses strings; property getters may return numbers, arr
 - Drawer Bearing: `open` boolean; default content slot. The local drawer is not a modal; Escape and close return focus to the toggle.
 
 The contrast ratio uses the sRGB relative luminance coefficients and a 4.5:1 AA normal-text threshold. It does not certify an entire interface. The gain display is an arithmetic illustration, not an audio meter. The pressure preference is a setting and never represents a measured physical force.
+
+### Navigation (94–115)
+
+The navigation controls emit local changes and do not issue network requests. Drop Menu and Overflow Cluster emit selected action IDs; Context Funnel filters host-supplied records without mutating them; Tooltip Shutter reveals descriptive content. Breadcrumb Path, Page Wheel, Mobile Nav Gate, Search Aperture and Suggestion Track expose the selected path, page, disclosure, search string or suggestion. History Return and History Advance act on their local histories; Scroll Return, Skip Focus and Anchor Lift operate on their actual local target. Section Compass, Page Dial, Step Trail, Carousel Rail and Pager Gauge select bounded destinations; Filter Clear clears actual preferences; Horizontal and Vertical Tab Rail use keyboard-friendly native tab semantics. All submitted values reflect current selection.
+
+### Timing and calendar (116–137)
+
+Count Down, Stopwatch Ring, Split Marker and Lap Socket use a monotonic local clock. Pause and disconnection stop the animation; splits and laps retain actual timestamps. Progress Column, Complete Stage, Transfer Progress and Completion Tally accept real caller inputs, never infer completion from an animation. Transfer Progress exposes indeterminate status when no positive total exists.
+
+Date Disc, Month Wheel, Year Drum, Week Compass, Calendar Step and Deadline Marker handle civil dates, leap years and week numbers. Time Dial and Time Interval use minutes since midnight; the interval may cross midnight. Duration Nudge, Interval Selector, Schedule Preference, Recurrence Disc, Repeat Days and Elapsed Display represent local values and calculate actual durations or dates; none schedule jobs.
+
+### Media (138–147)
+
+| Control | Public state |
+|---|---|
+| Compare Lens | Comparison percentage 0–100, reversible clip position |
+| Film Scrubber | Bounded frame index, derived seconds; optional host media |
+| Trim In / Trim Out | Bounded start / exclusive end, remaining frame count |
+| Frame Stepper | Bounded frame index, seconds at local frame rate |
+| Play Pause Lens | Local elapsed time, frame, running state |
+| Loop Toggle | checked boolean; optional host media loop |
+| Direction Reverse | Signed direction (1 or -1), bounded frame index 0–12 |
+| Timeline Lens | Seconds at 0.1 s precision, positive duration, frame at 24 fps |
+| Subtitle Shutter | checked boolean, default slot receives caption text |
+
+All examples are local original illustrative scenes. No media starts automatically except the local illustrated mechanism after a deliberate play action. Captions can be supplied in the default slot, which is inert and aria-hidden while the shutter is closed.
