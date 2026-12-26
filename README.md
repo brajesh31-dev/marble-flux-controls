@@ -5,7 +5,7 @@
 - [Installation](docs/INSTALL.md) · [API](docs/API.md) · [Individual commands](docs/COMMANDS.md) · [Motion design](docs/CHOREOGRAPHY.md) · [Accessibility](docs/ACCESSIBILITY.md) · [Architecture](docs/ARCHITECTURE.md) · [Testing](docs/TESTING.md)
 
 ## Catalog
-209 of 217 planned controls. This number describes the source catalog, not release status.
+213 of 217 planned controls. This number describes the source catalog, not release status.
 
 | No. | Control | Function |
 |---:|---|---|
@@ -218,6 +218,10 @@
 | 207 | [Checklist Review](demo.html?control=marble-checklist-review) | Glass checklist wells seat with actual completion and review is enabled only when ready. |
 | 208 | [Checklist Reset](demo.html?control=marble-checklist-reset) | Clear actual checked IDs and undo to the exact preceding snapshot. |
 | 209 | [Review Confirm](demo.html?control=marble-review-confirm) | A glass seal joins at real review, then changes state only on explicit confirmation. |
+| 210 | [Review Revoke](demo.html?control=marble-review-revoke) | A glass approval seal lifts when its genuine local review is revoked and seats again on approval. |
+| 211 | [Action History](demo.html?control=marble-action-history) | A glass timeline records actual local action labels, back/forward and branch truncation. |
+| 212 | [Selection Count](demo.html?control=marble-selection-count) | Glass beads show exact local selected-token count and real select-all and clear. |
+| 213 | [Preference Group](demo.html?control=marble-preference-group) | Independent glass switches toggle actual local boolean settings without changing system settings. |
 
 ## Use in any website
 Download a single module, load it with `type="module"`, and use its custom element inside your real form. MIT · Brajesh Kumar.
