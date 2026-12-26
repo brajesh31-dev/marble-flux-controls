@@ -148,3 +148,6 @@ Umbrella: `npm install @brajesh31-dev/marble-flux-controls`.
 | Transfer Progress | `npm install @brajesh31-dev/marble-transfer-progress` | `<marble-transfer-progress>` |
 | Completion Tally | `npm install @brajesh31-dev/marble-completion-tally` | `<marble-completion-tally>` |
 | Compare Lens | `npm install @brajesh31-dev/marble-compare-lens` | `<marble-compare-lens>` |
+| Film Scrubber | `npm install @brajesh31-dev/marble-film-scrubber` | `<marble-film-scrubber>` |
+| Trim In | `npm install @brajesh31-dev/marble-trim-in` | `<marble-trim-in>` |
+| Trim Out | `npm install @brajesh31-dev/marble-trim-out` | `<marble-trim-out>` |
