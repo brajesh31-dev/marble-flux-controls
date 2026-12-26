@@ -90,7 +90,10 @@
     "./marble-gap-caliper": "./controls/marble-gap-caliper.js",
     "./marble-radius-cam": "./controls/marble-radius-cam.js",
     "./marble-text-scale": "./controls/marble-text-scale.js",
-    "./marble-line-spacing": "./controls/marble-line-spacing.js"
+    "./marble-line-spacing": "./controls/marble-line-spacing.js",
+    "./marble-rotation-plate": "./controls/marble-rotation-plate.js",
+    "./marble-magnification-ring": "./controls/marble-magnification-ring.js",
+    "./marble-pan-carriage": "./controls/marble-pan-carriage.js"
   },
   "files": [
     "controls",
