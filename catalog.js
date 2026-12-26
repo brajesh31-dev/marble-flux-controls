@@ -59,5 +59,8 @@ export const ITEMS=[
 {"slug": "marble-fine-rail-slider", "tag": "marble-fine-rail-slider", "title": "Fine Rail Slider", "description": "A glass vernier thumb sets exact hundredths on a native continuous range."},
 {"slug": "marble-two-axis-tilt-pad", "tag": "marble-two-axis-tilt-pad", "title": "Two-Axis Tilt Pad", "description": "Drag a glass sphere across a calibrated plane or adjust signed X/Y values with native sliders."},
 {"slug": "marble-hue-refraction", "tag": "marble-hue-refraction", "title": "Hue Refraction", "description": "The optical dial selects actual hue degrees through a pointer gesture or native keys."},
-{"slug": "marble-saturation-depth", "tag": "marble-saturation-depth", "title": "Saturation Depth", "description": "The vertical glass bead changes actual HSL saturation as it travels."}
+{"slug": "marble-saturation-depth", "tag": "marble-saturation-depth", "title": "Saturation Depth", "description": "The vertical glass bead changes actual HSL saturation as it travels."},
+{"slug": "marble-lightness-iris", "tag": "marble-lightness-iris", "title": "Lightness Iris", "description": "An optical iris expands with real HSL lightness from black to white."},
+{"slug": "marble-opacity-lens", "tag": "marble-opacity-lens", "title": "Opacity Lens", "description": "A real alpha value changes glass transparency over a checkerboard."},
+{"slug": "marble-contrast-gauge", "tag": "marble-contrast-gauge", "title": "Contrast Gauge", "description": "Native color inputs calculate the WCAG relative-luminance contrast and move a glass indicator."}
 ];
