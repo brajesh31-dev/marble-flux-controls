@@ -5,7 +5,7 @@
 - [Installation](docs/INSTALL.md) · [API](docs/API.md) · [Individual commands](docs/COMMANDS.md) · [Motion design](docs/CHOREOGRAPHY.md) · [Accessibility](docs/ACCESSIBILITY.md) · [Architecture](docs/ARCHITECTURE.md) · [Testing](docs/TESTING.md)
 
 ## Catalog
-114 of 217 planned controls. This number describes the source catalog, not release status.
+117 of 217 planned controls. This number describes the source catalog, not release status.
 
 | No. | Control | Function |
 |---:|---|---|
@@ -123,6 +123,9 @@
 | 112 | [Horizontal Tab Rail](demo.html?control=marble-horizontal-tab-rail) | A glass bead slides along actual horizontal accessible tabs. |
 | 113 | [Vertical Tab Rail](demo.html?control=marble-vertical-tab-rail) | The glass bead descends a shaft as the selected real vertical panel changes. |
 | 114 | [Anchor Lift](demo.html?control=marble-anchor-lift) | A glass lift moves with named sections as an actual local scroll container changes position. |
+| 115 | [Overflow Cluster](demo.html?control=marble-overflow-cluster) | A glass cluster reveals real local action selections and emits action events for host handling. |
+| 116 | [Count Down](demo.html?control=marble-count-down) | A real monotonic countdown empties a glass dial, with pause and reset. |
+| 117 | [Stopwatch Ring](demo.html?control=marble-stopwatch-ring) | A glass marker travels with actual elapsed monotonic time and stops when paused. |
 
 ## Use in any website
 Download a single module, load it with `type="module"`, and use its custom element inside your real form. MIT · Brajesh Kumar.
