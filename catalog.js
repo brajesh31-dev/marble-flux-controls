@@ -95,5 +95,8 @@ export const ITEMS=[
 {"slug": "marble-drawer-bearing", "tag": "marble-drawer-bearing", "title": "Drawer Bearing", "description": "A glass bearing travels along its rail as local drawer content opens or retracts."},
 {"slug": "marble-drop-menu", "tag": "marble-drop-menu", "title": "Drop Menu", "description": "A glass latch opens an actual keyboard-operable single-choice menu."},
 {"slug": "marble-context-funnel", "tag": "marble-context-funnel", "title": "Context Funnel", "description": "A category selection filters actual host-supplied records and reveals matching glass beads."},
-{"slug": "marble-tooltip-shutter", "tag": "marble-tooltip-shutter", "title": "Tooltip Shutter", "description": "A real accessible tooltip opens with focus or hover and dismisses with Escape or tap."}
+{"slug": "marble-tooltip-shutter", "tag": "marble-tooltip-shutter", "title": "Tooltip Shutter", "description": "A real accessible tooltip opens with focus or hover and dismisses with Escape or tap."},
+{"slug": "marble-breadcrumb-path", "tag": "marble-breadcrumb-path", "title": "Breadcrumb Path", "description": "Glass markers highlight the actual selected navigable fragment path."},
+{"slug": "marble-page-wheel", "tag": "marble-page-wheel", "title": "Page Wheel", "description": "The glass wheel rotates to the real bounded page number."},
+{"slug": "marble-mobile-nav-gate", "tag": "marble-mobile-nav-gate", "title": "Mobile Nav Gate", "description": "A mechanical gate opens actual fragment links with native keyboard dismissal."}
 ];
