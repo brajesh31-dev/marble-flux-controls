@@ -112,3 +112,6 @@ Umbrella: `npm install @brajesh31-dev/marble-flux-controls`.
 | Search Aperture | `npm install @brajesh31-dev/marble-search-aperture` | `<marble-search-aperture>` |
 | Suggestion Track | `npm install @brajesh31-dev/marble-suggestion-track` | `<marble-suggestion-track>` |
 | History Return | `npm install @brajesh31-dev/marble-history-return` | `<marble-history-return>` |
+| History Advance | `npm install @brajesh31-dev/marble-history-advance` | `<marble-history-advance>` |
+| Scroll Return | `npm install @brajesh31-dev/marble-scroll-return` | `<marble-scroll-return>` |
+| Skip Focus | `npm install @brajesh31-dev/marble-skip-focus` | `<marble-skip-focus>` |
