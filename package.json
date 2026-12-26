@@ -51,7 +51,10 @@
     "./marble-token-radio": "./controls/marble-token-radio.js",
     "./marble-color-lens-choice": "./controls/marble-color-lens-choice.js",
     "./marble-theme-disc": "./controls/marble-theme-disc.js",
-    "./marble-typeface-sample": "./controls/marble-typeface-sample.js"
+    "./marble-typeface-sample": "./controls/marble-typeface-sample.js",
+    "./marble-locale-ring": "./controls/marble-locale-ring.js",
+    "./marble-currency-formatter": "./controls/marble-currency-formatter.js",
+    "./marble-unit-converter": "./controls/marble-unit-converter.js"
   },
   "files": [
     "controls",
