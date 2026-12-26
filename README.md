@@ -5,7 +5,7 @@
 - [Installation](docs/INSTALL.md) · [API](docs/API.md) · [Individual commands](docs/COMMANDS.md) · [Motion design](docs/CHOREOGRAPHY.md) · [Accessibility](docs/ACCESSIBILITY.md) · [Architecture](docs/ARCHITECTURE.md) · [Testing](docs/TESTING.md)
 
 ## Catalog
-123 of 217 planned controls. This number describes the source catalog, not release status.
+126 of 217 planned controls. This number describes the source catalog, not release status.
 
 | No. | Control | Function |
 |---:|---|---|
@@ -132,6 +132,9 @@
 | 121 | [Complete Stage](demo.html?control=marble-complete-stage) | The glass socket latches actual local completion only when host readiness permits. |
 | 122 | [Date Disc](demo.html?control=marble-date-disc) | An actual validated ISO civil date drives the day disc and calendar month length. |
 | 123 | [Month Wheel](demo.html?control=marble-month-wheel) | The real month and configurable year determine actual month length and the optical marker. |
+| 124 | [Year Drum](demo.html?control=marble-year-drum) | Four glass odometer drums show the chosen civil year and real leap-year day count. |
+| 125 | [Time Dial](demo.html?control=marble-time-dial) | Clock hands rotate with the actual native minute-precision time value. |
+| 126 | [Time Interval](demo.html?control=marble-time-interval) | A 24-hour glass dial displays the true duration of a civil time interval, including overnight. |
 
 ## Use in any website
 Download a single module, load it with `type="module"`, and use its custom element inside your real form. MIT · Brajesh Kumar.
