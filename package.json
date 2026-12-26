@@ -174,7 +174,10 @@
     "./marble-input-clear": "./controls/marble-input-clear.js",
     "./marble-email-seal": "./controls/marble-email-seal.js",
     "./marble-url-bridge": "./controls/marble-url-bridge.js",
-    "./marble-number-entry": "./controls/marble-number-entry.js"
+    "./marble-number-entry": "./controls/marble-number-entry.js",
+    "./marble-phone-format": "./controls/marble-phone-format.js",
+    "./marble-inventory-mask": "./controls/marble-inventory-mask.js",
+    "./marble-required-latch": "./controls/marble-required-latch.js"
   },
   "files": [
     "controls",
