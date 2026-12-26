@@ -147,7 +147,10 @@
     "./marble-deadline-marker": "./controls/marble-deadline-marker.js",
     "./marble-transfer-progress": "./controls/marble-transfer-progress.js",
     "./marble-completion-tally": "./controls/marble-completion-tally.js",
-    "./marble-compare-lens": "./controls/marble-compare-lens.js"
+    "./marble-compare-lens": "./controls/marble-compare-lens.js",
+    "./marble-film-scrubber": "./controls/marble-film-scrubber.js",
+    "./marble-trim-in": "./controls/marble-trim-in.js",
+    "./marble-trim-out": "./controls/marble-trim-out.js"
   },
   "files": [
     "controls",
