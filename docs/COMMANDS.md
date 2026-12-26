@@ -64,3 +64,6 @@ Umbrella: `npm install @brajesh31-dev/marble-flux-controls`.
 | Weekday Rail | `npm install @brajesh31-dev/marble-weekday-rail` | `<marble-weekday-rail>` |
 | Size Ring | `npm install @brajesh31-dev/marble-size-ring` | `<marble-size-ring>` |
 | Aspect Frame | `npm install @brajesh31-dev/marble-aspect-frame` | `<marble-aspect-frame>` |
+| Speed Profile | `npm install @brajesh31-dev/marble-speed-profile` | `<marble-speed-profile>` |
+| Intensity Preset | `npm install @brajesh31-dev/marble-intensity-preset` | `<marble-intensity-preset>` |
+| Fine Rail Slider | `npm install @brajesh31-dev/marble-fine-rail-slider` | `<marble-fine-rail-slider>` |
