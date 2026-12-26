@@ -79,3 +79,6 @@ Umbrella: `npm install @brajesh31-dev/marble-flux-controls`.
 | Distance Counter | `npm install @brajesh31-dev/marble-distance-counter` | `<marble-distance-counter>` |
 | Quantity Cylinder | `npm install @brajesh31-dev/marble-quantity-cylinder` | `<marble-quantity-cylinder>` |
 | Volume Resonator | `npm install @brajesh31-dev/marble-volume-resonator` | `<marble-volume-resonator>` |
+| Speed Scale | `npm install @brajesh31-dev/marble-speed-scale` | `<marble-speed-scale>` |
+| Temperature Column | `npm install @brajesh31-dev/marble-temperature-column` | `<marble-temperature-column>` |
+| Percent Tube | `npm install @brajesh31-dev/marble-percent-tube` | `<marble-percent-tube>` |
