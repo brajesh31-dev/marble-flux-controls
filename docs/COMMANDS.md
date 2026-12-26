@@ -215,3 +215,7 @@ Umbrella: `npm install @brajesh31-dev/marble-flux-controls`.
 | Category Filter | `npm install @brajesh31-dev/marble-category-filter` | `<marble-category-filter>` |
 | Record Bookmark | `npm install @brajesh31-dev/marble-record-bookmark` | `<marble-record-bookmark>` |
 | Notice Dismiss | `npm install @brajesh31-dev/marble-notice-dismiss` | `<marble-notice-dismiss>` |
+| Notice Undo | `npm install @brajesh31-dev/marble-notice-undo` | `<marble-notice-undo>` |
+| Checklist Review | `npm install @brajesh31-dev/marble-checklist-review` | `<marble-checklist-review>` |
+| Checklist Reset | `npm install @brajesh31-dev/marble-checklist-reset` | `<marble-checklist-reset>` |
+| Review Confirm | `npm install @brajesh31-dev/marble-review-confirm` | `<marble-review-confirm>` |
