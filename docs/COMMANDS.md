@@ -52,3 +52,6 @@ Umbrella: `npm install @brajesh31-dev/marble-flux-controls`.
 | Color Lens Choice | `npm install @brajesh31-dev/marble-color-lens-choice` | `<marble-color-lens-choice>` |
 | Theme Disc | `npm install @brajesh31-dev/marble-theme-disc` | `<marble-theme-disc>` |
 | Typeface Sample | `npm install @brajesh31-dev/marble-typeface-sample` | `<marble-typeface-sample>` |
+| Locale Ring | `npm install @brajesh31-dev/marble-locale-ring` | `<marble-locale-ring>` |
+| Currency Formatter | `npm install @brajesh31-dev/marble-currency-formatter` | `<marble-currency-formatter>` |
+| Unit Converter | `npm install @brajesh31-dev/marble-unit-converter` | `<marble-unit-converter>` |
