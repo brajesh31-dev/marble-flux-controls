@@ -172,3 +172,6 @@ Umbrella: `npm install @brajesh31-dev/marble-flux-controls`.
 | Password Iris | `npm install @brajesh31-dev/marble-password-iris` | `<marble-password-iris>` |
 | Copy Value | `npm install @brajesh31-dev/marble-copy-value` | `<marble-copy-value>` |
 | Input Clear | `npm install @brajesh31-dev/marble-input-clear` | `<marble-input-clear>` |
+| Email Seal | `npm install @brajesh31-dev/marble-email-seal` | `<marble-email-seal>` |
+| URL Bridge | `npm install @brajesh31-dev/marble-url-bridge` | `<marble-url-bridge>` |
+| Number Entry | `npm install @brajesh31-dev/marble-number-entry` | `<marble-number-entry>` |
