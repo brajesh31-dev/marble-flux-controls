@@ -214,7 +214,11 @@
     "./marble-stable-sort": "./controls/marble-stable-sort.js",
     "./marble-category-filter": "./controls/marble-category-filter.js",
     "./marble-record-bookmark": "./controls/marble-record-bookmark.js",
-    "./marble-notice-dismiss": "./controls/marble-notice-dismiss.js"
+    "./marble-notice-dismiss": "./controls/marble-notice-dismiss.js",
+    "./marble-notice-undo": "./controls/marble-notice-undo.js",
+    "./marble-checklist-review": "./controls/marble-checklist-review.js",
+    "./marble-checklist-reset": "./controls/marble-checklist-reset.js",
+    "./marble-review-confirm": "./controls/marble-review-confirm.js"
   },
   "files": [
     "controls",
