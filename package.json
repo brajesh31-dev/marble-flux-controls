@@ -27,7 +27,10 @@
     "./marble-cancel-chute": "./controls/marble-cancel-chute.js",
     "./marble-push-release": "./controls/marble-push-release.js",
     "./marble-twin-tap": "./controls/marble-twin-tap.js",
-    "./marble-repeat-press": "./controls/marble-repeat-press.js"
+    "./marble-repeat-press": "./controls/marble-repeat-press.js",
+    "./marble-focus-shutter": "./controls/marble-focus-shutter.js",
+    "./marble-reveal-window": "./controls/marble-reveal-window.js",
+    "./marble-hide-lens": "./controls/marble-hide-lens.js"
   },
   "files": [
     "controls",
