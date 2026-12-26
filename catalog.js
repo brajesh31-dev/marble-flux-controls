@@ -98,5 +98,8 @@ export const ITEMS=[
 {"slug": "marble-tooltip-shutter", "tag": "marble-tooltip-shutter", "title": "Tooltip Shutter", "description": "A real accessible tooltip opens with focus or hover and dismisses with Escape or tap."},
 {"slug": "marble-breadcrumb-path", "tag": "marble-breadcrumb-path", "title": "Breadcrumb Path", "description": "Glass markers highlight the actual selected navigable fragment path."},
 {"slug": "marble-page-wheel", "tag": "marble-page-wheel", "title": "Page Wheel", "description": "The glass wheel rotates to the real bounded page number."},
-{"slug": "marble-mobile-nav-gate", "tag": "marble-mobile-nav-gate", "title": "Mobile Nav Gate", "description": "A mechanical gate opens actual fragment links with native keyboard dismissal."}
+{"slug": "marble-mobile-nav-gate", "tag": "marble-mobile-nav-gate", "title": "Mobile Nav Gate", "description": "A mechanical gate opens actual fragment links with native keyboard dismissal."},
+{"slug": "marble-search-aperture", "tag": "marble-search-aperture", "title": "Search Aperture", "description": "An optical iris opens as real local search matches host-provided labels."},
+{"slug": "marble-suggestion-track", "tag": "marble-suggestion-track", "title": "Suggestion Track", "description": "Editable native input with an accessible local suggestions list and keyboard selection."},
+{"slug": "marble-history-return", "tag": "marble-history-return", "title": "History Return", "description": "A glass marker follows real local back and forward history, including branching."}
 ];
