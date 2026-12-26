@@ -157,3 +157,26 @@ Date Disc, Month Wheel, Year Drum, Week Compass, Calendar Step and Deadline Mark
 | Subtitle Shutter | checked boolean, default slot receives caption text |
 
 All examples are local original illustrative scenes. No media starts automatically except the local illustrated mechanism after a deliberate play action. Captions can be supplied in the default slot, which is inert and aria-hidden while the shutter is closed.
+
+### Media / typography (148–158)
+
+Image Fit Frame selects actual SVG viewport fit (`contain`, `cover`, `fill`) on the original artwork. Caption Anchor positions slotted text at top, middle or bottom; Layer Clutch toggles the optical overlay. Focus Depth selects one of three depth planes and applies real CSS blur to the others. Text Alignment, Text Case, Bold Latch, Underline Rail, Font Weight (100–900), Letter Tracking (-2…6 px) and Wrap Preference apply their exact CSS properties to the supplied specimen. No font downloads are required.
+
+### Form controls (159–171)
+
+| Control | Source of truth |
+|---|---|
+| Character Counter | Text value, Unicode code-point count, positive limit; actual form validity |
+| Password Iris | Native password value and visibility; demo redacts value, no credential storage |
+| Copy Value | Editable local text, actual clipboard result; explicit user action only |
+| Input Clear | Exact text and one preserved previous value; undo only restores that value |
+| Email Seal | Native email format; no ownership or deliverability check |
+| URL Bridge | Absolute HTTP(S) address syntax without credentials; never navigates or fetches |
+| Number Entry | Native integer 0–100, actual invalid state |
+| Phone Format | Normalized 10 local numeric digits, grouped text; not global telephone validation |
+| Inventory Mask | AA-0000 literal pattern, no inventory lookup |
+| Required Latch | Boolean acknowledgement and actual required validity |
+| Validation Seal | Local host-supplied status, not verification of remote resources |
+| Reference Code | Six ASCII alphanumeric characters, not authentication or OTP |
+| Text Area | Exact local multiline text and logical line count |
+
