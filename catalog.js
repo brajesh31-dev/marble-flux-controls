@@ -179,5 +179,8 @@ export const ITEMS=[
 {"slug": "marble-text-import", "tag": "marble-text-import", "title": "Text Import", "description": "A glass reading bead moves when actual UTF-8 text is imported locally."},
 {"slug": "marble-json-validation", "tag": "marble-json-validation", "title": "JSON Validation", "description": "Two glass halves join when actual local JSON syntax parses."},
 {"slug": "marble-csv-validation", "tag": "marble-csv-validation", "title": "CSV Validation", "description": "A glass grid represents parsed rows and columns and reports invalid CSV syntax."},
-{"slug": "marble-text-download", "tag": "marble-text-download", "title": "Text Download", "description": "A glass bead rolls out when the browser requests an exact local UTF-8 download."}
+{"slug": "marble-text-download", "tag": "marble-text-download", "title": "Text Download", "description": "A glass bead rolls out when the browser requests an exact local UTF-8 download."},
+{"slug": "marble-json-download", "tag": "marble-json-download", "title": "JSON Download", "description": "A glass parcel seats when a validated local JSON download is requested."},
+{"slug": "marble-csv-download", "tag": "marble-csv-download", "title": "CSV Download", "description": "An original porcelain sheet lifts when serialized local CSV is downloaded."},
+{"slug": "marble-record-choice", "tag": "marble-record-choice", "title": "Record Choice", "description": "Glass beads seat beside the actual unique caller-supplied record ID."}
 ];
