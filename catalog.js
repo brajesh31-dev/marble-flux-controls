@@ -176,5 +176,8 @@ export const ITEMS=[
 {"slug": "marble-file-remove", "tag": "marble-file-remove", "title": "File Remove", "description": "A glass attachment token withdraws on actual local removal and restores the same file on undo."},
 {"slug": "marble-extension-gate", "tag": "marble-extension-gate", "title": "Extension Gate", "description": "A glass gate opens only for the supplied allowed local filename extension."},
 {"slug": "marble-image-attachment", "tag": "marble-image-attachment", "title": "Image Attachment", "description": "A glass frame reveals an actual decoded local image, with size and format limits."},
-{"slug": "marble-text-import", "tag": "marble-text-import", "title": "Text Import", "description": "A glass reading bead moves when actual UTF-8 text is imported locally."}
+{"slug": "marble-text-import", "tag": "marble-text-import", "title": "Text Import", "description": "A glass reading bead moves when actual UTF-8 text is imported locally."},
+{"slug": "marble-json-validation", "tag": "marble-json-validation", "title": "JSON Validation", "description": "Two glass halves join when actual local JSON syntax parses."},
+{"slug": "marble-csv-validation", "tag": "marble-csv-validation", "title": "CSV Validation", "description": "A glass grid represents parsed rows and columns and reports invalid CSV syntax."},
+{"slug": "marble-text-download", "tag": "marble-text-download", "title": "Text Download", "description": "A glass bead rolls out when the browser requests an exact local UTF-8 download."}
 ];
