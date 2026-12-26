@@ -5,7 +5,7 @@
 - [Installation](docs/INSTALL.md) · [API](docs/API.md) · [Individual commands](docs/COMMANDS.md) · [Motion design](docs/CHOREOGRAPHY.md) · [Accessibility](docs/ACCESSIBILITY.md) · [Architecture](docs/ARCHITECTURE.md) · [Testing](docs/TESTING.md)
 
 ## Catalog
-6 of 217 planned controls. This number describes the source catalog, not release status.
+9 of 217 planned controls. This number describes the source catalog, not release status.
 
 | No. | Control | Function |
 |---:|---|---|
@@ -15,6 +15,9 @@
 | 4 | [Double Detent](demo.html?control=marble-double-detent) | Three native choices move a sea-glass bead to its exact recessed well. |
 | 5 | [Roll Hold](demo.html?control=marble-roll-hold) | A glass sphere charges during a real 700 ms hold; release activates only after the threshold. |
 | 6 | [Rail Stepper](demo.html?control=marble-rail-stepper) | A glass bead moves between engraved detents as a real bounded integer changes. |
+| 7 | [Pendulum Balance](demo.html?control=marble-pendulum-balance) | A mechanical beam tilts according to a real conserved 100-unit allocation. |
+| 8 | [Split Track](demo.html?control=marble-split-track) | Independent constrained native bounds move two glass beads that never cross. |
+| 9 | [Disc Token Choice](demo.html?control=marble-disc-token-choice) | Three original glass discs physically seat as actual token IDs are selected. |
 
 ## Use in any website
 Download a single module, load it with `type="module"`, and use its custom element inside your real form. MIT · Brajesh Kumar.
