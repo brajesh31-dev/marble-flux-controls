@@ -5,7 +5,7 @@
 - [Installation](docs/INSTALL.md) · [API](docs/API.md) · [Individual commands](docs/COMMANDS.md) · [Motion design](docs/CHOREOGRAPHY.md) · [Accessibility](docs/ACCESSIBILITY.md) · [Architecture](docs/ARCHITECTURE.md) · [Testing](docs/TESTING.md)
 
 ## Catalog
-150 of 217 planned controls. This number describes the source catalog, not release status.
+153 of 217 planned controls. This number describes the source catalog, not release status.
 
 | No. | Control | Function |
 |---:|---|---|
@@ -159,6 +159,9 @@
 | 148 | [Image Fit Frame](demo.html?control=marble-image-fit-frame) | A porcelain frame changes actual SVG viewport fit sizing of an original illustration. |
 | 149 | [Caption Anchor](demo.html?control=marble-caption-anchor) | A native position selector moves real slotted captions across a glass viewport. |
 | 150 | [Layer Clutch](demo.html?control=marble-layer-clutch) | A translucent optical layer separates or returns with a real visibility switch. |
+| 151 | [Focus Depth](demo.html?control=marble-focus-depth) | An optical reticle selects a real clear focal plane while other glass beads blur. |
+| 152 | [Text Alignment](demo.html?control=marble-text-alignment) | A moving registration bead marks the actual alignment of supplied text. |
+| 153 | [Text Case](demo.html?control=marble-text-case) | A glass type roller reversibly changes real CSS text case. |
 
 ## Use in any website
 Download a single module, load it with `type="module"`, and use its custom element inside your real form. MIT · Brajesh Kumar.
