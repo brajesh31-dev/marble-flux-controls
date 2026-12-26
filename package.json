@@ -117,7 +117,10 @@
     "./marble-skip-focus": "./controls/marble-skip-focus.js",
     "./marble-section-compass": "./controls/marble-section-compass.js",
     "./marble-page-dial": "./controls/marble-page-dial.js",
-    "./marble-step-trail": "./controls/marble-step-trail.js"
+    "./marble-step-trail": "./controls/marble-step-trail.js",
+    "./marble-carousel-rail": "./controls/marble-carousel-rail.js",
+    "./marble-pager-gauge": "./controls/marble-pager-gauge.js",
+    "./marble-filter-clear": "./controls/marble-filter-clear.js"
   },
   "files": [
     "controls",
