@@ -21,7 +21,10 @@
     "./marble-disc-token-choice": "./controls/marble-disc-token-choice.js",
     "./marble-loop-reticle": "./controls/marble-loop-reticle.js",
     "./marble-stop-gate": "./controls/marble-stop-gate.js",
-    "./marble-magnetic-undo": "./controls/marble-magnetic-undo.js"
+    "./marble-magnetic-undo": "./controls/marble-magnetic-undo.js",
+    "./marble-return-orbit": "./controls/marble-return-orbit.js",
+    "./marble-snap-confirm": "./controls/marble-snap-confirm.js",
+    "./marble-cancel-chute": "./controls/marble-cancel-chute.js"
   },
   "files": [
     "controls",
