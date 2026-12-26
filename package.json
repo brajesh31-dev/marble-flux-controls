@@ -30,7 +30,10 @@
     "./marble-repeat-press": "./controls/marble-repeat-press.js",
     "./marble-focus-shutter": "./controls/marble-focus-shutter.js",
     "./marble-reveal-window": "./controls/marble-reveal-window.js",
-    "./marble-hide-lens": "./controls/marble-hide-lens.js"
+    "./marble-hide-lens": "./controls/marble-hide-lens.js",
+    "./marble-bookmark-bead": "./controls/marble-bookmark-bead.js",
+    "./marble-mute-clutch": "./controls/marble-mute-clutch.js",
+    "./marble-lock-cam": "./controls/marble-lock-cam.js"
   },
   "files": [
     "controls",
