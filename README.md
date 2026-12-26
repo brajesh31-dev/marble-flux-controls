@@ -5,7 +5,7 @@
 - [Installation](docs/INSTALL.md) · [API](docs/API.md) · [Individual commands](docs/COMMANDS.md) · [Motion design](docs/CHOREOGRAPHY.md) · [Accessibility](docs/ACCESSIBILITY.md) · [Architecture](docs/ARCHITECTURE.md) · [Testing](docs/TESTING.md)
 
 ## Catalog
-93 of 217 planned controls. This number describes the source catalog, not release status.
+96 of 217 planned controls. This number describes the source catalog, not release status.
 
 | No. | Control | Function |
 |---:|---|---|
@@ -102,6 +102,9 @@
 | 91 | [Accordion Pivot](demo.html?control=marble-accordion-pivot) | One actual slotted section opens at a time; each glass pivot rotates with expansion. |
 | 92 | [Disclosure Hinge](demo.html?control=marble-disclosure-hinge) | A glass hinge turns with actual native details content and reverses on Escape. |
 | 93 | [Drawer Bearing](demo.html?control=marble-drawer-bearing) | A glass bearing travels along its rail as local drawer content opens or retracts. |
+| 94 | [Drop Menu](demo.html?control=marble-drop-menu) | A glass latch opens an actual keyboard-operable single-choice menu. |
+| 95 | [Context Funnel](demo.html?control=marble-context-funnel) | A category selection filters actual host-supplied records and reveals matching glass beads. |
+| 96 | [Tooltip Shutter](demo.html?control=marble-tooltip-shutter) | A real accessible tooltip opens with focus or hover and dismisses with Escape or tap. |
 
 ## Use in any website
 Download a single module, load it with `type="module"`, and use its custom element inside your real form. MIT · Brajesh Kumar.
