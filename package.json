@@ -93,7 +93,10 @@
     "./marble-line-spacing": "./controls/marble-line-spacing.js",
     "./marble-rotation-plate": "./controls/marble-rotation-plate.js",
     "./marble-magnification-ring": "./controls/marble-magnification-ring.js",
-    "./marble-pan-carriage": "./controls/marble-pan-carriage.js"
+    "./marble-pan-carriage": "./controls/marble-pan-carriage.js",
+    "./marble-crop-jaws": "./controls/marble-crop-jaws.js",
+    "./marble-precision-decimal": "./controls/marble-precision-decimal.js",
+    "./marble-pressure-preference": "./controls/marble-pressure-preference.js"
   },
   "files": [
     "controls",
