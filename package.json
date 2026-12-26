@@ -5,13 +5,37 @@
   "type": "module",
   "description": "Original kinetic glass-marble UI controls",
   "license": "MIT",
-  "repository": {"type":"git","url":"git+https://github.com/brajesh31-dev/marble-flux-controls.git"},
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/brajesh31-dev/marble-flux-controls.git"
+  },
   "exports": {
     "./marble-track-toggle": "./controls/marble-track-toggle.js",
     "./marble-orbital-range": "./controls/marble-orbital-range.js",
-    "./marble-gate-latch-check": "./controls/marble-gate-latch-check.js"
+    "./marble-gate-latch-check": "./controls/marble-gate-latch-check.js",
+    "./marble-double-detent": "./controls/marble-double-detent.js",
+    "./marble-roll-hold": "./controls/marble-roll-hold.js",
+    "./marble-rail-stepper": "./controls/marble-rail-stepper.js"
   },
-  "files":["controls","README.md","LICENSE","NOTICE.md","docs","catalog.js","index.html","demo.html","gallery.css","gallery.js","LLM.txt"],
-  "scripts":{"check":"node tests/check.mjs","test":"node tests/browser.mjs","pack:local":"node scripts/pack-local.mjs"},
-  "devDependencies":{"playwright":"1.58.2"}
+  "files": [
+    "controls",
+    "README.md",
+    "LICENSE",
+    "NOTICE.md",
+    "docs",
+    "catalog.js",
+    "index.html",
+    "demo.html",
+    "gallery.css",
+    "gallery.js",
+    "LLM.txt"
+  ],
+  "scripts": {
+    "check": "node tests/check.mjs",
+    "test": "node tests/browser.mjs",
+    "pack:local": "node scripts/pack-local.mjs"
+  },
+  "devDependencies": {
+    "playwright": "1.58.2"
+  }
 }
