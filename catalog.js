@@ -38,5 +38,8 @@ export const ITEMS=[
 {"slug": "marble-multi-bead-select", "tag": "marble-multi-bead-select", "title": "Multi-Bead Select", "description": "Individual glass tokens seat into separate wells according to true checkbox selections."},
 {"slug": "marble-select-all-tray", "tag": "marble-select-all-tray", "title": "Select All Tray", "description": "A master native checkbox reflects mixed or complete selection of actual glass beads."},
 {"slug": "marble-mixed-state-clutch", "tag": "marble-mixed-state-clutch", "title": "Mixed State Clutch", "description": "A glass clutch cycles real native unchecked, indeterminate and checked states."},
-{"slug": "marble-token-radio", "tag": "marble-token-radio", "title": "Token Radio", "description": "Caller-supplied token records are selectable through genuine single-selection native radios."}
+{"slug": "marble-token-radio", "tag": "marble-token-radio", "title": "Token Radio", "description": "Caller-supplied token records are selectable through genuine single-selection native radios."},
+{"slug": "marble-color-lens-choice", "tag": "marble-color-lens-choice", "title": "Color Lens Choice", "description": "Actual native hex selection refracts the original glass lens with the chosen color."},
+{"slug": "marble-theme-disc", "tag": "marble-theme-disc", "title": "Theme Disc", "description": "A glass disc and real palette sample follow light, dark or system auto preference."},
+{"slug": "marble-typeface-sample", "tag": "marble-typeface-sample", "title": "Typeface Sample", "description": "A glass magnifier travels across text as its actual system typeface changes."}
 ];
