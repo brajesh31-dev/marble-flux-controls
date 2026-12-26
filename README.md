@@ -5,7 +5,7 @@
 - [Installation](docs/INSTALL.md) · [API](docs/API.md) · [Individual commands](docs/COMMANDS.md) · [Motion design](docs/CHOREOGRAPHY.md) · [Accessibility](docs/ACCESSIBILITY.md) · [Architecture](docs/ARCHITECTURE.md) · [Testing](docs/TESTING.md)
 
 ## Catalog
-45 of 217 planned controls. This number describes the source catalog, not release status.
+48 of 217 planned controls. This number describes the source catalog, not release status.
 
 | No. | Control | Function |
 |---:|---|---|
@@ -54,6 +54,9 @@
 | 43 | [Locale Ring](demo.html?control=marble-locale-ring) | Real Intl number and date formatting follows the selected native locale. |
 | 44 | [Currency Formatter](demo.html?control=marble-currency-formatter) | A glass coin changes with real currency formatting, never exchange-rate conversion. |
 | 45 | [Unit Converter](demo.html?control=marble-unit-converter) | A glass ruler changes scale as the true canonical length converts across units. |
+| 46 | [Priority Weight](demo.html?control=marble-priority-weight) | A weighted glass rocker reflects native low, normal and high priority. |
+| 47 | [Status Socket](demo.html?control=marble-status-socket) | A glass contact seats into the chosen status socket. |
+| 48 | [Icon Selector](demo.html?control=marble-icon-selector) | The selected glyph is etched onto an optical bead that rotates between choices. |
 
 ## Use in any website
 Download a single module, load it with `type="module"`, and use its custom element inside your real form. MIT · Brajesh Kumar.
