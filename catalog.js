@@ -8,5 +8,8 @@ export const ITEMS=[
 {"slug": "marble-rail-stepper", "tag": "marble-rail-stepper", "title": "Rail Stepper", "description": "A glass bead moves between engraved detents as a real bounded integer changes."},
 {"slug": "marble-pendulum-balance", "tag": "marble-pendulum-balance", "title": "Pendulum Balance", "description": "A mechanical beam tilts according to a real conserved 100-unit allocation."},
 {"slug": "marble-split-track", "tag": "marble-split-track", "title": "Split Track", "description": "Independent constrained native bounds move two glass beads that never cross."},
-{"slug": "marble-disc-token-choice", "tag": "marble-disc-token-choice", "title": "Disc Token Choice", "description": "Three original glass discs physically seat as actual token IDs are selected."}
+{"slug": "marble-disc-token-choice", "tag": "marble-disc-token-choice", "title": "Disc Token Choice", "description": "Three original glass discs physically seat as actual token IDs are selected."},
+{"slug": "marble-loop-reticle", "tag": "marble-loop-reticle", "title": "Loop Reticle", "description": "A glass reticle orbits the exact native 0\u2013360\u00b0 angle, with direct pointer and keyboard control."},
+{"slug": "marble-stop-gate", "tag": "marble-stop-gate", "title": "Stop Gate", "description": "A gate closes only when the supplied reading actually exceeds the selected threshold."},
+{"slug": "marble-magnetic-undo", "tag": "marble-magnetic-undo", "title": "Magnetic Undo", "description": "A glass bead returns to a genuinely preserved previous local value."}
 ];
