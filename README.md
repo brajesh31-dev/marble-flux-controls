@@ -5,7 +5,7 @@
 - [Installation](docs/INSTALL.md) · [API](docs/API.md) · [Individual commands](docs/COMMANDS.md) · [Motion design](docs/CHOREOGRAPHY.md) · [Accessibility](docs/ACCESSIBILITY.md) · [Architecture](docs/ARCHITECTURE.md) · [Testing](docs/TESTING.md)
 
 ## Catalog
-81 of 217 planned controls. This number describes the source catalog, not release status.
+84 of 217 planned controls. This number describes the source catalog, not release status.
 
 | No. | Control | Function |
 |---:|---|---|
@@ -90,6 +90,9 @@
 | 79 | [Radius Cam](demo.html?control=marble-radius-cam) | A calibrated glass die changes its actual CSS corner radius in pixels. |
 | 80 | [Text Scale](demo.html?control=marble-text-scale) | The specimen displays its actual selected pixel font size. |
 | 81 | [Line Spacing](demo.html?control=marble-line-spacing) | The measuring rails and text rhythm follow the actual numeric CSS line-height. |
+| 82 | [Rotation Plate](demo.html?control=marble-rotation-plate) | An engraved glass plate rotates by the actual selected degree value. |
+| 83 | [Magnification Ring](demo.html?control=marble-magnification-ring) | The optical ring compares the original target with a real magnified specimen. |
+| 84 | [Pan Carriage](demo.html?control=marble-pan-carriage) | Drag the illustrated scene under its glass aperture or set exact horizontal and vertical offsets. |
 
 ## Use in any website
 Download a single module, load it with `type="module"`, and use its custom element inside your real form. MIT · Brajesh Kumar.
