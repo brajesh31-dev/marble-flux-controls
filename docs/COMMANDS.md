@@ -157,3 +157,6 @@ Umbrella: `npm install @brajesh31-dev/marble-flux-controls`.
 | Direction Reverse | `npm install @brajesh31-dev/marble-direction-reverse` | `<marble-direction-reverse>` |
 | Timeline Lens | `npm install @brajesh31-dev/marble-timeline-lens` | `<marble-timeline-lens>` |
 | Subtitle Shutter | `npm install @brajesh31-dev/marble-subtitle-shutter` | `<marble-subtitle-shutter>` |
+| Image Fit Frame | `npm install @brajesh31-dev/marble-image-fit-frame` | `<marble-image-fit-frame>` |
+| Caption Anchor | `npm install @brajesh31-dev/marble-caption-anchor` | `<marble-caption-anchor>` |
+| Layer Clutch | `npm install @brajesh31-dev/marble-layer-clutch` | `<marble-layer-clutch>` |
