@@ -53,5 +53,8 @@ export const ITEMS=[
 {"slug": "marble-tag-tray", "tag": "marble-tag-tray", "title": "Tag Tray", "description": "Native multi-selection tags seat individual glass chips into a tray."},
 {"slug": "marble-weekday-rail", "tag": "marble-weekday-rail", "title": "Weekday Rail", "description": "Recurring weekday checkboxes roll selected beads into the weekly track."},
 {"slug": "marble-size-ring", "tag": "marble-size-ring", "title": "Size Ring", "description": "A glass specimen expands to the exact chosen pixel diameter."},
-{"slug": "marble-aspect-frame", "tag": "marble-aspect-frame", "title": "Aspect Frame", "description": "Optical glass jaws shape a preview to the actual selected aspect ratio."}
+{"slug": "marble-aspect-frame", "tag": "marble-aspect-frame", "title": "Aspect Frame", "description": "Optical glass jaws shape a preview to the actual selected aspect ratio."},
+{"slug": "marble-speed-profile", "tag": "marble-speed-profile", "title": "Speed Profile", "description": "The marble traverses a real sample track at the selected duration."},
+{"slug": "marble-intensity-preset", "tag": "marble-intensity-preset", "title": "Intensity Preset", "description": "The glass iris visibly follows the selected normalized light intensity."},
+{"slug": "marble-fine-rail-slider", "tag": "marble-fine-rail-slider", "title": "Fine Rail Slider", "description": "A glass vernier thumb sets exact hundredths on a native continuous range."}
 ];
