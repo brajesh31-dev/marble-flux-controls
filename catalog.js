@@ -86,5 +86,8 @@ export const ITEMS=[
 {"slug": "marble-pan-carriage", "tag": "marble-pan-carriage", "title": "Pan Carriage", "description": "Drag the illustrated scene under its glass aperture or set exact horizontal and vertical offsets."},
 {"slug": "marble-crop-jaws", "tag": "marble-crop-jaws", "title": "Crop Jaws", "description": "Two bounded jaws clip the actual original landscape to the selected horizontal interval."},
 {"slug": "marble-precision-decimal", "tag": "marble-precision-decimal", "title": "Precision Decimal", "description": "The mechanical drums display integer-backed hundredths without accumulated floating-point errors."},
-{"slug": "marble-pressure-preference", "tag": "marble-pressure-preference", "title": "Pressure Preference", "description": "The glass press follows the selected local normalized pressure preference, not a sensor reading."}
+{"slug": "marble-pressure-preference", "tag": "marble-pressure-preference", "title": "Pressure Preference", "description": "The glass press follows the selected local normalized pressure preference, not a sensor reading."},
+{"slug": "marble-relative-gain", "tag": "marble-relative-gain", "title": "Relative Gain", "description": "The scope changes an illustrated waveform by the actual linear gain corresponding to selected decibels."},
+{"slug": "marble-signed-offset", "tag": "marble-signed-offset", "title": "Signed Offset", "description": "A centered glass bead translates by an exact signed pixel offset."},
+{"slug": "marble-unit-range", "tag": "marble-unit-range", "title": "Unit Range", "description": "Two real bounds retain canonical centimeters while the display converts independently."}
 ];
