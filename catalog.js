@@ -1,0 +1,6 @@
+export const TARGET=217;
+export const ITEMS=[
+ {"slug":"marble-track-toggle","tag":"marble-track-toggle","title":"Marble Track Toggle","description":"A genuine native switch whose glass marble rolls between two recessed detents."},
+ {"slug":"marble-orbital-range","tag":"marble-orbital-range","title":"Orbital Range","description":"Direct dragging or native keyboard input moves a glass bead on an engraved semicircular track."},
+ {"slug":"marble-gate-latch-check","tag":"marble-gate-latch-check","title":"Gate Latch Check","description":"A glass ball falls into its real check-state gate; the mechanical latch closes and reopens on reversal."}
+];
