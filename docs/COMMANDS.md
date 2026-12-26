@@ -178,3 +178,6 @@ Umbrella: `npm install @brajesh31-dev/marble-flux-controls`.
 | Phone Format | `npm install @brajesh31-dev/marble-phone-format` | `<marble-phone-format>` |
 | Inventory Mask | `npm install @brajesh31-dev/marble-inventory-mask` | `<marble-inventory-mask>` |
 | Required Latch | `npm install @brajesh31-dev/marble-required-latch` | `<marble-required-latch>` |
+| Validation Seal | `npm install @brajesh31-dev/marble-validation-seal` | `<marble-validation-seal>` |
+| Reference Code | `npm install @brajesh31-dev/marble-reference-code` | `<marble-reference-code>` |
+| Text Area | `npm install @brajesh31-dev/marble-text-area` | `<marble-text-area>` |
