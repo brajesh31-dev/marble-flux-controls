@@ -73,3 +73,6 @@ Umbrella: `npm install @brajesh31-dev/marble-flux-controls`.
 | Lightness Iris | `npm install @brajesh31-dev/marble-lightness-iris` | `<marble-lightness-iris>` |
 | Opacity Lens | `npm install @brajesh31-dev/marble-opacity-lens` | `<marble-opacity-lens>` |
 | Contrast Gauge | `npm install @brajesh31-dev/marble-contrast-gauge` | `<marble-contrast-gauge>` |
+| Optical Zoom | `npm install @brajesh31-dev/marble-optical-zoom` | `<marble-optical-zoom>` |
+| Angle Detent | `npm install @brajesh31-dev/marble-angle-detent` | `<marble-angle-detent>` |
+| Coordinate Grid | `npm install @brajesh31-dev/marble-coordinate-grid` | `<marble-coordinate-grid>` |
