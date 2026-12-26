@@ -138,7 +138,10 @@
     "./marble-time-interval": "./controls/marble-time-interval.js",
     "./marble-week-compass": "./controls/marble-week-compass.js",
     "./marble-duration-nudge": "./controls/marble-duration-nudge.js",
-    "./marble-interval-selector": "./controls/marble-interval-selector.js"
+    "./marble-interval-selector": "./controls/marble-interval-selector.js",
+    "./marble-schedule-preference": "./controls/marble-schedule-preference.js",
+    "./marble-recurrence-disc": "./controls/marble-recurrence-disc.js",
+    "./marble-repeat-days": "./controls/marble-repeat-days.js"
   },
   "files": [
     "controls",
