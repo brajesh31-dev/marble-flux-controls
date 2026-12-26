@@ -102,7 +102,10 @@
     "./marble-unit-range": "./controls/marble-unit-range.js",
     "./marble-accordion-pivot": "./controls/marble-accordion-pivot.js",
     "./marble-disclosure-hinge": "./controls/marble-disclosure-hinge.js",
-    "./marble-drawer-bearing": "./controls/marble-drawer-bearing.js"
+    "./marble-drawer-bearing": "./controls/marble-drawer-bearing.js",
+    "./marble-drop-menu": "./controls/marble-drop-menu.js",
+    "./marble-context-funnel": "./controls/marble-context-funnel.js",
+    "./marble-tooltip-shutter": "./controls/marble-tooltip-shutter.js"
   },
   "files": [
     "controls",
