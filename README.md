@@ -5,7 +5,7 @@
 - [Installation](docs/INSTALL.md) · [API](docs/API.md) · [Individual commands](docs/COMMANDS.md) · [Motion design](docs/CHOREOGRAPHY.md) · [Accessibility](docs/ACCESSIBILITY.md) · [Architecture](docs/ARCHITECTURE.md) · [Testing](docs/TESTING.md)
 
 ## Catalog
-129 of 217 planned controls. This number describes the source catalog, not release status.
+132 of 217 planned controls. This number describes the source catalog, not release status.
 
 | No. | Control | Function |
 |---:|---|---|
@@ -138,6 +138,9 @@
 | 127 | [Week Compass](demo.html?control=marble-week-compass) | Native ISO week selection computes actual Monday and Sunday dates. |
 | 128 | [Duration Nudge](demo.html?control=marble-duration-nudge) | Exact integer-minute changes drive the glass duration position and formatted display. |
 | 129 | [Interval Selector](demo.html?control=marble-interval-selector) | The selected recurring interval computes actual intervals per hour without triggering background work. |
+| 130 | [Schedule Preference](demo.html?control=marble-schedule-preference) | A glass marker highlights an actual selected civil time window preference. |
+| 131 | [Recurrence Disc](demo.html?control=marble-recurrence-disc) | A glass orbit selects a real daily, weekly or calendar-month recurrence and computes next date. |
+| 132 | [Repeat Days](demo.html?control=marble-repeat-days) | An orbital weekday chooser computes the next actual repeat dates after a reference. |
 
 ## Use in any website
 Download a single module, load it with `type="module"`, and use its custom element inside your real form. MIT · Brajesh Kumar.
