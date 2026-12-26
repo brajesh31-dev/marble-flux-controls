@@ -151,3 +151,6 @@ Umbrella: `npm install @brajesh31-dev/marble-flux-controls`.
 | Film Scrubber | `npm install @brajesh31-dev/marble-film-scrubber` | `<marble-film-scrubber>` |
 | Trim In | `npm install @brajesh31-dev/marble-trim-in` | `<marble-trim-in>` |
 | Trim Out | `npm install @brajesh31-dev/marble-trim-out` | `<marble-trim-out>` |
+| Frame Stepper | `npm install @brajesh31-dev/marble-frame-stepper` | `<marble-frame-stepper>` |
+| Play Pause Lens | `npm install @brajesh31-dev/marble-play-pause-lens` | `<marble-play-pause-lens>` |
+| Loop Toggle | `npm install @brajesh31-dev/marble-loop-toggle` | `<marble-loop-toggle>` |
