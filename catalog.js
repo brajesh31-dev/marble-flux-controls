@@ -92,5 +92,8 @@ export const ITEMS=[
 {"slug": "marble-unit-range", "tag": "marble-unit-range", "title": "Unit Range", "description": "Two real bounds retain canonical centimeters while the display converts independently."},
 {"slug": "marble-accordion-pivot", "tag": "marble-accordion-pivot", "title": "Accordion Pivot", "description": "One actual slotted section opens at a time; each glass pivot rotates with expansion."},
 {"slug": "marble-disclosure-hinge", "tag": "marble-disclosure-hinge", "title": "Disclosure Hinge", "description": "A glass hinge turns with actual native details content and reverses on Escape."},
-{"slug": "marble-drawer-bearing", "tag": "marble-drawer-bearing", "title": "Drawer Bearing", "description": "A glass bearing travels along its rail as local drawer content opens or retracts."}
+{"slug": "marble-drawer-bearing", "tag": "marble-drawer-bearing", "title": "Drawer Bearing", "description": "A glass bearing travels along its rail as local drawer content opens or retracts."},
+{"slug": "marble-drop-menu", "tag": "marble-drop-menu", "title": "Drop Menu", "description": "A glass latch opens an actual keyboard-operable single-choice menu."},
+{"slug": "marble-context-funnel", "tag": "marble-context-funnel", "title": "Context Funnel", "description": "A category selection filters actual host-supplied records and reveals matching glass beads."},
+{"slug": "marble-tooltip-shutter", "tag": "marble-tooltip-shutter", "title": "Tooltip Shutter", "description": "A real accessible tooltip opens with focus or hover and dismisses with Escape or tap."}
 ];
