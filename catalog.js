@@ -125,5 +125,8 @@ export const ITEMS=[
 {"slug": "marble-month-wheel", "tag": "marble-month-wheel", "title": "Month Wheel", "description": "The real month and configurable year determine actual month length and the optical marker."},
 {"slug": "marble-year-drum", "tag": "marble-year-drum", "title": "Year Drum", "description": "Four glass odometer drums show the chosen civil year and real leap-year day count."},
 {"slug": "marble-time-dial", "tag": "marble-time-dial", "title": "Time Dial", "description": "Clock hands rotate with the actual native minute-precision time value."},
-{"slug": "marble-time-interval", "tag": "marble-time-interval", "title": "Time Interval", "description": "A 24-hour glass dial displays the true duration of a civil time interval, including overnight."}
+{"slug": "marble-time-interval", "tag": "marble-time-interval", "title": "Time Interval", "description": "A 24-hour glass dial displays the true duration of a civil time interval, including overnight."},
+{"slug": "marble-week-compass", "tag": "marble-week-compass", "title": "Week Compass", "description": "Native ISO week selection computes actual Monday and Sunday dates."},
+{"slug": "marble-duration-nudge", "tag": "marble-duration-nudge", "title": "Duration Nudge", "description": "Exact integer-minute changes drive the glass duration position and formatted display."},
+{"slug": "marble-interval-selector", "tag": "marble-interval-selector", "title": "Interval Selector", "description": "The selected recurring interval computes actual intervals per hour without triggering background work."}
 ];
