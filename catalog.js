@@ -167,5 +167,8 @@ export const ITEMS=[
 {"slug": "marble-number-entry", "tag": "marble-number-entry", "title": "Number Entry", "description": "A native integer field moves a glass bead within real bounds and reports invalid input."},
 {"slug": "marble-phone-format", "tag": "marble-phone-format", "title": "Phone Format", "description": "Ten glass sockets fill with actual local numeric digits and display grouped formatting."},
 {"slug": "marble-inventory-mask", "tag": "marble-inventory-mask", "title": "Inventory Mask", "description": "Glass cells show the literal local inventory code and validate the AA-0000 pattern."},
-{"slug": "marble-required-latch", "tag": "marble-required-latch", "title": "Required Latch", "description": "A glass lock seats only when a real required local acknowledgement is checked."}
+{"slug": "marble-required-latch", "tag": "marble-required-latch", "title": "Required Latch", "description": "A glass lock seats only when a real required local acknowledgement is checked."},
+{"slug": "marble-validation-seal", "tag": "marble-validation-seal", "title": "Validation Seal", "description": "A glass seal seats in response to an actual supplied validation status."},
+{"slug": "marble-reference-code", "tag": "marble-reference-code", "title": "Reference Code", "description": "Six moving sockets show a genuine six-character local reference."},
+{"slug": "marble-text-area", "tag": "marble-text-area", "title": "Text Area", "description": "A glass reading bead follows the actual logical line count of editable multiline text."}
 ];
