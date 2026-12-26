@@ -63,7 +63,10 @@
     "./marble-tag-tray": "./controls/marble-tag-tray.js",
     "./marble-weekday-rail": "./controls/marble-weekday-rail.js",
     "./marble-size-ring": "./controls/marble-size-ring.js",
-    "./marble-aspect-frame": "./controls/marble-aspect-frame.js"
+    "./marble-aspect-frame": "./controls/marble-aspect-frame.js",
+    "./marble-speed-profile": "./controls/marble-speed-profile.js",
+    "./marble-intensity-preset": "./controls/marble-intensity-preset.js",
+    "./marble-fine-rail-slider": "./controls/marble-fine-rail-slider.js"
   },
   "files": [
     "controls",
