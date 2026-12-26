@@ -113,5 +113,8 @@ export const ITEMS=[
 {"slug": "marble-filter-clear", "tag": "marble-filter-clear", "title": "Filter Clear", "description": "Clears true selected facets and restores the exact previous selection on Undo."},
 {"slug": "marble-horizontal-tab-rail", "tag": "marble-horizontal-tab-rail", "title": "Horizontal Tab Rail", "description": "A glass bead slides along actual horizontal accessible tabs."},
 {"slug": "marble-vertical-tab-rail", "tag": "marble-vertical-tab-rail", "title": "Vertical Tab Rail", "description": "The glass bead descends a shaft as the selected real vertical panel changes."},
-{"slug": "marble-anchor-lift", "tag": "marble-anchor-lift", "title": "Anchor Lift", "description": "A glass lift moves with named sections as an actual local scroll container changes position."}
+{"slug": "marble-anchor-lift", "tag": "marble-anchor-lift", "title": "Anchor Lift", "description": "A glass lift moves with named sections as an actual local scroll container changes position."},
+{"slug": "marble-overflow-cluster", "tag": "marble-overflow-cluster", "title": "Overflow Cluster", "description": "A glass cluster reveals real local action selections and emits action events for host handling."},
+{"slug": "marble-count-down", "tag": "marble-count-down", "title": "Count Down", "description": "A real monotonic countdown empties a glass dial, with pause and reset."},
+{"slug": "marble-stopwatch-ring", "tag": "marble-stopwatch-ring", "title": "Stopwatch Ring", "description": "A glass marker travels with actual elapsed monotonic time and stops when paused."}
 ];
