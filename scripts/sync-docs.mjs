@@ -1,6 +1,6 @@
 import {readFile,writeFile} from 'node:fs/promises';
 import {ITEMS,TARGET} from '../catalog.js';
-const table=ITEMS.map((i,n)=>`| ${n+1} | [${i.title}](demo.html?control=${i.slug}) | ${i.description.replaceAll('|','\\|')} |`).join('\n');
+const table=ITEMS.map((i,n)=>`| ${n+1} | [${i.title}](https://brajesh31-dev.github.io/marble-flux-controls/demo.html?control=${i.slug}) | ${i.description.replaceAll('|','\\|')} |`).join('\n');
 const readme=await readFile('README.md','utf8');
 const updated=readme.replace(/## (?:Pilot )?[Cc]atalog[\s\S]*?(?=\n## Use)/,`## Catalog\n${ITEMS.length} of ${TARGET} planned controls. This number describes the source catalog, not release status.\n\n| No. | Control | Function |\n|---:|---|---|\n${table}\n`);
 await writeFile('README.md',updated);
