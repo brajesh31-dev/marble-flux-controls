@@ -171,7 +171,10 @@
     "./marble-character-counter": "./controls/marble-character-counter.js",
     "./marble-password-iris": "./controls/marble-password-iris.js",
     "./marble-copy-value": "./controls/marble-copy-value.js",
-    "./marble-input-clear": "./controls/marble-input-clear.js"
+    "./marble-input-clear": "./controls/marble-input-clear.js",
+    "./marble-email-seal": "./controls/marble-email-seal.js",
+    "./marble-url-bridge": "./controls/marble-url-bridge.js",
+    "./marble-number-entry": "./controls/marble-number-entry.js"
   },
   "files": [
     "controls",
