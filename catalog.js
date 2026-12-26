@@ -68,5 +68,8 @@ export const ITEMS=[
 {"slug": "marble-coordinate-grid", "tag": "marble-coordinate-grid", "title": "Coordinate Grid", "description": "A glass token moves to a selected integer column and row on a 5\u00d75 native radio grid."},
 {"slug": "marble-distance-counter", "tag": "marble-distance-counter", "title": "Distance Counter", "description": "Glass odometer drums roll with real canonical meter increments and reversible distance steps."},
 {"slug": "marble-quantity-cylinder", "tag": "marble-quantity-cylinder", "title": "Quantity Cylinder", "description": "A glass magazine fills exactly one sphere per selected integer quantity."},
-{"slug": "marble-volume-resonator", "tag": "marble-volume-resonator", "title": "Volume Resonator", "description": "Optical rings follow real media volume without starting audio playback."}
+{"slug": "marble-volume-resonator", "tag": "marble-volume-resonator", "title": "Volume Resonator", "description": "Optical rings follow real media volume without starting audio playback."},
+{"slug": "marble-speed-scale", "tag": "marble-speed-scale", "title": "Speed Scale", "description": "The calibrated needle follows canonical km/h and calculates true mph."},
+{"slug": "marble-temperature-column", "tag": "marble-temperature-column", "title": "Temperature Column", "description": "A glass column rises with Celsius setting and converts to Fahrenheit."},
+{"slug": "marble-percent-tube", "tag": "marble-percent-tube", "title": "Percent Tube", "description": "A real percent range drives a fluid meniscus from empty to full."}
 ];
