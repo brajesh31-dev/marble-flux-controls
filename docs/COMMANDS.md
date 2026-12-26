@@ -97,3 +97,6 @@ Umbrella: `npm install @brajesh31-dev/marble-flux-controls`.
 | Crop Jaws | `npm install @brajesh31-dev/marble-crop-jaws` | `<marble-crop-jaws>` |
 | Precision Decimal | `npm install @brajesh31-dev/marble-precision-decimal` | `<marble-precision-decimal>` |
 | Pressure Preference | `npm install @brajesh31-dev/marble-pressure-preference` | `<marble-pressure-preference>` |
+| Relative Gain | `npm install @brajesh31-dev/marble-relative-gain` | `<marble-relative-gain>` |
+| Signed Offset | `npm install @brajesh31-dev/marble-signed-offset` | `<marble-signed-offset>` |
+| Unit Range | `npm install @brajesh31-dev/marble-unit-range` | `<marble-unit-range>` |
