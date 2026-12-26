@@ -133,3 +133,6 @@ Umbrella: `npm install @brajesh31-dev/marble-flux-controls`.
 | Complete Stage | `npm install @brajesh31-dev/marble-complete-stage` | `<marble-complete-stage>` |
 | Date Disc | `npm install @brajesh31-dev/marble-date-disc` | `<marble-date-disc>` |
 | Month Wheel | `npm install @brajesh31-dev/marble-month-wheel` | `<marble-month-wheel>` |
+| Year Drum | `npm install @brajesh31-dev/marble-year-drum` | `<marble-year-drum>` |
+| Time Dial | `npm install @brajesh31-dev/marble-time-dial` | `<marble-time-dial>` |
+| Time Interval | `npm install @brajesh31-dev/marble-time-interval` | `<marble-time-interval>` |
