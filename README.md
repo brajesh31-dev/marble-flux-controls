@@ -5,7 +5,7 @@
 - [Installation](docs/INSTALL.md) · [API](docs/API.md) · [Individual commands](docs/COMMANDS.md) · [Motion design](docs/CHOREOGRAPHY.md) · [Accessibility](docs/ACCESSIBILITY.md) · [Architecture](docs/ARCHITECTURE.md) · [Testing](docs/TESTING.md)
 
 ## Catalog
-193 of 217 planned controls. This number describes the source catalog, not release status.
+197 of 217 planned controls. This number describes the source catalog, not release status.
 
 | No. | Control | Function |
 |---:|---|---|
@@ -202,6 +202,10 @@
 | 191 | [Item Swap](demo.html?control=marble-item-swap) | Two original glass balls exchange actual local record IDs and reverse on the next swap. |
 | 192 | [Slot Allocation](demo.html?control=marble-slot-allocation) | Move two unique tokens among three sockets, with identities and capacity preserved. |
 | 193 | [Capacity Counter](demo.html?control=marble-capacity-counter) | Glass sockets fill only for real bounded integer occupation. |
+| 194 | [Add Record](demo.html?control=marble-add-record) | A glass bead seats for each actual unique local record within bounded capacity. |
+| 195 | [Remove Confirm](demo.html?control=marble-remove-confirm) | A glass token moves to a gate for explicit confirmation before local removal. |
+| 196 | [Undo Removal](demo.html?control=marble-undo-removal) | A glass token withdraws on local removal and is reinserted at its exact prior index on undo. |
+| 197 | [Rename Draft](demo.html?control=marble-rename-draft) | A glass indicator marks an unapplied name; the actual stored name changes only on apply. |
 
 ## Use in any website
 Download a single module, load it with `type="module"`, and use its custom element inside your real form. MIT · Brajesh Kumar.
