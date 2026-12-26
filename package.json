@@ -126,7 +126,10 @@
     "./marble-anchor-lift": "./controls/marble-anchor-lift.js",
     "./marble-overflow-cluster": "./controls/marble-overflow-cluster.js",
     "./marble-count-down": "./controls/marble-count-down.js",
-    "./marble-stopwatch-ring": "./controls/marble-stopwatch-ring.js"
+    "./marble-stopwatch-ring": "./controls/marble-stopwatch-ring.js",
+    "./marble-split-marker": "./controls/marble-split-marker.js",
+    "./marble-lap-socket": "./controls/marble-lap-socket.js",
+    "./marble-progress-column": "./controls/marble-progress-column.js"
   },
   "files": [
     "controls",
