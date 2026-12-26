@@ -189,7 +189,10 @@
     "./marble-text-import": "./controls/marble-text-import.js",
     "./marble-json-validation": "./controls/marble-json-validation.js",
     "./marble-csv-validation": "./controls/marble-csv-validation.js",
-    "./marble-text-download": "./controls/marble-text-download.js"
+    "./marble-text-download": "./controls/marble-text-download.js",
+    "./marble-json-download": "./controls/marble-json-download.js",
+    "./marble-csv-download": "./controls/marble-csv-download.js",
+    "./marble-record-choice": "./controls/marble-record-choice.js"
   },
   "files": [
     "controls",
