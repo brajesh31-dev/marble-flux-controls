@@ -170,5 +170,8 @@ export const ITEMS=[
 {"slug": "marble-required-latch", "tag": "marble-required-latch", "title": "Required Latch", "description": "A glass lock seats only when a real required local acknowledgement is checked."},
 {"slug": "marble-validation-seal", "tag": "marble-validation-seal", "title": "Validation Seal", "description": "A glass seal seats in response to an actual supplied validation status."},
 {"slug": "marble-reference-code", "tag": "marble-reference-code", "title": "Reference Code", "description": "Six moving sockets show a genuine six-character local reference."},
-{"slug": "marble-text-area", "tag": "marble-text-area", "title": "Text Area", "description": "A glass reading bead follows the actual logical line count of editable multiline text."}
+{"slug": "marble-text-area", "tag": "marble-text-area", "title": "Text Area", "description": "A glass reading bead follows the actual logical line count of editable multiline text."},
+{"slug": "marble-tag-entry", "tag": "marble-tag-entry", "title": "Tag Entry", "description": "Glass tokens represent normalized unique local tags with real add and remove."},
+{"slug": "marble-file-intake", "tag": "marble-file-intake", "title": "File Intake", "description": "A glass core seats when a real local File is selected; no upload."},
+{"slug": "marble-file-remove", "tag": "marble-file-remove", "title": "File Remove", "description": "A glass attachment token withdraws on actual local removal and restores the same file on undo."}
 ];
