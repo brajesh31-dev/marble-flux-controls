@@ -5,7 +5,7 @@
 - [Installation](docs/INSTALL.md) · [API](docs/API.md) · [Individual commands](docs/COMMANDS.md) · [Motion design](docs/CHOREOGRAPHY.md) · [Accessibility](docs/ACCESSIBILITY.md) · [Architecture](docs/ARCHITECTURE.md) · [Testing](docs/TESTING.md)
 
 ## Catalog
-36 of 217 planned controls. This number describes the source catalog, not release status.
+39 of 217 planned controls. This number describes the source catalog, not release status.
 
 | No. | Control | Function |
 |---:|---|---|
@@ -45,6 +45,9 @@
 | 34 | [Direction Compass](demo.html?control=marble-direction-compass) | A magnetic glass needle points to the real cardinal heading selected by native radio. |
 | 35 | [Nine-Point Anchor](demo.html?control=marble-nine-point-anchor) | The glass reticle moves to exact native 3×3 anchor coordinates. |
 | 36 | [Multi-Bead Select](demo.html?control=marble-multi-bead-select) | Individual glass tokens seat into separate wells according to true checkbox selections. |
+| 37 | [Select All Tray](demo.html?control=marble-select-all-tray) | A master native checkbox reflects mixed or complete selection of actual glass beads. |
+| 38 | [Mixed State Clutch](demo.html?control=marble-mixed-state-clutch) | A glass clutch cycles real native unchecked, indeterminate and checked states. |
+| 39 | [Token Radio](demo.html?control=marble-token-radio) | Caller-supplied token records are selectable through genuine single-selection native radios. |
 
 ## Use in any website
 Download a single module, load it with `type="module"`, and use its custom element inside your real form. MIT · Brajesh Kumar.
