@@ -195,7 +195,10 @@
     "./marble-record-choice": "./controls/marble-record-choice.js",
     "./marble-row-check": "./controls/marble-row-check.js",
     "./marble-form-reset": "./controls/marble-form-reset.js",
-    "./marble-range-reset": "./controls/marble-range-reset.js"
+    "./marble-range-reset": "./controls/marble-range-reset.js",
+    "./marble-focus-return": "./controls/marble-focus-return.js",
+    "./marble-drag-reorder": "./controls/marble-drag-reorder.js",
+    "./marble-keyboard-reorder": "./controls/marble-keyboard-reorder.js"
   },
   "files": [
     "controls",
