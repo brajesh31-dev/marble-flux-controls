@@ -76,3 +76,6 @@ Umbrella: `npm install @brajesh31-dev/marble-flux-controls`.
 | Optical Zoom | `npm install @brajesh31-dev/marble-optical-zoom` | `<marble-optical-zoom>` |
 | Angle Detent | `npm install @brajesh31-dev/marble-angle-detent` | `<marble-angle-detent>` |
 | Coordinate Grid | `npm install @brajesh31-dev/marble-coordinate-grid` | `<marble-coordinate-grid>` |
+| Distance Counter | `npm install @brajesh31-dev/marble-distance-counter` | `<marble-distance-counter>` |
+| Quantity Cylinder | `npm install @brajesh31-dev/marble-quantity-cylinder` | `<marble-quantity-cylinder>` |
+| Volume Resonator | `npm install @brajesh31-dev/marble-volume-resonator` | `<marble-volume-resonator>` |
