@@ -218,7 +218,11 @@
     "./marble-notice-undo": "./controls/marble-notice-undo.js",
     "./marble-checklist-review": "./controls/marble-checklist-review.js",
     "./marble-checklist-reset": "./controls/marble-checklist-reset.js",
-    "./marble-review-confirm": "./controls/marble-review-confirm.js"
+    "./marble-review-confirm": "./controls/marble-review-confirm.js",
+    "./marble-review-revoke": "./controls/marble-review-revoke.js",
+    "./marble-action-history": "./controls/marble-action-history.js",
+    "./marble-selection-count": "./controls/marble-selection-count.js",
+    "./marble-preference-group": "./controls/marble-preference-group.js"
   },
   "files": [
     "controls",
