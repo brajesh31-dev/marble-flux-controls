@@ -33,7 +33,10 @@
     "./marble-hide-lens": "./controls/marble-hide-lens.js",
     "./marble-bookmark-bead": "./controls/marble-bookmark-bead.js",
     "./marble-mute-clutch": "./controls/marble-mute-clutch.js",
-    "./marble-lock-cam": "./controls/marble-lock-cam.js"
+    "./marble-lock-cam": "./controls/marble-lock-cam.js",
+    "./marble-pin-socket": "./controls/marble-pin-socket.js",
+    "./marble-retry-bearing": "./controls/marble-retry-bearing.js",
+    "./marble-refresh-turbine": "./controls/marble-refresh-turbine.js"
   },
   "files": [
     "controls",
