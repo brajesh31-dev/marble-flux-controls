@@ -89,5 +89,8 @@ export const ITEMS=[
 {"slug": "marble-pressure-preference", "tag": "marble-pressure-preference", "title": "Pressure Preference", "description": "The glass press follows the selected local normalized pressure preference, not a sensor reading."},
 {"slug": "marble-relative-gain", "tag": "marble-relative-gain", "title": "Relative Gain", "description": "The scope changes an illustrated waveform by the actual linear gain corresponding to selected decibels."},
 {"slug": "marble-signed-offset", "tag": "marble-signed-offset", "title": "Signed Offset", "description": "A centered glass bead translates by an exact signed pixel offset."},
-{"slug": "marble-unit-range", "tag": "marble-unit-range", "title": "Unit Range", "description": "Two real bounds retain canonical centimeters while the display converts independently."}
+{"slug": "marble-unit-range", "tag": "marble-unit-range", "title": "Unit Range", "description": "Two real bounds retain canonical centimeters while the display converts independently."},
+{"slug": "marble-accordion-pivot", "tag": "marble-accordion-pivot", "title": "Accordion Pivot", "description": "One actual slotted section opens at a time; each glass pivot rotates with expansion."},
+{"slug": "marble-disclosure-hinge", "tag": "marble-disclosure-hinge", "title": "Disclosure Hinge", "description": "A glass hinge turns with actual native details content and reverses on Escape."},
+{"slug": "marble-drawer-bearing", "tag": "marble-drawer-bearing", "title": "Drawer Bearing", "description": "A glass bearing travels along its rail as local drawer content opens or retracts."}
 ];
