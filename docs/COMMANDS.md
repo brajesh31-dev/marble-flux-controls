@@ -109,3 +109,6 @@ Umbrella: `npm install @brajesh31-dev/marble-flux-controls`.
 | Breadcrumb Path | `npm install @brajesh31-dev/marble-breadcrumb-path` | `<marble-breadcrumb-path>` |
 | Page Wheel | `npm install @brajesh31-dev/marble-page-wheel` | `<marble-page-wheel>` |
 | Mobile Nav Gate | `npm install @brajesh31-dev/marble-mobile-nav-gate` | `<marble-mobile-nav-gate>` |
+| Search Aperture | `npm install @brajesh31-dev/marble-search-aperture` | `<marble-search-aperture>` |
+| Suggestion Track | `npm install @brajesh31-dev/marble-suggestion-track` | `<marble-suggestion-track>` |
+| History Return | `npm install @brajesh31-dev/marble-history-return` | `<marble-history-return>` |
