@@ -144,7 +144,10 @@
     "./marble-repeat-days": "./controls/marble-repeat-days.js",
     "./marble-calendar-step": "./controls/marble-calendar-step.js",
     "./marble-elapsed-display": "./controls/marble-elapsed-display.js",
-    "./marble-deadline-marker": "./controls/marble-deadline-marker.js"
+    "./marble-deadline-marker": "./controls/marble-deadline-marker.js",
+    "./marble-transfer-progress": "./controls/marble-transfer-progress.js",
+    "./marble-completion-tally": "./controls/marble-completion-tally.js",
+    "./marble-compare-lens": "./controls/marble-compare-lens.js"
   },
   "files": [
     "controls",
