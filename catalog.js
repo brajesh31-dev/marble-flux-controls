@@ -208,5 +208,9 @@ export const ITEMS=[
 {"slug": "marble-notice-undo", "tag": "marble-notice-undo", "title": "Notice Undo", "description": "Restore the exact last dismissed local notice and original position."},
 {"slug": "marble-checklist-review", "tag": "marble-checklist-review", "title": "Checklist Review", "description": "Glass checklist wells seat with actual completion and review is enabled only when ready."},
 {"slug": "marble-checklist-reset", "tag": "marble-checklist-reset", "title": "Checklist Reset", "description": "Clear actual checked IDs and undo to the exact preceding snapshot."},
-{"slug": "marble-review-confirm", "tag": "marble-review-confirm", "title": "Review Confirm", "description": "A glass seal joins at real review, then changes state only on explicit confirmation."}
+{"slug": "marble-review-confirm", "tag": "marble-review-confirm", "title": "Review Confirm", "description": "A glass seal joins at real review, then changes state only on explicit confirmation."},
+{"slug": "marble-review-revoke", "tag": "marble-review-revoke", "title": "Review Revoke", "description": "A glass approval seal lifts when its genuine local review is revoked and seats again on approval."},
+{"slug": "marble-action-history", "tag": "marble-action-history", "title": "Action History", "description": "A glass timeline records actual local action labels, back/forward and branch truncation."},
+{"slug": "marble-selection-count", "tag": "marble-selection-count", "title": "Selection Count", "description": "Glass beads show exact local selected-token count and real select-all and clear."},
+{"slug": "marble-preference-group", "tag": "marble-preference-group", "title": "Preference Group", "description": "Independent glass switches toggle actual local boolean settings without changing system settings."}
 ];
