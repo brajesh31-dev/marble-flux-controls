@@ -187,3 +187,6 @@ Umbrella: `npm install @brajesh31-dev/marble-flux-controls`.
 | Extension Gate | `npm install @brajesh31-dev/marble-extension-gate` | `<marble-extension-gate>` |
 | Image Attachment | `npm install @brajesh31-dev/marble-image-attachment` | `<marble-image-attachment>` |
 | Text Import | `npm install @brajesh31-dev/marble-text-import` | `<marble-text-import>` |
+| JSON Validation | `npm install @brajesh31-dev/marble-json-validation` | `<marble-json-validation>` |
+| CSV Validation | `npm install @brajesh31-dev/marble-csv-validation` | `<marble-csv-validation>` |
+| Text Download | `npm install @brajesh31-dev/marble-text-download` | `<marble-text-download>` |
