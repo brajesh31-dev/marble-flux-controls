@@ -149,5 +149,8 @@ export const ITEMS=[
 {"slug": "marble-subtitle-shutter", "tag": "marble-subtitle-shutter", "title": "Subtitle Shutter", "description": "A glass shutter reveals or restores actual caller-supplied captions."},
 {"slug": "marble-image-fit-frame", "tag": "marble-image-fit-frame", "title": "Image Fit Frame", "description": "A porcelain frame changes actual SVG viewport fit sizing of an original illustration."},
 {"slug": "marble-caption-anchor", "tag": "marble-caption-anchor", "title": "Caption Anchor", "description": "A native position selector moves real slotted captions across a glass viewport."},
-{"slug": "marble-layer-clutch", "tag": "marble-layer-clutch", "title": "Layer Clutch", "description": "A translucent optical layer separates or returns with a real visibility switch."}
+{"slug": "marble-layer-clutch", "tag": "marble-layer-clutch", "title": "Layer Clutch", "description": "A translucent optical layer separates or returns with a real visibility switch."},
+{"slug": "marble-focus-depth", "tag": "marble-focus-depth", "title": "Focus Depth", "description": "An optical reticle selects a real clear focal plane while other glass beads blur."},
+{"slug": "marble-text-alignment", "tag": "marble-text-alignment", "title": "Text Alignment", "description": "A moving registration bead marks the actual alignment of supplied text."},
+{"slug": "marble-text-case", "tag": "marble-text-case", "title": "Text Case", "description": "A glass type roller reversibly changes real CSS text case."}
 ];
