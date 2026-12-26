@@ -182,5 +182,8 @@ export const ITEMS=[
 {"slug": "marble-text-download", "tag": "marble-text-download", "title": "Text Download", "description": "A glass bead rolls out when the browser requests an exact local UTF-8 download."},
 {"slug": "marble-json-download", "tag": "marble-json-download", "title": "JSON Download", "description": "A glass parcel seats when a validated local JSON download is requested."},
 {"slug": "marble-csv-download", "tag": "marble-csv-download", "title": "CSV Download", "description": "An original porcelain sheet lifts when serialized local CSV is downloaded."},
-{"slug": "marble-record-choice", "tag": "marble-record-choice", "title": "Record Choice", "description": "Glass beads seat beside the actual unique caller-supplied record ID."}
+{"slug": "marble-record-choice", "tag": "marble-record-choice", "title": "Record Choice", "description": "Glass beads seat beside the actual unique caller-supplied record ID."},
+{"slug": "marble-row-check", "tag": "marble-row-check", "title": "Row Check", "description": "Independent glass beads track actual selected record IDs without duplicates."},
+{"slug": "marble-form-reset", "tag": "marble-form-reset", "title": "Form Reset", "description": "A glass rewind button invokes genuine native reset of its associated form."},
+{"slug": "marble-range-reset", "tag": "marble-range-reset", "title": "Range Reset", "description": "A glass bead returns to its exact caller-supplied reference value."}
 ];
