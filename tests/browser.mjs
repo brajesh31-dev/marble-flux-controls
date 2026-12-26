@@ -55,7 +55,10 @@ const tests={
 'marble-unit-converter':async(c)=>{let a=c.getByRole('combobox',{name:'Length unit'});await a.selectOption('mm');assert.equal(await c.evaluate(e=>e.converted),120);await a.selectOption('m');assert.equal(await c.evaluate(e=>e.converted),.12)},
 'marble-priority-weight':async(c)=>{await c.getByRole('radio',{name:'High'}).check();assert.equal(await c.evaluate(e=>e.weight),3);await c.getByRole('radio',{name:'Low'}).check();assert.equal(await c.evaluate(e=>e.weight),1)},
 'marble-status-socket':async(c)=>{await c.getByRole('radio',{name:'Waiting'}).check();assert.equal(await c.evaluate(e=>e.value),'waiting');await c.getByRole('radio',{name:'Paused'}).check();assert.equal(await c.evaluate(e=>e.value),'paused')},
-'marble-icon-selector':async(c)=>{await c.getByRole('radio',{name:'star'}).check();assert.equal(await c.evaluate(e=>e.glyph),'☆');await c.getByRole('radio',{name:'circle'}).check();assert.equal(await c.evaluate(e=>e.glyph),'○')}
+'marble-icon-selector':async(c)=>{await c.getByRole('radio',{name:'star'}).check();assert.equal(await c.evaluate(e=>e.glyph),'☆');await c.getByRole('radio',{name:'circle'}).check();assert.equal(await c.evaluate(e=>e.glyph),'○')},
+'marble-badge-picker':async(c)=>{await c.getByRole('radio',{name:'Featured'}).check();assert.equal(await c.evaluate(e=>e.value),'featured');assert.equal(await c.locator('.stamp').textContent(),'✦');await c.getByRole('radio',{name:'New'}).check();assert.equal(await c.evaluate(e=>e.value),'new')},
+'marble-avatar-lens':async(c)=>{await c.getByRole('radio',{name:'reef'}).check();assert.equal(await c.evaluate(e=>e.value),'reef');assert.equal(await c.locator('.lens rect').getAttribute('fill'),'#8ecbbd');await c.getByRole('radio',{name:'orbit'}).check();assert.equal(await c.evaluate(e=>e.value),'orbit')},
+'marble-tag-tray':async(c)=>{await c.getByRole('checkbox',{name:'review'}).check();assert.deepEqual(await c.evaluate(e=>e.selected),['draft','review']);await c.getByRole('checkbox',{name:'draft'}).uncheck();assert.deepEqual(await c.evaluate(e=>e.selected),['review']);assert.equal(await c.locator('.well[data-active]').count(),1)}
 
 
 };
