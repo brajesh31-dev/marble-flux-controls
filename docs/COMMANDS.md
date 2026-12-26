@@ -145,3 +145,6 @@ Umbrella: `npm install @brajesh31-dev/marble-flux-controls`.
 | Calendar Step | `npm install @brajesh31-dev/marble-calendar-step` | `<marble-calendar-step>` |
 | Elapsed Display | `npm install @brajesh31-dev/marble-elapsed-display` | `<marble-elapsed-display>` |
 | Deadline Marker | `npm install @brajesh31-dev/marble-deadline-marker` | `<marble-deadline-marker>` |
+| Transfer Progress | `npm install @brajesh31-dev/marble-transfer-progress` | `<marble-transfer-progress>` |
+| Completion Tally | `npm install @brajesh31-dev/marble-completion-tally` | `<marble-completion-tally>` |
+| Compare Lens | `npm install @brajesh31-dev/marble-compare-lens` | `<marble-compare-lens>` |
