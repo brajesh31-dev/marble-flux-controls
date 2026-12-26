@@ -42,7 +42,10 @@
     "./marble-press-momentum": "./controls/marble-press-momentum.js",
     "./marble-three-well-choice": "./controls/marble-three-well-choice.js",
     "./marble-five-well-rating": "./controls/marble-five-well-rating.js",
-    "./marble-half-step-rating": "./controls/marble-half-step-rating.js"
+    "./marble-half-step-rating": "./controls/marble-half-step-rating.js",
+    "./marble-direction-compass": "./controls/marble-direction-compass.js",
+    "./marble-nine-point-anchor": "./controls/marble-nine-point-anchor.js",
+    "./marble-multi-bead-select": "./controls/marble-multi-bead-select.js"
   },
   "files": [
     "controls",
