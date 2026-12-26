@@ -31,3 +31,6 @@ Umbrella: `npm install @brajesh31-dev/marble-flux-controls`.
 | Focus Shutter | `npm install @brajesh31-dev/marble-focus-shutter` | `<marble-focus-shutter>` |
 | Reveal Window | `npm install @brajesh31-dev/marble-reveal-window` | `<marble-reveal-window>` |
 | Hide Lens | `npm install @brajesh31-dev/marble-hide-lens` | `<marble-hide-lens>` |
+| Bookmark Bead | `npm install @brajesh31-dev/marble-bookmark-bead` | `<marble-bookmark-bead>` |
+| Mute Clutch | `npm install @brajesh31-dev/marble-mute-clutch` | `<marble-mute-clutch>` |
+| Lock Cam | `npm install @brajesh31-dev/marble-lock-cam` | `<marble-lock-cam>` |
