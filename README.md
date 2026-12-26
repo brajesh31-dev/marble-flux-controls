@@ -5,7 +5,7 @@
 - [Installation](docs/INSTALL.md) · [API](docs/API.md) · [Individual commands](docs/COMMANDS.md) · [Motion design](docs/CHOREOGRAPHY.md) · [Accessibility](docs/ACCESSIBILITY.md) · [Architecture](docs/ARCHITECTURE.md) · [Testing](docs/TESTING.md)
 
 ## Catalog
-12 of 217 planned controls. This number describes the source catalog, not release status.
+15 of 217 planned controls. This number describes the source catalog, not release status.
 
 | No. | Control | Function |
 |---:|---|---|
@@ -21,6 +21,9 @@
 | 10 | [Loop Reticle](demo.html?control=marble-loop-reticle) | A glass reticle orbits the exact native 0–360° angle, with direct pointer and keyboard control. |
 | 11 | [Stop Gate](demo.html?control=marble-stop-gate) | A gate closes only when the supplied reading actually exceeds the selected threshold. |
 | 12 | [Magnetic Undo](demo.html?control=marble-magnetic-undo) | A glass bead returns to a genuinely preserved previous local value. |
+| 13 | [Return Orbit](demo.html?control=marble-return-orbit) | A glass bead follows actual back and redo through supplied local history. |
+| 14 | [Snap Confirm](demo.html?control=marble-snap-confirm) | Two glass halves seat into one sphere on real local confirmation and reverse on revocation. |
+| 15 | [Cancel Chute](demo.html?control=marble-cancel-chute) | The glass ball follows actual cancellation and restoration of a local pending action. |
 
 ## Use in any website
 Download a single module, load it with `type="module"`, and use its custom element inside your real form. MIT · Brajesh Kumar.
