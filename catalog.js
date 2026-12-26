@@ -5,5 +5,8 @@ export const ITEMS=[
  {"slug":"marble-gate-latch-check","tag":"marble-gate-latch-check","title":"Gate Latch Check","description":"A glass ball falls into its real check-state gate; the mechanical latch closes and reopens on reversal."},
 {"slug": "marble-double-detent", "tag": "marble-double-detent", "title": "Double Detent", "description": "Three native choices move a sea-glass bead to its exact recessed well."},
 {"slug": "marble-roll-hold", "tag": "marble-roll-hold", "title": "Roll Hold", "description": "A glass sphere charges during a real 700 ms hold; release activates only after the threshold."},
-{"slug": "marble-rail-stepper", "tag": "marble-rail-stepper", "title": "Rail Stepper", "description": "A glass bead moves between engraved detents as a real bounded integer changes."}
+{"slug": "marble-rail-stepper", "tag": "marble-rail-stepper", "title": "Rail Stepper", "description": "A glass bead moves between engraved detents as a real bounded integer changes."},
+{"slug": "marble-pendulum-balance", "tag": "marble-pendulum-balance", "title": "Pendulum Balance", "description": "A mechanical beam tilts according to a real conserved 100-unit allocation."},
+{"slug": "marble-split-track", "tag": "marble-split-track", "title": "Split Track", "description": "Independent constrained native bounds move two glass beads that never cross."},
+{"slug": "marble-disc-token-choice", "tag": "marble-disc-token-choice", "title": "Disc Token Choice", "description": "Three original glass discs physically seat as actual token IDs are selected."}
 ];
