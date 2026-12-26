@@ -5,7 +5,7 @@
 - [Installation](docs/INSTALL.md) · [API](docs/API.md) · [Individual commands](docs/COMMANDS.md) · [Motion design](docs/CHOREOGRAPHY.md) · [Accessibility](docs/ACCESSIBILITY.md) · [Architecture](docs/ARCHITECTURE.md) · [Testing](docs/TESTING.md)
 
 ## Catalog
-205 of 217 planned controls. This number describes the source catalog, not release status.
+209 of 217 planned controls. This number describes the source catalog, not release status.
 
 | No. | Control | Function |
 |---:|---|---|
@@ -214,6 +214,10 @@
 | 203 | [Category Filter](demo.html?control=marble-category-filter) | Local category filtering seats only matching record tokens, preserving source data. |
 | 204 | [Record Bookmark](demo.html?control=marble-record-bookmark) | Glass bookmark tokens seat only for real selected record IDs. |
 | 205 | [Notice Dismiss](demo.html?control=marble-notice-dismiss) | An actual local notice slides out of view and returns on request. |
+| 206 | [Notice Undo](demo.html?control=marble-notice-undo) | Restore the exact last dismissed local notice and original position. |
+| 207 | [Checklist Review](demo.html?control=marble-checklist-review) | Glass checklist wells seat with actual completion and review is enabled only when ready. |
+| 208 | [Checklist Reset](demo.html?control=marble-checklist-reset) | Clear actual checked IDs and undo to the exact preceding snapshot. |
+| 209 | [Review Confirm](demo.html?control=marble-review-confirm) | A glass seal joins at real review, then changes state only on explicit confirmation. |
 
 ## Use in any website
 Download a single module, load it with `type="module"`, and use its custom element inside your real form. MIT · Brajesh Kumar.
