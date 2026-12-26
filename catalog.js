@@ -20,5 +20,8 @@ export const ITEMS=[
 {"slug": "marble-repeat-press", "tag": "marble-repeat-press", "title": "Repeat Press", "description": "An actual bounded count fills a marble tray while a press is held, then stops upon release."},
 {"slug": "marble-focus-shutter", "tag": "marble-focus-shutter", "title": "Focus Shutter", "description": "A glass shutter hides or returns actual secondary slotted content with the native focus preference."},
 {"slug": "marble-reveal-window", "tag": "marble-reveal-window", "title": "Reveal Window", "description": "Glass-ball shutters expose genuine supplied disclosure content and reverse on close."},
-{"slug": "marble-hide-lens", "tag": "marble-hide-lens", "title": "Hide Lens", "description": "An opaque moving lens masks actual supplied text visually, not as encryption."}
+{"slug": "marble-hide-lens", "tag": "marble-hide-lens", "title": "Hide Lens", "description": "An opaque moving lens masks actual supplied text visually, not as encryption."},
+{"slug": "marble-bookmark-bead", "tag": "marble-bookmark-bead", "title": "Bookmark Bead", "description": "The glass bookmark token docks precisely on a genuine native bookmark state."},
+{"slug": "marble-mute-clutch", "tag": "marble-mute-clutch", "title": "Mute Clutch", "description": "The clutch separates on real mute preference, optionally controlling a caller-supplied media element."},
+{"slug": "marble-lock-cam", "tag": "marble-lock-cam", "title": "Lock Cam", "description": "A glass cam rotates and shackle seats to reflect actual local lock preference."}
 ];
