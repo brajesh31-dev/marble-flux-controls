@@ -188,5 +188,9 @@ export const ITEMS=[
 {"slug": "marble-range-reset", "tag": "marble-range-reset", "title": "Range Reset", "description": "A glass bead returns to its exact caller-supplied reference value."},
 {"slug": "marble-focus-return", "tag": "marble-focus-return", "title": "Focus Return", "description": "A glass bead moves with real focus transfer and return, including Escape."},
 {"slug": "marble-drag-reorder", "tag": "marble-drag-reorder", "title": "Drag Reorder", "description": "Move real glass tokens through an ordered list using pointer or keyboard, with bounded reversal."},
-{"slug": "marble-keyboard-reorder", "tag": "marble-keyboard-reorder", "title": "Keyboard Reorder", "description": "Native buttons and Alt-arrow keys reorder actual tasks while preserving focus."}
+{"slug": "marble-keyboard-reorder", "tag": "marble-keyboard-reorder", "title": "Keyboard Reorder", "description": "Native buttons and Alt-arrow keys reorder actual tasks while preserving focus."},
+{"slug": "marble-chip-shift", "tag": "marble-chip-shift", "title": "Chip Shift", "description": "Shift the actual selected token left or right within a bounded ordered list."},
+{"slug": "marble-item-swap", "tag": "marble-item-swap", "title": "Item Swap", "description": "Two original glass balls exchange actual local record IDs and reverse on the next swap."},
+{"slug": "marble-slot-allocation", "tag": "marble-slot-allocation", "title": "Slot Allocation", "description": "Move two unique tokens among three sockets, with identities and capacity preserved."},
+{"slug": "marble-capacity-counter", "tag": "marble-capacity-counter", "title": "Capacity Counter", "description": "Glass sockets fill only for real bounded integer occupation."}
 ];
