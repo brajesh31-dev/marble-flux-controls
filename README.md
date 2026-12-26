@@ -5,7 +5,7 @@
 - [Installation](docs/INSTALL.md) · [API](docs/API.md) · [Individual commands](docs/COMMANDS.md) · [Motion design](docs/CHOREOGRAPHY.md) · [Accessibility](docs/ACCESSIBILITY.md) · [Architecture](docs/ARCHITECTURE.md) · [Testing](docs/TESTING.md)
 
 ## Catalog
-120 of 217 planned controls. This number describes the source catalog, not release status.
+123 of 217 planned controls. This number describes the source catalog, not release status.
 
 | No. | Control | Function |
 |---:|---|---|
@@ -129,6 +129,9 @@
 | 118 | [Split Marker](demo.html?control=marble-split-marker) | Records actual elapsed split timestamps and interval differences from monotonic time. |
 | 119 | [Lap Socket](demo.html?control=marble-lap-socket) | Records and reverses real timed lap intervals with glass sockets. |
 | 120 | [Progress Column](demo.html?control=marble-progress-column) | The glass column reflects an actual supplied progress value and native progress element. |
+| 121 | [Complete Stage](demo.html?control=marble-complete-stage) | The glass socket latches actual local completion only when host readiness permits. |
+| 122 | [Date Disc](demo.html?control=marble-date-disc) | An actual validated ISO civil date drives the day disc and calendar month length. |
+| 123 | [Month Wheel](demo.html?control=marble-month-wheel) | The real month and configurable year determine actual month length and the optical marker. |
 
 ## Use in any website
 Download a single module, load it with `type="module"`, and use its custom element inside your real form. MIT · Brajesh Kumar.
