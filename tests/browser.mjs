@@ -61,7 +61,10 @@ const tests={
 'marble-tag-tray':async(c)=>{await c.getByRole('checkbox',{name:'review'}).check();assert.deepEqual(await c.evaluate(e=>e.selected),['draft','review']);await c.getByRole('checkbox',{name:'draft'}).uncheck();assert.deepEqual(await c.evaluate(e=>e.selected),['review']);assert.equal(await c.locator('.well[data-active]').count(),1)},
 'marble-weekday-rail':async(c)=>{await c.getByRole('checkbox',{name:'Tue'}).check();assert.deepEqual(await c.evaluate(e=>e.weekdays),['Mon','Tue','Wed','Fri']);await c.getByRole('checkbox',{name:'Mon'}).uncheck();assert.deepEqual(await c.evaluate(e=>e.weekdays),['Tue','Wed','Fri'])},
 'marble-size-ring':async(c)=>{await c.getByRole('radio',{name:'64 pixels'}).check();assert.equal(await c.evaluate(e=>e.value),64);assert.equal(await c.locator('.orb').evaluate(e=>e.style.getPropertyValue('--diameter')),'64px');await c.getByRole('radio',{name:'16 pixels'}).check();assert.equal(await c.evaluate(e=>e.value),16)},
-'marble-aspect-frame':async(c)=>{await c.getByRole('radio',{name:'16:9'}).check();assert.equal(await c.evaluate(e=>e.ratio),16/9);await c.getByRole('radio',{name:'9:16'}).check();assert.equal(await c.evaluate(e=>e.ratio),9/16)}
+'marble-aspect-frame':async(c)=>{await c.getByRole('radio',{name:'16:9'}).check();assert.equal(await c.evaluate(e=>e.ratio),16/9);await c.getByRole('radio',{name:'9:16'}).check();assert.equal(await c.evaluate(e=>e.ratio),9/16)},
+'marble-speed-profile':async(c)=>{await c.getByRole('radio',{name:'Fast'}).check();assert.equal(await c.evaluate(e=>e.duration),360);await c.getByRole('button',{name:'Run sample'}).click();assert.equal(await c.locator('.bead').evaluate(e=>e.getAnimations().length),1);await c.getByRole('radio',{name:'Slow'}).check();assert.equal(await c.evaluate(e=>e.duration),1400)},
+'marble-intensity-preset':async(c)=>{await c.getByRole('radio',{name:'100 percent'}).check();assert.equal(await c.evaluate(e=>e.intensity),1);await c.getByRole('radio',{name:'0 percent'}).check();assert.equal(await c.evaluate(e=>e.intensity),0)},
+'marble-fine-rail-slider':async(c)=>{let a=c.getByRole('slider');await a.press('Home');await a.press('ArrowRight');assert.equal(await c.evaluate(e=>e.value),.01);await a.press('End');assert.equal(await c.evaluate(e=>e.value),1);await a.press('ArrowLeft');assert.equal(await c.evaluate(e=>e.value),.99)}
 
 
 };
