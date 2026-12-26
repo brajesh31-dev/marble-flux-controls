@@ -5,7 +5,7 @@
 - [Installation](docs/INSTALL.md) · [API](docs/API.md) · [Individual commands](docs/COMMANDS.md) · [Motion design](docs/CHOREOGRAPHY.md) · [Accessibility](docs/ACCESSIBILITY.md) · [Architecture](docs/ARCHITECTURE.md) · [Testing](docs/TESTING.md)
 
 ## Catalog
-51 of 217 planned controls. This number describes the source catalog, not release status.
+54 of 217 planned controls. This number describes the source catalog, not release status.
 
 | No. | Control | Function |
 |---:|---|---|
@@ -60,6 +60,9 @@
 | 49 | [Badge Picker](demo.html?control=marble-badge-picker) | A glass stamp prints the actual selected badge on a local medallion. |
 | 50 | [Avatar Lens](demo.html?control=marble-avatar-lens) | An optical lens flips between original SVG avatar choices. |
 | 51 | [Tag Tray](demo.html?control=marble-tag-tray) | Native multi-selection tags seat individual glass chips into a tray. |
+| 52 | [Weekday Rail](demo.html?control=marble-weekday-rail) | Recurring weekday checkboxes roll selected beads into the weekly track. |
+| 53 | [Size Ring](demo.html?control=marble-size-ring) | A glass specimen expands to the exact chosen pixel diameter. |
+| 54 | [Aspect Frame](demo.html?control=marble-aspect-frame) | Optical glass jaws shape a preview to the actual selected aspect ratio. |
 
 ## Use in any website
 Download a single module, load it with `type="module"`, and use its custom element inside your real form. MIT · Brajesh Kumar.
