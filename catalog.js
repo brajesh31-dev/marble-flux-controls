@@ -161,5 +161,8 @@ export const ITEMS=[
 {"slug": "marble-character-counter", "tag": "marble-character-counter", "title": "Character Counter", "description": "A glass fill rail counts real Unicode code points and reports over-limit input."},
 {"slug": "marble-password-iris", "tag": "marble-password-iris", "title": "Password Iris", "description": "A glass iris opens and closes actual password visibility; the demo hides submitted text."},
 {"slug": "marble-copy-value", "tag": "marble-copy-value", "title": "Copy Value", "description": "A glass stack seats when an explicit local clipboard write actually succeeds."},
-{"slug": "marble-input-clear", "tag": "marble-input-clear", "title": "Input Clear", "description": "The glass bead moves when actual input is cleared, then restores the preceding value on undo."}
+{"slug": "marble-input-clear", "tag": "marble-input-clear", "title": "Input Clear", "description": "The glass bead moves when actual input is cleared, then restores the preceding value on undo."},
+{"slug": "marble-email-seal", "tag": "marble-email-seal", "title": "Email Seal", "description": "A real email-format result seats the glass seal; it does not verify address ownership."},
+{"slug": "marble-url-bridge", "tag": "marble-url-bridge", "title": "URL Bridge", "description": "Two glass bridge spans connect when the supplied HTTP(S) address has valid syntax."},
+{"slug": "marble-number-entry", "tag": "marble-number-entry", "title": "Number Entry", "description": "A native integer field moves a glass bead within real bounds and reports invalid input."}
 ];
