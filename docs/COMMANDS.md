@@ -40,3 +40,6 @@ Umbrella: `npm install @brajesh31-dev/marble-flux-controls`.
 | Play Freeze | `npm install @brajesh31-dev/marble-play-freeze` | `<marble-play-freeze>` |
 | Reset Spring | `npm install @brajesh31-dev/marble-reset-spring` | `<marble-reset-spring>` |
 | Press Momentum | `npm install @brajesh31-dev/marble-press-momentum` | `<marble-press-momentum>` |
+| Three-Well Choice | `npm install @brajesh31-dev/marble-three-well-choice` | `<marble-three-well-choice>` |
+| Five-Well Rating | `npm install @brajesh31-dev/marble-five-well-rating` | `<marble-five-well-rating>` |
+| Half-Step Rating | `npm install @brajesh31-dev/marble-half-step-rating` | `<marble-half-step-rating>` |
