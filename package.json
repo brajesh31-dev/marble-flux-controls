@@ -15,7 +15,10 @@
     "./marble-gate-latch-check": "./controls/marble-gate-latch-check.js",
     "./marble-double-detent": "./controls/marble-double-detent.js",
     "./marble-roll-hold": "./controls/marble-roll-hold.js",
-    "./marble-rail-stepper": "./controls/marble-rail-stepper.js"
+    "./marble-rail-stepper": "./controls/marble-rail-stepper.js",
+    "./marble-pendulum-balance": "./controls/marble-pendulum-balance.js",
+    "./marble-split-track": "./controls/marble-split-track.js",
+    "./marble-disc-token-choice": "./controls/marble-disc-token-choice.js"
   },
   "files": [
     "controls",
