@@ -5,7 +5,7 @@
 - [Installation](docs/INSTALL.md) · [API](docs/API.md) · [Individual commands](docs/COMMANDS.md) · [Motion design](docs/CHOREOGRAPHY.md) · [Accessibility](docs/ACCESSIBILITY.md) · [Architecture](docs/ARCHITECTURE.md) · [Testing](docs/TESTING.md)
 
 ## Catalog
-117 of 217 planned controls. This number describes the source catalog, not release status.
+120 of 217 planned controls. This number describes the source catalog, not release status.
 
 | No. | Control | Function |
 |---:|---|---|
@@ -126,6 +126,9 @@
 | 115 | [Overflow Cluster](demo.html?control=marble-overflow-cluster) | A glass cluster reveals real local action selections and emits action events for host handling. |
 | 116 | [Count Down](demo.html?control=marble-count-down) | A real monotonic countdown empties a glass dial, with pause and reset. |
 | 117 | [Stopwatch Ring](demo.html?control=marble-stopwatch-ring) | A glass marker travels with actual elapsed monotonic time and stops when paused. |
+| 118 | [Split Marker](demo.html?control=marble-split-marker) | Records actual elapsed split timestamps and interval differences from monotonic time. |
+| 119 | [Lap Socket](demo.html?control=marble-lap-socket) | Records and reverses real timed lap intervals with glass sockets. |
+| 120 | [Progress Column](demo.html?control=marble-progress-column) | The glass column reflects an actual supplied progress value and native progress element. |
 
 ## Use in any website
 Download a single module, load it with `type="module"`, and use its custom element inside your real form. MIT · Brajesh Kumar.
