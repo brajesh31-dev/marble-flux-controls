@@ -54,7 +54,10 @@
     "./marble-typeface-sample": "./controls/marble-typeface-sample.js",
     "./marble-locale-ring": "./controls/marble-locale-ring.js",
     "./marble-currency-formatter": "./controls/marble-currency-formatter.js",
-    "./marble-unit-converter": "./controls/marble-unit-converter.js"
+    "./marble-unit-converter": "./controls/marble-unit-converter.js",
+    "./marble-priority-weight": "./controls/marble-priority-weight.js",
+    "./marble-status-socket": "./controls/marble-status-socket.js",
+    "./marble-icon-selector": "./controls/marble-icon-selector.js"
   },
   "files": [
     "controls",
