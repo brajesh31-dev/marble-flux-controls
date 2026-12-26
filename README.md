@@ -5,7 +5,7 @@
 - [Installation](docs/INSTALL.md) · [API](docs/API.md) · [Individual commands](docs/COMMANDS.md) · [Motion design](docs/CHOREOGRAPHY.md) · [Accessibility](docs/ACCESSIBILITY.md) · [Architecture](docs/ARCHITECTURE.md) · [Testing](docs/TESTING.md)
 
 ## Catalog
-174 of 217 planned controls. This number describes the source catalog, not release status.
+177 of 217 planned controls. This number describes the source catalog, not release status.
 
 | No. | Control | Function |
 |---:|---|---|
@@ -183,6 +183,9 @@
 | 172 | [Tag Entry](demo.html?control=marble-tag-entry) | Glass tokens represent normalized unique local tags with real add and remove. |
 | 173 | [File Intake](demo.html?control=marble-file-intake) | A glass core seats when a real local File is selected; no upload. |
 | 174 | [File Remove](demo.html?control=marble-file-remove) | A glass attachment token withdraws on actual local removal and restores the same file on undo. |
+| 175 | [Extension Gate](demo.html?control=marble-extension-gate) | A glass gate opens only for the supplied allowed local filename extension. |
+| 176 | [Image Attachment](demo.html?control=marble-image-attachment) | A glass frame reveals an actual decoded local image, with size and format limits. |
+| 177 | [Text Import](demo.html?control=marble-text-import) | A glass reading bead moves when actual UTF-8 text is imported locally. |
 
 ## Use in any website
 Download a single module, load it with `type="module"`, and use its custom element inside your real form. MIT · Brajesh Kumar.
