@@ -124,3 +124,6 @@ Umbrella: `npm install @brajesh31-dev/marble-flux-controls`.
 | Horizontal Tab Rail | `npm install @brajesh31-dev/marble-horizontal-tab-rail` | `<marble-horizontal-tab-rail>` |
 | Vertical Tab Rail | `npm install @brajesh31-dev/marble-vertical-tab-rail` | `<marble-vertical-tab-rail>` |
 | Anchor Lift | `npm install @brajesh31-dev/marble-anchor-lift` | `<marble-anchor-lift>` |
+| Overflow Cluster | `npm install @brajesh31-dev/marble-overflow-cluster` | `<marble-overflow-cluster>` |
+| Count Down | `npm install @brajesh31-dev/marble-count-down` | `<marble-count-down>` |
+| Stopwatch Ring | `npm install @brajesh31-dev/marble-stopwatch-ring` | `<marble-stopwatch-ring>` |
