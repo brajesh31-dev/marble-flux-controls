@@ -219,3 +219,7 @@ Umbrella: `npm install @brajesh31-dev/marble-flux-controls`.
 | Checklist Review | `npm install @brajesh31-dev/marble-checklist-review` | `<marble-checklist-review>` |
 | Checklist Reset | `npm install @brajesh31-dev/marble-checklist-reset` | `<marble-checklist-reset>` |
 | Review Confirm | `npm install @brajesh31-dev/marble-review-confirm` | `<marble-review-confirm>` |
+| Review Revoke | `npm install @brajesh31-dev/marble-review-revoke` | `<marble-review-revoke>` |
+| Action History | `npm install @brajesh31-dev/marble-action-history` | `<marble-action-history>` |
+| Selection Count | `npm install @brajesh31-dev/marble-selection-count` | `<marble-selection-count>` |
+| Preference Group | `npm install @brajesh31-dev/marble-preference-group` | `<marble-preference-group>` |
