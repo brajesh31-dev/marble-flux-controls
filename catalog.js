@@ -41,5 +41,8 @@ export const ITEMS=[
 {"slug": "marble-token-radio", "tag": "marble-token-radio", "title": "Token Radio", "description": "Caller-supplied token records are selectable through genuine single-selection native radios."},
 {"slug": "marble-color-lens-choice", "tag": "marble-color-lens-choice", "title": "Color Lens Choice", "description": "Actual native hex selection refracts the original glass lens with the chosen color."},
 {"slug": "marble-theme-disc", "tag": "marble-theme-disc", "title": "Theme Disc", "description": "A glass disc and real palette sample follow light, dark or system auto preference."},
-{"slug": "marble-typeface-sample", "tag": "marble-typeface-sample", "title": "Typeface Sample", "description": "A glass magnifier travels across text as its actual system typeface changes."}
+{"slug": "marble-typeface-sample", "tag": "marble-typeface-sample", "title": "Typeface Sample", "description": "A glass magnifier travels across text as its actual system typeface changes."},
+{"slug": "marble-locale-ring", "tag": "marble-locale-ring", "title": "Locale Ring", "description": "Real Intl number and date formatting follows the selected native locale."},
+{"slug": "marble-currency-formatter", "tag": "marble-currency-formatter", "title": "Currency Formatter", "description": "A glass coin changes with real currency formatting, never exchange-rate conversion."},
+{"slug": "marble-unit-converter", "tag": "marble-unit-converter", "title": "Unit Converter", "description": "A glass ruler changes scale as the true canonical length converts across units."}
 ];
