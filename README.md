@@ -5,7 +5,7 @@
 - [Installation](docs/INSTALL.md) · [API](docs/API.md) · [Individual commands](docs/COMMANDS.md) · [Motion design](docs/CHOREOGRAPHY.md) · [Accessibility](docs/ACCESSIBILITY.md) · [Architecture](docs/ARCHITECTURE.md) · [Testing](docs/TESTING.md)
 
 ## Catalog
-197 of 217 planned controls. This number describes the source catalog, not release status.
+201 of 217 planned controls. This number describes the source catalog, not release status.
 
 | No. | Control | Function |
 |---:|---|---|
@@ -206,6 +206,10 @@
 | 195 | [Remove Confirm](demo.html?control=marble-remove-confirm) | A glass token moves to a gate for explicit confirmation before local removal. |
 | 196 | [Undo Removal](demo.html?control=marble-undo-removal) | A glass token withdraws on local removal and is reinserted at its exact prior index on undo. |
 | 197 | [Rename Draft](demo.html?control=marble-rename-draft) | A glass indicator marks an unapplied name; the actual stored name changes only on apply. |
+| 198 | [Draft Save](demo.html?control=marble-draft-save) | A glass bead seats only when the local draft is explicitly committed to its snapshot. |
+| 199 | [Draft Restore](demo.html?control=marble-draft-restore) | A glass return rail restores the exact supplied local snapshot to the editable draft. |
+| 200 | [Editable Caption](demo.html?control=marble-editable-caption) | A live original scene shows real plain-text caption edits and hides empty captions. |
+| 201 | [Record Search](demo.html?control=marble-record-search) | An optical lens reacts to real local record filtering, without network access. |
 
 ## Use in any website
 Download a single module, load it with `type="module"`, and use its custom element inside your real form. MIT · Brajesh Kumar.
