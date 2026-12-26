@@ -5,7 +5,7 @@
 - [Installation](docs/INSTALL.md) · [API](docs/API.md) · [Individual commands](docs/COMMANDS.md) · [Motion design](docs/CHOREOGRAPHY.md) · [Accessibility](docs/ACCESSIBILITY.md) · [Architecture](docs/ARCHITECTURE.md) · [Testing](docs/TESTING.md)
 
 ## Catalog
-156 of 217 planned controls. This number describes the source catalog, not release status.
+159 of 217 planned controls. This number describes the source catalog, not release status.
 
 | No. | Control | Function |
 |---:|---|---|
@@ -165,6 +165,9 @@
 | 154 | [Bold Latch](demo.html?control=marble-bold-latch) | A glass platen engages a real bold font weight and releases on reversal. |
 | 155 | [Underline Rail](demo.html?control=marble-underline-rail) | A bead rolls along its rail as real text decoration is enabled or disabled. |
 | 156 | [Font Weight](demo.html?control=marble-font-weight) | A pair of glass dies compress according to actual CSS font weight. |
+| 157 | [Letter Tracking](demo.html?control=marble-letter-tracking) | Glass calipers indicate actual CSS letter spacing in half-pixel increments. |
+| 158 | [Wrap Preference](demo.html?control=marble-wrap-preference) | A moving glass roller toggles actual text wrapping without deleting content. |
+| 159 | [Character Counter](demo.html?control=marble-character-counter) | A glass fill rail counts real Unicode code points and reports over-limit input. |
 
 ## Use in any website
 Download a single module, load it with `type="module"`, and use its custom element inside your real form. MIT · Brajesh Kumar.
