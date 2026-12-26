@@ -133,7 +133,10 @@ const tests={
 'marble-month-wheel':async(c)=>{await c.evaluate(e=>e.setAttribute('year','2024'));await c.getByRole('combobox',{name:'Month wheel'}).selectOption('2');assert.equal(await c.evaluate(e=>e.days),29);await c.evaluate(e=>e.setAttribute('year','2025'));assert.equal(await c.evaluate(e=>e.days),28)},
 'marble-year-drum':async(c)=>{let a=c.getByRole('spinbutton',{name:'Year'});await a.fill('2000');await a.press('Tab');assert.equal(await c.evaluate(e=>e.leap),true);await a.fill('1900');await a.press('Tab');assert.equal(await c.evaluate(e=>e.leap),false);assert.ok(await c.getByRole('button',{name:'Previous year'}).isDisabled())},
 'marble-time-dial':async(c)=>{await c.locator('input').fill('23:45');assert.equal(await c.evaluate(e=>e.minutes),1425);assert.equal(await c.locator('.minute').evaluate(e=>e.style.getPropertyValue('--a')),'270deg')},
-'marble-time-interval':async(c)=>{await c.getByLabel('Start time').fill('22:00');await c.getByLabel('End time').fill('02:30');assert.equal(await c.evaluate(e=>e.duration),270);assert.equal(await c.evaluate(e=>e.overnight),true);await c.getByLabel('End time').fill('22:00');assert.equal(await c.evaluate(e=>e.duration),0)}
+'marble-time-interval':async(c)=>{await c.getByLabel('Start time').fill('22:00');await c.getByLabel('End time').fill('02:30');assert.equal(await c.evaluate(e=>e.duration),270);assert.equal(await c.evaluate(e=>e.overnight),true);await c.getByLabel('End time').fill('22:00');assert.equal(await c.evaluate(e=>e.duration),0)},
+'marble-week-compass':async(c)=>{await c.locator('input').fill('2020-W53');assert.deepEqual(await c.evaluate(e=>e.dates),{monday:'2020-12-28',sunday:'2021-01-03'});await c.evaluate(e=>e.value='2021-W53');assert.equal(await c.evaluate(e=>e.value),'2020-W53')},
+'marble-duration-nudge':async(c)=>{await c.getByRole('button',{name:'Add 15 minutes',exact:true}).click();assert.equal(await c.evaluate(e=>e.seconds),3600);await c.getByRole('button',{name:'Subtract 1 minutes',exact:true}).click();assert.equal(await c.evaluate(e=>e.value),59)},
+'marble-interval-selector':async(c)=>{await c.getByRole('radio',{name:'15 seconds',exact:true}).check();assert.equal(await c.evaluate(e=>e.intervalsPerHour),240);await c.getByRole('radio',{name:'300 seconds',exact:true}).check();assert.equal(await c.evaluate(e=>e.intervalsPerHour),12)}
 
 
 };
