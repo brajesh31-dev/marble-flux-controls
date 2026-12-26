@@ -34,3 +34,6 @@ Umbrella: `npm install @brajesh31-dev/marble-flux-controls`.
 | Bookmark Bead | `npm install @brajesh31-dev/marble-bookmark-bead` | `<marble-bookmark-bead>` |
 | Mute Clutch | `npm install @brajesh31-dev/marble-mute-clutch` | `<marble-mute-clutch>` |
 | Lock Cam | `npm install @brajesh31-dev/marble-lock-cam` | `<marble-lock-cam>` |
+| Pin Socket | `npm install @brajesh31-dev/marble-pin-socket` | `<marble-pin-socket>` |
+| Retry Bearing | `npm install @brajesh31-dev/marble-retry-bearing` | `<marble-retry-bearing>` |
+| Refresh Turbine | `npm install @brajesh31-dev/marble-refresh-turbine` | `<marble-refresh-turbine>` |
