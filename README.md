@@ -5,7 +5,7 @@
 - [Installation](docs/INSTALL.md) · [API](docs/API.md) · [Individual commands](docs/COMMANDS.md) · [Motion design](docs/CHOREOGRAPHY.md) · [Accessibility](docs/ACCESSIBILITY.md) · [Architecture](docs/ARCHITECTURE.md) · [Testing](docs/TESTING.md)
 
 ## Catalog
-141 of 217 planned controls. This number describes the source catalog, not release status.
+144 of 217 planned controls. This number describes the source catalog, not release status.
 
 | No. | Control | Function |
 |---:|---|---|
@@ -150,6 +150,9 @@
 | 139 | [Film Scrubber](demo.html?control=marble-film-scrubber) | The selected real frame updates an original illustrated scene, with optional host media seeking. |
 | 140 | [Trim In](demo.html?control=marble-trim-in) | The moving glass jaw marks the actual bounded start before an exclusive end. |
 | 141 | [Trim Out](demo.html?control=marble-trim-out) | The right glass jaw marks an actual bounded exclusive end after the start. |
+| 142 | [Frame Stepper](demo.html?control=marble-frame-stepper) | A glass film frame moves through exact bounded frame indices and frame-time conversion. |
+| 143 | [Play Pause Lens](demo.html?control=marble-play-pause-lens) | A real local illustrated animation runs at monotonic frame timing and freezes on pause. |
+| 144 | [Loop Toggle](demo.html?control=marble-loop-toggle) | A glass repeat switch sets actual local state and an optional supplied media loop property. |
 
 ## Use in any website
 Download a single module, load it with `type="module"`, and use its custom element inside your real form. MIT · Brajesh Kumar.
