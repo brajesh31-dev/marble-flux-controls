@@ -111,7 +111,10 @@
     "./marble-mobile-nav-gate": "./controls/marble-mobile-nav-gate.js",
     "./marble-search-aperture": "./controls/marble-search-aperture.js",
     "./marble-suggestion-track": "./controls/marble-suggestion-track.js",
-    "./marble-history-return": "./controls/marble-history-return.js"
+    "./marble-history-return": "./controls/marble-history-return.js",
+    "./marble-history-advance": "./controls/marble-history-advance.js",
+    "./marble-scroll-return": "./controls/marble-scroll-return.js",
+    "./marble-skip-focus": "./controls/marble-skip-focus.js"
   },
   "files": [
     "controls",
