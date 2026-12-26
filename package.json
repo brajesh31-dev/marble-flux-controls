@@ -153,7 +153,10 @@
     "./marble-trim-out": "./controls/marble-trim-out.js",
     "./marble-frame-stepper": "./controls/marble-frame-stepper.js",
     "./marble-play-pause-lens": "./controls/marble-play-pause-lens.js",
-    "./marble-loop-toggle": "./controls/marble-loop-toggle.js"
+    "./marble-loop-toggle": "./controls/marble-loop-toggle.js",
+    "./marble-direction-reverse": "./controls/marble-direction-reverse.js",
+    "./marble-timeline-lens": "./controls/marble-timeline-lens.js",
+    "./marble-subtitle-shutter": "./controls/marble-subtitle-shutter.js"
   },
   "files": [
     "controls",
