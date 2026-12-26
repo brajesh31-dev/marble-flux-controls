@@ -5,7 +5,7 @@
 - [Installation](docs/INSTALL.md) · [API](docs/API.md) · [Individual commands](docs/COMMANDS.md) · [Motion design](docs/CHOREOGRAPHY.md) · [Accessibility](docs/ACCESSIBILITY.md) · [Architecture](docs/ARCHITECTURE.md) · [Testing](docs/TESTING.md)
 
 ## Catalog
-186 of 217 planned controls. This number describes the source catalog, not release status.
+189 of 217 planned controls. This number describes the source catalog, not release status.
 
 | No. | Control | Function |
 |---:|---|---|
@@ -195,6 +195,9 @@
 | 184 | [Row Check](demo.html?control=marble-row-check) | Independent glass beads track actual selected record IDs without duplicates. |
 | 185 | [Form Reset](demo.html?control=marble-form-reset) | A glass rewind button invokes genuine native reset of its associated form. |
 | 186 | [Range Reset](demo.html?control=marble-range-reset) | A glass bead returns to its exact caller-supplied reference value. |
+| 187 | [Focus Return](demo.html?control=marble-focus-return) | A glass bead moves with real focus transfer and return, including Escape. |
+| 188 | [Drag Reorder](demo.html?control=marble-drag-reorder) | Move real glass tokens through an ordered list using pointer or keyboard, with bounded reversal. |
+| 189 | [Keyboard Reorder](demo.html?control=marble-keyboard-reorder) | Native buttons and Alt-arrow keys reorder actual tasks while preserving focus. |
 
 ## Use in any website
 Download a single module, load it with `type="module"`, and use its custom element inside your real form. MIT · Brajesh Kumar.
