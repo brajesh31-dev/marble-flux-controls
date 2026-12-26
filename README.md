@@ -5,7 +5,7 @@
 - [Installation](docs/INSTALL.md) · [API](docs/API.md) · [Individual commands](docs/COMMANDS.md) · [Motion design](docs/CHOREOGRAPHY.md) · [Accessibility](docs/ACCESSIBILITY.md) · [Architecture](docs/ARCHITECTURE.md) · [Testing](docs/TESTING.md)
 
 ## Catalog
-177 of 217 planned controls. This number describes the source catalog, not release status.
+180 of 217 planned controls. This number describes the source catalog, not release status.
 
 | No. | Control | Function |
 |---:|---|---|
@@ -186,6 +186,9 @@
 | 175 | [Extension Gate](demo.html?control=marble-extension-gate) | A glass gate opens only for the supplied allowed local filename extension. |
 | 176 | [Image Attachment](demo.html?control=marble-image-attachment) | A glass frame reveals an actual decoded local image, with size and format limits. |
 | 177 | [Text Import](demo.html?control=marble-text-import) | A glass reading bead moves when actual UTF-8 text is imported locally. |
+| 178 | [JSON Validation](demo.html?control=marble-json-validation) | Two glass halves join when actual local JSON syntax parses. |
+| 179 | [CSV Validation](demo.html?control=marble-csv-validation) | A glass grid represents parsed rows and columns and reports invalid CSV syntax. |
+| 180 | [Text Download](demo.html?control=marble-text-download) | A glass bead rolls out when the browser requests an exact local UTF-8 download. |
 
 ## Use in any website
 Download a single module, load it with `type="module"`, and use its custom element inside your real form. MIT · Brajesh Kumar.
