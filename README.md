@@ -5,7 +5,7 @@
 - [Installation](docs/INSTALL.md) · [API](docs/API.md) · [Individual commands](docs/COMMANDS.md) · [Motion design](docs/CHOREOGRAPHY.md) · [Accessibility](docs/ACCESSIBILITY.md) · [Architecture](docs/ARCHITECTURE.md) · [Testing](docs/TESTING.md)
 
 ## Catalog
-102 of 217 planned controls. This number describes the source catalog, not release status.
+105 of 217 planned controls. This number describes the source catalog, not release status.
 
 | No. | Control | Function |
 |---:|---|---|
@@ -111,6 +111,9 @@
 | 100 | [Search Aperture](demo.html?control=marble-search-aperture) | An optical iris opens as real local search matches host-provided labels. |
 | 101 | [Suggestion Track](demo.html?control=marble-suggestion-track) | Editable native input with an accessible local suggestions list and keyboard selection. |
 | 102 | [History Return](demo.html?control=marble-history-return) | A glass marker follows real local back and forward history, including branching. |
+| 103 | [History Advance](demo.html?control=marble-history-advance) | A glass marker advances and reverses through actual user-supplied recorded steps. |
+| 104 | [Scroll Return](demo.html?control=marble-scroll-return) | A glass bearing moves as a real scroll position jumps to top and restores. |
+| 105 | [Skip Focus](demo.html?control=marble-skip-focus) | The glass route represents an actual successful keyboard-focus jump. |
 
 ## Use in any website
 Download a single module, load it with `type="module"`, and use its custom element inside your real form. MIT · Brajesh Kumar.
