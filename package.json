@@ -45,7 +45,10 @@
     "./marble-half-step-rating": "./controls/marble-half-step-rating.js",
     "./marble-direction-compass": "./controls/marble-direction-compass.js",
     "./marble-nine-point-anchor": "./controls/marble-nine-point-anchor.js",
-    "./marble-multi-bead-select": "./controls/marble-multi-bead-select.js"
+    "./marble-multi-bead-select": "./controls/marble-multi-bead-select.js",
+    "./marble-select-all-tray": "./controls/marble-select-all-tray.js",
+    "./marble-mixed-state-clutch": "./controls/marble-mixed-state-clutch.js",
+    "./marble-token-radio": "./controls/marble-token-radio.js"
   },
   "files": [
     "controls",
