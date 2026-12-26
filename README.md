@@ -5,7 +5,7 @@
 - [Installation](docs/INSTALL.md) · [API](docs/API.md) · [Individual commands](docs/COMMANDS.md) · [Motion design](docs/CHOREOGRAPHY.md) · [Accessibility](docs/ACCESSIBILITY.md) · [Architecture](docs/ARCHITECTURE.md) · [Testing](docs/TESTING.md)
 
 ## Catalog
-171 of 217 planned controls. This number describes the source catalog, not release status.
+174 of 217 planned controls. This number describes the source catalog, not release status.
 
 | No. | Control | Function |
 |---:|---|---|
@@ -180,6 +180,9 @@
 | 169 | [Validation Seal](demo.html?control=marble-validation-seal) | A glass seal seats in response to an actual supplied validation status. |
 | 170 | [Reference Code](demo.html?control=marble-reference-code) | Six moving sockets show a genuine six-character local reference. |
 | 171 | [Text Area](demo.html?control=marble-text-area) | A glass reading bead follows the actual logical line count of editable multiline text. |
+| 172 | [Tag Entry](demo.html?control=marble-tag-entry) | Glass tokens represent normalized unique local tags with real add and remove. |
+| 173 | [File Intake](demo.html?control=marble-file-intake) | A glass core seats when a real local File is selected; no upload. |
+| 174 | [File Remove](demo.html?control=marble-file-remove) | A glass attachment token withdraws on actual local removal and restores the same file on undo. |
 
 ## Use in any website
 Download a single module, load it with `type="module"`, and use its custom element inside your real form. MIT · Brajesh Kumar.
