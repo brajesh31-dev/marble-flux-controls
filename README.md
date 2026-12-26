@@ -5,7 +5,7 @@
 - [Installation](docs/INSTALL.md) · [API](docs/API.md) · [Individual commands](docs/COMMANDS.md) · [Motion design](docs/CHOREOGRAPHY.md) · [Accessibility](docs/ACCESSIBILITY.md) · [Architecture](docs/ARCHITECTURE.md) · [Testing](docs/TESTING.md)
 
 ## Catalog
-87 of 217 planned controls. This number describes the source catalog, not release status.
+90 of 217 planned controls. This number describes the source catalog, not release status.
 
 | No. | Control | Function |
 |---:|---|---|
@@ -96,6 +96,9 @@
 | 85 | [Crop Jaws](demo.html?control=marble-crop-jaws) | Two bounded jaws clip the actual original landscape to the selected horizontal interval. |
 | 86 | [Precision Decimal](demo.html?control=marble-precision-decimal) | The mechanical drums display integer-backed hundredths without accumulated floating-point errors. |
 | 87 | [Pressure Preference](demo.html?control=marble-pressure-preference) | The glass press follows the selected local normalized pressure preference, not a sensor reading. |
+| 88 | [Relative Gain](demo.html?control=marble-relative-gain) | The scope changes an illustrated waveform by the actual linear gain corresponding to selected decibels. |
+| 89 | [Signed Offset](demo.html?control=marble-signed-offset) | A centered glass bead translates by an exact signed pixel offset. |
+| 90 | [Unit Range](demo.html?control=marble-unit-range) | Two real bounds retain canonical centimeters while the display converts independently. |
 
 ## Use in any website
 Download a single module, load it with `type="module"`, and use its custom element inside your real form. MIT · Brajesh Kumar.
