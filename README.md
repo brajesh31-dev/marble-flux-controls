@@ -5,7 +5,7 @@
 - [Installation](docs/INSTALL.md) · [API](docs/API.md) · [Individual commands](docs/COMMANDS.md) · [Motion design](docs/CHOREOGRAPHY.md) · [Accessibility](docs/ACCESSIBILITY.md) · [Architecture](docs/ARCHITECTURE.md) · [Testing](docs/TESTING.md)
 
 ## Catalog
-168 of 217 planned controls. This number describes the source catalog, not release status.
+171 of 217 planned controls. This number describes the source catalog, not release status.
 
 | No. | Control | Function |
 |---:|---|---|
@@ -177,6 +177,9 @@
 | 166 | [Phone Format](demo.html?control=marble-phone-format) | Ten glass sockets fill with actual local numeric digits and display grouped formatting. |
 | 167 | [Inventory Mask](demo.html?control=marble-inventory-mask) | Glass cells show the literal local inventory code and validate the AA-0000 pattern. |
 | 168 | [Required Latch](demo.html?control=marble-required-latch) | A glass lock seats only when a real required local acknowledgement is checked. |
+| 169 | [Validation Seal](demo.html?control=marble-validation-seal) | A glass seal seats in response to an actual supplied validation status. |
+| 170 | [Reference Code](demo.html?control=marble-reference-code) | Six moving sockets show a genuine six-character local reference. |
+| 171 | [Text Area](demo.html?control=marble-text-area) | A glass reading bead follows the actual logical line count of editable multiline text. |
 
 ## Use in any website
 Download a single module, load it with `type="module"`, and use its custom element inside your real form. MIT · Brajesh Kumar.
