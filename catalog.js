@@ -116,5 +116,8 @@ export const ITEMS=[
 {"slug": "marble-anchor-lift", "tag": "marble-anchor-lift", "title": "Anchor Lift", "description": "A glass lift moves with named sections as an actual local scroll container changes position."},
 {"slug": "marble-overflow-cluster", "tag": "marble-overflow-cluster", "title": "Overflow Cluster", "description": "A glass cluster reveals real local action selections and emits action events for host handling."},
 {"slug": "marble-count-down", "tag": "marble-count-down", "title": "Count Down", "description": "A real monotonic countdown empties a glass dial, with pause and reset."},
-{"slug": "marble-stopwatch-ring", "tag": "marble-stopwatch-ring", "title": "Stopwatch Ring", "description": "A glass marker travels with actual elapsed monotonic time and stops when paused."}
+{"slug": "marble-stopwatch-ring", "tag": "marble-stopwatch-ring", "title": "Stopwatch Ring", "description": "A glass marker travels with actual elapsed monotonic time and stops when paused."},
+{"slug": "marble-split-marker", "tag": "marble-split-marker", "title": "Split Marker", "description": "Records actual elapsed split timestamps and interval differences from monotonic time."},
+{"slug": "marble-lap-socket", "tag": "marble-lap-socket", "title": "Lap Socket", "description": "Records and reverses real timed lap intervals with glass sockets."},
+{"slug": "marble-progress-column", "tag": "marble-progress-column", "title": "Progress Column", "description": "The glass column reflects an actual supplied progress value and native progress element."}
 ];
