@@ -24,7 +24,10 @@
     "./marble-magnetic-undo": "./controls/marble-magnetic-undo.js",
     "./marble-return-orbit": "./controls/marble-return-orbit.js",
     "./marble-snap-confirm": "./controls/marble-snap-confirm.js",
-    "./marble-cancel-chute": "./controls/marble-cancel-chute.js"
+    "./marble-cancel-chute": "./controls/marble-cancel-chute.js",
+    "./marble-push-release": "./controls/marble-push-release.js",
+    "./marble-twin-tap": "./controls/marble-twin-tap.js",
+    "./marble-repeat-press": "./controls/marble-repeat-press.js"
   },
   "files": [
     "controls",
