@@ -129,7 +129,10 @@
     "./marble-stopwatch-ring": "./controls/marble-stopwatch-ring.js",
     "./marble-split-marker": "./controls/marble-split-marker.js",
     "./marble-lap-socket": "./controls/marble-lap-socket.js",
-    "./marble-progress-column": "./controls/marble-progress-column.js"
+    "./marble-progress-column": "./controls/marble-progress-column.js",
+    "./marble-complete-stage": "./controls/marble-complete-stage.js",
+    "./marble-date-disc": "./controls/marble-date-disc.js",
+    "./marble-month-wheel": "./controls/marble-month-wheel.js"
   },
   "files": [
     "controls",
