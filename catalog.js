@@ -65,5 +65,8 @@ export const ITEMS=[
 {"slug": "marble-contrast-gauge", "tag": "marble-contrast-gauge", "title": "Contrast Gauge", "description": "Native color inputs calculate the WCAG relative-luminance contrast and move a glass indicator."},
 {"slug": "marble-optical-zoom", "tag": "marble-optical-zoom", "title": "Optical Zoom", "description": "A clipped glass lens scales the original target to the actual selected zoom."},
 {"slug": "marble-angle-detent", "tag": "marble-angle-detent", "title": "Angle Detent", "description": "The rotating glass cam seats at actual 45-degree increments."},
-{"slug": "marble-coordinate-grid", "tag": "marble-coordinate-grid", "title": "Coordinate Grid", "description": "A glass token moves to a selected integer column and row on a 5\u00d75 native radio grid."}
+{"slug": "marble-coordinate-grid", "tag": "marble-coordinate-grid", "title": "Coordinate Grid", "description": "A glass token moves to a selected integer column and row on a 5\u00d75 native radio grid."},
+{"slug": "marble-distance-counter", "tag": "marble-distance-counter", "title": "Distance Counter", "description": "Glass odometer drums roll with real canonical meter increments and reversible distance steps."},
+{"slug": "marble-quantity-cylinder", "tag": "marble-quantity-cylinder", "title": "Quantity Cylinder", "description": "A glass magazine fills exactly one sphere per selected integer quantity."},
+{"slug": "marble-volume-resonator", "tag": "marble-volume-resonator", "title": "Volume Resonator", "description": "Optical rings follow real media volume without starting audio playback."}
 ];
