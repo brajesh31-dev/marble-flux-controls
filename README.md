@@ -5,7 +5,7 @@
 - [Installation](docs/INSTALL.md) · [API](docs/API.md) · [Individual commands](docs/COMMANDS.md) · [Motion design](docs/CHOREOGRAPHY.md) · [Accessibility](docs/ACCESSIBILITY.md) · [Architecture](docs/ARCHITECTURE.md) · [Testing](docs/TESTING.md)
 
 ## Catalog
-33 of 217 planned controls. This number describes the source catalog, not release status.
+36 of 217 planned controls. This number describes the source catalog, not release status.
 
 | No. | Control | Function |
 |---:|---|---|
@@ -42,6 +42,9 @@
 | 31 | [Three-Well Choice](demo.html?control=marble-three-well-choice) | One glass selection bead travels vertically to a real native depth choice. |
 | 32 | [Five-Well Rating](demo.html?control=marble-five-well-rating) | Five original amber wells fill according to actual native integer rating. |
 | 33 | [Half-Step Rating](demo.html?control=marble-half-step-rating) | The optical glass wells fill exactly to the actual native half-step rating. |
+| 34 | [Direction Compass](demo.html?control=marble-direction-compass) | A magnetic glass needle points to the real cardinal heading selected by native radio. |
+| 35 | [Nine-Point Anchor](demo.html?control=marble-nine-point-anchor) | The glass reticle moves to exact native 3×3 anchor coordinates. |
+| 36 | [Multi-Bead Select](demo.html?control=marble-multi-bead-select) | Individual glass tokens seat into separate wells according to true checkbox selections. |
 
 ## Use in any website
 Download a single module, load it with `type="module"`, and use its custom element inside your real form. MIT · Brajesh Kumar.
