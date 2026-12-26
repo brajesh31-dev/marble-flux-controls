@@ -166,3 +166,6 @@ Umbrella: `npm install @brajesh31-dev/marble-flux-controls`.
 | Bold Latch | `npm install @brajesh31-dev/marble-bold-latch` | `<marble-bold-latch>` |
 | Underline Rail | `npm install @brajesh31-dev/marble-underline-rail` | `<marble-underline-rail>` |
 | Font Weight | `npm install @brajesh31-dev/marble-font-weight` | `<marble-font-weight>` |
+| Letter Tracking | `npm install @brajesh31-dev/marble-letter-tracking` | `<marble-letter-tracking>` |
+| Wrap Preference | `npm install @brajesh31-dev/marble-wrap-preference` | `<marble-wrap-preference>` |
+| Character Counter | `npm install @brajesh31-dev/marble-character-counter` | `<marble-character-counter>` |
