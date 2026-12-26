@@ -74,5 +74,8 @@ export const ITEMS=[
 {"slug": "marble-percent-tube", "tag": "marble-percent-tube", "title": "Percent Tube", "description": "A real percent range drives a fluid meniscus from empty to full."},
 {"slug": "marble-capacity-split", "tag": "marble-capacity-split", "title": "Capacity Split", "description": "Exactly twelve glass units move reversibly between two shared vessels."},
 {"slug": "marble-threshold-gate", "tag": "marble-threshold-gate", "title": "Threshold Gate", "description": "A real hysteresis gate opens at an upper threshold and closes at a lower threshold."},
-{"slug": "marble-step-quantizer", "tag": "marble-step-quantizer", "title": "Step Quantizer", "description": "The glass bead snaps to the nearest real increment while preserving the original reading."}
+{"slug": "marble-step-quantizer", "tag": "marble-step-quantizer", "title": "Step Quantizer", "description": "The glass bead snaps to the nearest real increment while preserving the original reading."},
+{"slug": "marble-frame-nudge", "tag": "marble-frame-nudge", "title": "Frame Nudge", "description": "The glass frame moves by actual signed pixel offsets from a fixed origin."},
+{"slug": "marble-cell-grid-size", "tag": "marble-cell-grid-size", "title": "Cell Grid Size", "description": "Native row and column selectors rebuild the exact number of optical cells."},
+{"slug": "marble-gap-caliper", "tag": "marble-gap-caliper", "title": "Gap Caliper", "description": "Two glass jaws move apart by the actual chosen pixel gap."}
 ];
