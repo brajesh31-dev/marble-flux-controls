@@ -81,7 +81,10 @@
     "./marble-volume-resonator": "./controls/marble-volume-resonator.js",
     "./marble-speed-scale": "./controls/marble-speed-scale.js",
     "./marble-temperature-column": "./controls/marble-temperature-column.js",
-    "./marble-percent-tube": "./controls/marble-percent-tube.js"
+    "./marble-percent-tube": "./controls/marble-percent-tube.js",
+    "./marble-capacity-split": "./controls/marble-capacity-split.js",
+    "./marble-threshold-gate": "./controls/marble-threshold-gate.js",
+    "./marble-step-quantizer": "./controls/marble-step-quantizer.js"
   },
   "files": [
     "controls",
