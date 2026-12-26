@@ -165,7 +165,10 @@
     "./marble-text-case": "./controls/marble-text-case.js",
     "./marble-bold-latch": "./controls/marble-bold-latch.js",
     "./marble-underline-rail": "./controls/marble-underline-rail.js",
-    "./marble-font-weight": "./controls/marble-font-weight.js"
+    "./marble-font-weight": "./controls/marble-font-weight.js",
+    "./marble-letter-tracking": "./controls/marble-letter-tracking.js",
+    "./marble-wrap-preference": "./controls/marble-wrap-preference.js",
+    "./marble-character-counter": "./controls/marble-character-counter.js"
   },
   "files": [
     "controls",
