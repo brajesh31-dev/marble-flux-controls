@@ -186,7 +186,10 @@
     "./marble-file-remove": "./controls/marble-file-remove.js",
     "./marble-extension-gate": "./controls/marble-extension-gate.js",
     "./marble-image-attachment": "./controls/marble-image-attachment.js",
-    "./marble-text-import": "./controls/marble-text-import.js"
+    "./marble-text-import": "./controls/marble-text-import.js",
+    "./marble-json-validation": "./controls/marble-json-validation.js",
+    "./marble-csv-validation": "./controls/marble-csv-validation.js",
+    "./marble-text-download": "./controls/marble-text-download.js"
   },
   "files": [
     "controls",
