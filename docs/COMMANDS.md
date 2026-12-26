@@ -207,3 +207,7 @@ Umbrella: `npm install @brajesh31-dev/marble-flux-controls`.
 | Remove Confirm | `npm install @brajesh31-dev/marble-remove-confirm` | `<marble-remove-confirm>` |
 | Undo Removal | `npm install @brajesh31-dev/marble-undo-removal` | `<marble-undo-removal>` |
 | Rename Draft | `npm install @brajesh31-dev/marble-rename-draft` | `<marble-rename-draft>` |
+| Draft Save | `npm install @brajesh31-dev/marble-draft-save` | `<marble-draft-save>` |
+| Draft Restore | `npm install @brajesh31-dev/marble-draft-restore` | `<marble-draft-restore>` |
+| Editable Caption | `npm install @brajesh31-dev/marble-editable-caption` | `<marble-editable-caption>` |
+| Record Search | `npm install @brajesh31-dev/marble-record-search` | `<marble-record-search>` |
