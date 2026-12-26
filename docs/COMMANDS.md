@@ -169,3 +169,6 @@ Umbrella: `npm install @brajesh31-dev/marble-flux-controls`.
 | Letter Tracking | `npm install @brajesh31-dev/marble-letter-tracking` | `<marble-letter-tracking>` |
 | Wrap Preference | `npm install @brajesh31-dev/marble-wrap-preference` | `<marble-wrap-preference>` |
 | Character Counter | `npm install @brajesh31-dev/marble-character-counter` | `<marble-character-counter>` |
+| Password Iris | `npm install @brajesh31-dev/marble-password-iris` | `<marble-password-iris>` |
+| Copy Value | `npm install @brajesh31-dev/marble-copy-value` | `<marble-copy-value>` |
+| Input Clear | `npm install @brajesh31-dev/marble-input-clear` | `<marble-input-clear>` |
