@@ -114,7 +114,10 @@
     "./marble-history-return": "./controls/marble-history-return.js",
     "./marble-history-advance": "./controls/marble-history-advance.js",
     "./marble-scroll-return": "./controls/marble-scroll-return.js",
-    "./marble-skip-focus": "./controls/marble-skip-focus.js"
+    "./marble-skip-focus": "./controls/marble-skip-focus.js",
+    "./marble-section-compass": "./controls/marble-section-compass.js",
+    "./marble-page-dial": "./controls/marble-page-dial.js",
+    "./marble-step-trail": "./controls/marble-step-trail.js"
   },
   "files": [
     "controls",
