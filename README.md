@@ -5,7 +5,7 @@
 - [Installation](docs/INSTALL.md) · [API](docs/API.md) · [Individual commands](docs/COMMANDS.md) · [Motion design](docs/CHOREOGRAPHY.md) · [Accessibility](docs/ACCESSIBILITY.md) · [Architecture](docs/ARCHITECTURE.md) · [Testing](docs/TESTING.md)
 
 ## Catalog
-72 of 217 planned controls. This number describes the source catalog, not release status.
+75 of 217 planned controls. This number describes the source catalog, not release status.
 
 | No. | Control | Function |
 |---:|---|---|
@@ -81,6 +81,9 @@
 | 70 | [Speed Scale](demo.html?control=marble-speed-scale) | The calibrated needle follows canonical km/h and calculates true mph. |
 | 71 | [Temperature Column](demo.html?control=marble-temperature-column) | A glass column rises with Celsius setting and converts to Fahrenheit. |
 | 72 | [Percent Tube](demo.html?control=marble-percent-tube) | A real percent range drives a fluid meniscus from empty to full. |
+| 73 | [Capacity Split](demo.html?control=marble-capacity-split) | Exactly twelve glass units move reversibly between two shared vessels. |
+| 74 | [Threshold Gate](demo.html?control=marble-threshold-gate) | A real hysteresis gate opens at an upper threshold and closes at a lower threshold. |
+| 75 | [Step Quantizer](demo.html?control=marble-step-quantizer) | The glass bead snaps to the nearest real increment while preserving the original reading. |
 
 ## Use in any website
 Download a single module, load it with `type="module"`, and use its custom element inside your real form. MIT · Brajesh Kumar.
