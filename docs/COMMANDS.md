@@ -43,3 +43,6 @@ Umbrella: `npm install @brajesh31-dev/marble-flux-controls`.
 | Three-Well Choice | `npm install @brajesh31-dev/marble-three-well-choice` | `<marble-three-well-choice>` |
 | Five-Well Rating | `npm install @brajesh31-dev/marble-five-well-rating` | `<marble-five-well-rating>` |
 | Half-Step Rating | `npm install @brajesh31-dev/marble-half-step-rating` | `<marble-half-step-rating>` |
+| Direction Compass | `npm install @brajesh31-dev/marble-direction-compass` | `<marble-direction-compass>` |
+| Nine-Point Anchor | `npm install @brajesh31-dev/marble-nine-point-anchor` | `<marble-nine-point-anchor>` |
+| Multi-Bead Select | `npm install @brajesh31-dev/marble-multi-bead-select` | `<marble-multi-bead-select>` |
