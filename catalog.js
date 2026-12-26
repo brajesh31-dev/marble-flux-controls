@@ -173,5 +173,8 @@ export const ITEMS=[
 {"slug": "marble-text-area", "tag": "marble-text-area", "title": "Text Area", "description": "A glass reading bead follows the actual logical line count of editable multiline text."},
 {"slug": "marble-tag-entry", "tag": "marble-tag-entry", "title": "Tag Entry", "description": "Glass tokens represent normalized unique local tags with real add and remove."},
 {"slug": "marble-file-intake", "tag": "marble-file-intake", "title": "File Intake", "description": "A glass core seats when a real local File is selected; no upload."},
-{"slug": "marble-file-remove", "tag": "marble-file-remove", "title": "File Remove", "description": "A glass attachment token withdraws on actual local removal and restores the same file on undo."}
+{"slug": "marble-file-remove", "tag": "marble-file-remove", "title": "File Remove", "description": "A glass attachment token withdraws on actual local removal and restores the same file on undo."},
+{"slug": "marble-extension-gate", "tag": "marble-extension-gate", "title": "Extension Gate", "description": "A glass gate opens only for the supplied allowed local filename extension."},
+{"slug": "marble-image-attachment", "tag": "marble-image-attachment", "title": "Image Attachment", "description": "A glass frame reveals an actual decoded local image, with size and format limits."},
+{"slug": "marble-text-import", "tag": "marble-text-import", "title": "Text Import", "description": "A glass reading bead moves when actual UTF-8 text is imported locally."}
 ];
