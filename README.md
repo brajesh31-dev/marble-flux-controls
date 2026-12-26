@@ -5,7 +5,7 @@
 - [Installation](docs/INSTALL.md) · [API](docs/API.md) · [Individual commands](docs/COMMANDS.md) · [Motion design](docs/CHOREOGRAPHY.md) · [Accessibility](docs/ACCESSIBILITY.md) · [Architecture](docs/ARCHITECTURE.md) · [Testing](docs/TESTING.md)
 
 ## Catalog
-9 of 217 planned controls. This number describes the source catalog, not release status.
+12 of 217 planned controls. This number describes the source catalog, not release status.
 
 | No. | Control | Function |
 |---:|---|---|
@@ -18,6 +18,9 @@
 | 7 | [Pendulum Balance](demo.html?control=marble-pendulum-balance) | A mechanical beam tilts according to a real conserved 100-unit allocation. |
 | 8 | [Split Track](demo.html?control=marble-split-track) | Independent constrained native bounds move two glass beads that never cross. |
 | 9 | [Disc Token Choice](demo.html?control=marble-disc-token-choice) | Three original glass discs physically seat as actual token IDs are selected. |
+| 10 | [Loop Reticle](demo.html?control=marble-loop-reticle) | A glass reticle orbits the exact native 0–360° angle, with direct pointer and keyboard control. |
+| 11 | [Stop Gate](demo.html?control=marble-stop-gate) | A gate closes only when the supplied reading actually exceeds the selected threshold. |
+| 12 | [Magnetic Undo](demo.html?control=marble-magnetic-undo) | A glass bead returns to a genuinely preserved previous local value. |
 
 ## Use in any website
 Download a single module, load it with `type="module"`, and use its custom element inside your real form. MIT · Brajesh Kumar.
