@@ -123,7 +123,10 @@
     "./marble-filter-clear": "./controls/marble-filter-clear.js",
     "./marble-horizontal-tab-rail": "./controls/marble-horizontal-tab-rail.js",
     "./marble-vertical-tab-rail": "./controls/marble-vertical-tab-rail.js",
-    "./marble-anchor-lift": "./controls/marble-anchor-lift.js"
+    "./marble-anchor-lift": "./controls/marble-anchor-lift.js",
+    "./marble-overflow-cluster": "./controls/marble-overflow-cluster.js",
+    "./marble-count-down": "./controls/marble-count-down.js",
+    "./marble-stopwatch-ring": "./controls/marble-stopwatch-ring.js"
   },
   "files": [
     "controls",
