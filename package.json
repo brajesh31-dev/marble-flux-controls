@@ -108,7 +108,10 @@
     "./marble-tooltip-shutter": "./controls/marble-tooltip-shutter.js",
     "./marble-breadcrumb-path": "./controls/marble-breadcrumb-path.js",
     "./marble-page-wheel": "./controls/marble-page-wheel.js",
-    "./marble-mobile-nav-gate": "./controls/marble-mobile-nav-gate.js"
+    "./marble-mobile-nav-gate": "./controls/marble-mobile-nav-gate.js",
+    "./marble-search-aperture": "./controls/marble-search-aperture.js",
+    "./marble-suggestion-track": "./controls/marble-suggestion-track.js",
+    "./marble-history-return": "./controls/marble-history-return.js"
   },
   "files": [
     "controls",
