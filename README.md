@@ -5,7 +5,7 @@
 - [Installation](docs/INSTALL.md) · [API](docs/API.md) · [Individual commands](docs/COMMANDS.md) · [Motion design](docs/CHOREOGRAPHY.md) · [Accessibility](docs/ACCESSIBILITY.md) · [Architecture](docs/ARCHITECTURE.md) · [Testing](docs/TESTING.md)
 
 ## Catalog
-180 of 217 planned controls. This number describes the source catalog, not release status.
+183 of 217 planned controls. This number describes the source catalog, not release status.
 
 | No. | Control | Function |
 |---:|---|---|
@@ -189,6 +189,9 @@
 | 178 | [JSON Validation](demo.html?control=marble-json-validation) | Two glass halves join when actual local JSON syntax parses. |
 | 179 | [CSV Validation](demo.html?control=marble-csv-validation) | A glass grid represents parsed rows and columns and reports invalid CSV syntax. |
 | 180 | [Text Download](demo.html?control=marble-text-download) | A glass bead rolls out when the browser requests an exact local UTF-8 download. |
+| 181 | [JSON Download](demo.html?control=marble-json-download) | A glass parcel seats when a validated local JSON download is requested. |
+| 182 | [CSV Download](demo.html?control=marble-csv-download) | An original porcelain sheet lifts when serialized local CSV is downloaded. |
+| 183 | [Record Choice](demo.html?control=marble-record-choice) | Glass beads seat beside the actual unique caller-supplied record ID. |
 
 ## Use in any website
 Download a single module, load it with `type="module"`, and use its custom element inside your real form. MIT · Brajesh Kumar.
