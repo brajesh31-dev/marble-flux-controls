@@ -5,7 +5,7 @@
 - [Installation](docs/INSTALL.md) · [API](docs/API.md) · [Individual commands](docs/COMMANDS.md) · [Motion design](docs/CHOREOGRAPHY.md) · [Accessibility](docs/ACCESSIBILITY.md) · [Architecture](docs/ARCHITECTURE.md) · [Testing](docs/TESTING.md)
 
 ## Catalog
-90 of 217 planned controls. This number describes the source catalog, not release status.
+93 of 217 planned controls. This number describes the source catalog, not release status.
 
 | No. | Control | Function |
 |---:|---|---|
@@ -99,6 +99,9 @@
 | 88 | [Relative Gain](demo.html?control=marble-relative-gain) | The scope changes an illustrated waveform by the actual linear gain corresponding to selected decibels. |
 | 89 | [Signed Offset](demo.html?control=marble-signed-offset) | A centered glass bead translates by an exact signed pixel offset. |
 | 90 | [Unit Range](demo.html?control=marble-unit-range) | Two real bounds retain canonical centimeters while the display converts independently. |
+| 91 | [Accordion Pivot](demo.html?control=marble-accordion-pivot) | One actual slotted section opens at a time; each glass pivot rotates with expansion. |
+| 92 | [Disclosure Hinge](demo.html?control=marble-disclosure-hinge) | A glass hinge turns with actual native details content and reverses on Escape. |
+| 93 | [Drawer Bearing](demo.html?control=marble-drawer-bearing) | A glass bearing travels along its rail as local drawer content opens or retracts. |
 
 ## Use in any website
 Download a single module, load it with `type="module"`, and use its custom element inside your real form. MIT · Brajesh Kumar.
