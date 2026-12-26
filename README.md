@@ -5,7 +5,7 @@
 - [Installation](docs/INSTALL.md) · [API](docs/API.md) · [Individual commands](docs/COMMANDS.md) · [Motion design](docs/CHOREOGRAPHY.md) · [Accessibility](docs/ACCESSIBILITY.md) · [Architecture](docs/ARCHITECTURE.md) · [Testing](docs/TESTING.md)
 
 ## Catalog
-66 of 217 planned controls. This number describes the source catalog, not release status.
+69 of 217 planned controls. This number describes the source catalog, not release status.
 
 | No. | Control | Function |
 |---:|---|---|
@@ -75,6 +75,9 @@
 | 64 | [Optical Zoom](demo.html?control=marble-optical-zoom) | A clipped glass lens scales the original target to the actual selected zoom. |
 | 65 | [Angle Detent](demo.html?control=marble-angle-detent) | The rotating glass cam seats at actual 45-degree increments. |
 | 66 | [Coordinate Grid](demo.html?control=marble-coordinate-grid) | A glass token moves to a selected integer column and row on a 5×5 native radio grid. |
+| 67 | [Distance Counter](demo.html?control=marble-distance-counter) | Glass odometer drums roll with real canonical meter increments and reversible distance steps. |
+| 68 | [Quantity Cylinder](demo.html?control=marble-quantity-cylinder) | A glass magazine fills exactly one sphere per selected integer quantity. |
+| 69 | [Volume Resonator](demo.html?control=marble-volume-resonator) | Optical rings follow real media volume without starting audio playback. |
 
 ## Use in any website
 Download a single module, load it with `type="module"`, and use its custom element inside your real form. MIT · Brajesh Kumar.
