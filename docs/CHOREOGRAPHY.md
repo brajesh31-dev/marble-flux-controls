@@ -21,3 +21,12 @@ Reduced motion skips transitions and maintains final pose. All art is embedded v
 | Continuous motion (58–60) | Signed x/y tilt, hue degrees, saturation | Drag and native keyboard controls update the same coordinate state; the hue prism and saturation tube follow the actual HSL values. |
 
 Decorative surfaces must not intercept clicks intended for the control. Weekday Rail uses an explicit input stacking layer and non-interactive decorative wells so both check and uncheck work. Test selectors use exact accessible names whenever labels overlap (e.g. 0, 50 and 100 percent). Every animation has an immediate reduced-motion equivalent.
+
+| Extended control family | Functional choreography |
+|---|---|
+| 61–66, Optical geometry | The iris diameter reflects selected lightness; the opacity lens reveals a real checkerboard; the contrast bead tracks calculated ratio; optic zoom and angle cam change the exact selected transform; an integer grid seats one token. |
+| 67–72, Instrument readings | Odometer drums roll canonical meters; glass magazine fills selected units; resonance rings follow normalized volume without playing audio; the needle follows speed; the thermometer liquid tracks Celsius; meniscus shows real percent. |
+| 73–78, Bounded editing | Capacity conserves twelve tokens; hysteresis gate holds the prior state between thresholds; step quantizer preserves unrounded input; frame nudge, grid size and calipers change actual geometry. |
+| 79–84, Typography and transforms | Rounded glass die uses actual radius; type specimen changes real size or line spacing; plate rotates; specimen ring magnifies; panning scene moves under a fixed optic. |
+| 85–90, Precision | Crop jaws clip actual artwork, decimal wheels serialize integer-backed hundredths, pressure preference compresses a glass press, gain waveform reflects arithmetic, signed offset translates and canonical range retains units. |
+| 91–93, Disclosure | Accordion pivots track actual visible slotted regions, the hinge leaves native details content collapsed or expanded, the drawer bearing traverses its rail and Escape returns focus. |
