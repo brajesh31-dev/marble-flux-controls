@@ -5,7 +5,7 @@
 - [Installation](docs/INSTALL.md) · [API](docs/API.md) · [Individual commands](docs/COMMANDS.md) · [Motion design](docs/CHOREOGRAPHY.md) · [Accessibility](docs/ACCESSIBILITY.md) · [Architecture](docs/ARCHITECTURE.md) · [Testing](docs/TESTING.md)
 
 ## Catalog
-105 of 217 planned controls. This number describes the source catalog, not release status.
+108 of 217 planned controls. This number describes the source catalog, not release status.
 
 | No. | Control | Function |
 |---:|---|---|
@@ -114,6 +114,9 @@
 | 103 | [History Advance](demo.html?control=marble-history-advance) | A glass marker advances and reverses through actual user-supplied recorded steps. |
 | 104 | [Scroll Return](demo.html?control=marble-scroll-return) | A glass bearing moves as a real scroll position jumps to top and restores. |
 | 105 | [Skip Focus](demo.html?control=marble-skip-focus) | The glass route represents an actual successful keyboard-focus jump. |
+| 106 | [Section Compass](demo.html?control=marble-section-compass) | The glass compass points to an actual selected local section link. |
+| 107 | [Page Dial](demo.html?control=marble-page-dial) | Enter a real page number or use a native slider to move the optical dial. |
+| 108 | [Step Trail](demo.html?control=marble-step-trail) | The glass trail shows true completed prerequisites and reversible ordered step state. |
 
 ## Use in any website
 Download a single module, load it with `type="module"`, and use its custom element inside your real form. MIT · Brajesh Kumar.
