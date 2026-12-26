@@ -16,3 +16,6 @@ Umbrella: `npm install @brajesh31-dev/marble-flux-controls`.
 | Double Detent | `npm install @brajesh31-dev/marble-double-detent` | `<marble-double-detent>` |
 | Roll Hold | `npm install @brajesh31-dev/marble-roll-hold` | `<marble-roll-hold>` |
 | Rail Stepper | `npm install @brajesh31-dev/marble-rail-stepper` | `<marble-rail-stepper>` |
+| Pendulum Balance | `npm install @brajesh31-dev/marble-pendulum-balance` | `<marble-pendulum-balance>` |
+| Split Track | `npm install @brajesh31-dev/marble-split-track` | `<marble-split-track>` |
+| Disc Token Choice | `npm install @brajesh31-dev/marble-disc-token-choice` | `<marble-disc-token-choice>` |
