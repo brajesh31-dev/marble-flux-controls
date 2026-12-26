@@ -180,7 +180,10 @@
     "./marble-required-latch": "./controls/marble-required-latch.js",
     "./marble-validation-seal": "./controls/marble-validation-seal.js",
     "./marble-reference-code": "./controls/marble-reference-code.js",
-    "./marble-text-area": "./controls/marble-text-area.js"
+    "./marble-text-area": "./controls/marble-text-area.js",
+    "./marble-tag-entry": "./controls/marble-tag-entry.js",
+    "./marble-file-intake": "./controls/marble-file-intake.js",
+    "./marble-file-remove": "./controls/marble-file-remove.js"
   },
   "files": [
     "controls",
