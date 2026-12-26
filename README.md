@@ -5,7 +5,7 @@
 - [Installation](docs/INSTALL.md) · [API](docs/API.md) · [Individual commands](docs/COMMANDS.md) · [Motion design](docs/CHOREOGRAPHY.md) · [Accessibility](docs/ACCESSIBILITY.md) · [Architecture](docs/ARCHITECTURE.md) · [Testing](docs/TESTING.md)
 
 ## Catalog
-213 of 217 planned controls. This number describes the source catalog, not release status.
+217 of 217 planned controls. This number describes the source catalog, not release status.
 
 | No. | Control | Function |
 |---:|---|---|
@@ -222,6 +222,10 @@
 | 211 | [Action History](demo.html?control=marble-action-history) | A glass timeline records actual local action labels, back/forward and branch truncation. |
 | 212 | [Selection Count](demo.html?control=marble-selection-count) | Glass beads show exact local selected-token count and real select-all and clear. |
 | 213 | [Preference Group](demo.html?control=marble-preference-group) | Independent glass switches toggle actual local boolean settings without changing system settings. |
+| 214 | [Snapshot Store](demo.html?control=marble-snapshot-store) | A glass bead seats on explicit local snapshot storage; restore preserves exact saved text. |
+| 215 | [Value Restore](demo.html?control=marble-value-restore) | A glass bead moves through actual bounded edits and restores the exact previous value. |
+| 216 | [Review Summary](demo.html?control=marble-review-summary) | Glass selection beads update actual integer-backed local subtotal and item count. |
+| 217 | [Final Review](demo.html?control=marble-final-review) | A glass seal joins only after review of exact material and quantity, then confirms or revokes locally. |
 
 ## Use in any website
 Download a single module, load it with `type="module"`, and use its custom element inside your real form. MIT · Brajesh Kumar.
