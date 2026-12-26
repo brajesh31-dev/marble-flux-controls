@@ -115,3 +115,6 @@ Umbrella: `npm install @brajesh31-dev/marble-flux-controls`.
 | History Advance | `npm install @brajesh31-dev/marble-history-advance` | `<marble-history-advance>` |
 | Scroll Return | `npm install @brajesh31-dev/marble-scroll-return` | `<marble-scroll-return>` |
 | Skip Focus | `npm install @brajesh31-dev/marble-skip-focus` | `<marble-skip-focus>` |
+| Section Compass | `npm install @brajesh31-dev/marble-section-compass` | `<marble-section-compass>` |
+| Page Dial | `npm install @brajesh31-dev/marble-page-dial` | `<marble-page-dial>` |
+| Step Trail | `npm install @brajesh31-dev/marble-step-trail` | `<marble-step-trail>` |
