@@ -36,7 +36,10 @@
     "./marble-lock-cam": "./controls/marble-lock-cam.js",
     "./marble-pin-socket": "./controls/marble-pin-socket.js",
     "./marble-retry-bearing": "./controls/marble-retry-bearing.js",
-    "./marble-refresh-turbine": "./controls/marble-refresh-turbine.js"
+    "./marble-refresh-turbine": "./controls/marble-refresh-turbine.js",
+    "./marble-play-freeze": "./controls/marble-play-freeze.js",
+    "./marble-reset-spring": "./controls/marble-reset-spring.js",
+    "./marble-press-momentum": "./controls/marble-press-momentum.js"
   },
   "files": [
     "controls",
