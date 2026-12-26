@@ -105,7 +105,10 @@
     "./marble-drawer-bearing": "./controls/marble-drawer-bearing.js",
     "./marble-drop-menu": "./controls/marble-drop-menu.js",
     "./marble-context-funnel": "./controls/marble-context-funnel.js",
-    "./marble-tooltip-shutter": "./controls/marble-tooltip-shutter.js"
+    "./marble-tooltip-shutter": "./controls/marble-tooltip-shutter.js",
+    "./marble-breadcrumb-path": "./controls/marble-breadcrumb-path.js",
+    "./marble-page-wheel": "./controls/marble-page-wheel.js",
+    "./marble-mobile-nav-gate": "./controls/marble-mobile-nav-gate.js"
   },
   "files": [
     "controls",
