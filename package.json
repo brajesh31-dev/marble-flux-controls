@@ -132,7 +132,10 @@
     "./marble-progress-column": "./controls/marble-progress-column.js",
     "./marble-complete-stage": "./controls/marble-complete-stage.js",
     "./marble-date-disc": "./controls/marble-date-disc.js",
-    "./marble-month-wheel": "./controls/marble-month-wheel.js"
+    "./marble-month-wheel": "./controls/marble-month-wheel.js",
+    "./marble-year-drum": "./controls/marble-year-drum.js",
+    "./marble-time-dial": "./controls/marble-time-dial.js",
+    "./marble-time-interval": "./controls/marble-time-interval.js"
   },
   "files": [
     "controls",
