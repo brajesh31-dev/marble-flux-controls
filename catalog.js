@@ -77,5 +77,8 @@ export const ITEMS=[
 {"slug": "marble-step-quantizer", "tag": "marble-step-quantizer", "title": "Step Quantizer", "description": "The glass bead snaps to the nearest real increment while preserving the original reading."},
 {"slug": "marble-frame-nudge", "tag": "marble-frame-nudge", "title": "Frame Nudge", "description": "The glass frame moves by actual signed pixel offsets from a fixed origin."},
 {"slug": "marble-cell-grid-size", "tag": "marble-cell-grid-size", "title": "Cell Grid Size", "description": "Native row and column selectors rebuild the exact number of optical cells."},
-{"slug": "marble-gap-caliper", "tag": "marble-gap-caliper", "title": "Gap Caliper", "description": "Two glass jaws move apart by the actual chosen pixel gap."}
+{"slug": "marble-gap-caliper", "tag": "marble-gap-caliper", "title": "Gap Caliper", "description": "Two glass jaws move apart by the actual chosen pixel gap."},
+{"slug": "marble-radius-cam", "tag": "marble-radius-cam", "title": "Radius Cam", "description": "A calibrated glass die changes its actual CSS corner radius in pixels."},
+{"slug": "marble-text-scale", "tag": "marble-text-scale", "title": "Text Scale", "description": "The specimen displays its actual selected pixel font size."},
+{"slug": "marble-line-spacing", "tag": "marble-line-spacing", "title": "Line Spacing", "description": "The measuring rails and text rhythm follow the actual numeric CSS line-height."}
 ];
