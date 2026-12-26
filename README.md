@@ -5,7 +5,7 @@
 - [Installation](docs/INSTALL.md) · [API](docs/API.md) · [Individual commands](docs/COMMANDS.md) · [Motion design](docs/CHOREOGRAPHY.md) · [Accessibility](docs/ACCESSIBILITY.md) · [Architecture](docs/ARCHITECTURE.md) · [Testing](docs/TESTING.md)
 
 ## Catalog
-189 of 217 planned controls. This number describes the source catalog, not release status.
+193 of 217 planned controls. This number describes the source catalog, not release status.
 
 | No. | Control | Function |
 |---:|---|---|
@@ -198,6 +198,10 @@
 | 187 | [Focus Return](demo.html?control=marble-focus-return) | A glass bead moves with real focus transfer and return, including Escape. |
 | 188 | [Drag Reorder](demo.html?control=marble-drag-reorder) | Move real glass tokens through an ordered list using pointer or keyboard, with bounded reversal. |
 | 189 | [Keyboard Reorder](demo.html?control=marble-keyboard-reorder) | Native buttons and Alt-arrow keys reorder actual tasks while preserving focus. |
+| 190 | [Chip Shift](demo.html?control=marble-chip-shift) | Shift the actual selected token left or right within a bounded ordered list. |
+| 191 | [Item Swap](demo.html?control=marble-item-swap) | Two original glass balls exchange actual local record IDs and reverse on the next swap. |
+| 192 | [Slot Allocation](demo.html?control=marble-slot-allocation) | Move two unique tokens among three sockets, with identities and capacity preserved. |
+| 193 | [Capacity Counter](demo.html?control=marble-capacity-counter) | Glass sockets fill only for real bounded integer occupation. |
 
 ## Use in any website
 Download a single module, load it with `type="module"`, and use its custom element inside your real form. MIT · Brajesh Kumar.
