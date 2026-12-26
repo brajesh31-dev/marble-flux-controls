@@ -25,3 +25,6 @@ Umbrella: `npm install @brajesh31-dev/marble-flux-controls`.
 | Return Orbit | `npm install @brajesh31-dev/marble-return-orbit` | `<marble-return-orbit>` |
 | Snap Confirm | `npm install @brajesh31-dev/marble-snap-confirm` | `<marble-snap-confirm>` |
 | Cancel Chute | `npm install @brajesh31-dev/marble-cancel-chute` | `<marble-cancel-chute>` |
+| Push Release | `npm install @brajesh31-dev/marble-push-release` | `<marble-push-release>` |
+| Twin Tap | `npm install @brajesh31-dev/marble-twin-tap` | `<marble-twin-tap>` |
+| Repeat Press | `npm install @brajesh31-dev/marble-repeat-press` | `<marble-repeat-press>` |
