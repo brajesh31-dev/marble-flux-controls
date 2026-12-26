@@ -69,7 +69,10 @@
     "./marble-fine-rail-slider": "./controls/marble-fine-rail-slider.js",
     "./marble-two-axis-tilt-pad": "./controls/marble-two-axis-tilt-pad.js",
     "./marble-hue-refraction": "./controls/marble-hue-refraction.js",
-    "./marble-saturation-depth": "./controls/marble-saturation-depth.js"
+    "./marble-saturation-depth": "./controls/marble-saturation-depth.js",
+    "./marble-lightness-iris": "./controls/marble-lightness-iris.js",
+    "./marble-opacity-lens": "./controls/marble-opacity-lens.js",
+    "./marble-contrast-gauge": "./controls/marble-contrast-gauge.js"
   },
   "files": [
     "controls",
