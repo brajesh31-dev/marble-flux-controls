@@ -5,7 +5,7 @@
 - [Installation](docs/INSTALL.md) · [API](docs/API.md) · [Individual commands](docs/COMMANDS.md) · [Motion design](docs/CHOREOGRAPHY.md) · [Accessibility](docs/ACCESSIBILITY.md) · [Architecture](docs/ARCHITECTURE.md) · [Testing](docs/TESTING.md)
 
 ## Catalog
-153 of 217 planned controls. This number describes the source catalog, not release status.
+156 of 217 planned controls. This number describes the source catalog, not release status.
 
 | No. | Control | Function |
 |---:|---|---|
@@ -162,6 +162,9 @@
 | 151 | [Focus Depth](demo.html?control=marble-focus-depth) | An optical reticle selects a real clear focal plane while other glass beads blur. |
 | 152 | [Text Alignment](demo.html?control=marble-text-alignment) | A moving registration bead marks the actual alignment of supplied text. |
 | 153 | [Text Case](demo.html?control=marble-text-case) | A glass type roller reversibly changes real CSS text case. |
+| 154 | [Bold Latch](demo.html?control=marble-bold-latch) | A glass platen engages a real bold font weight and releases on reversal. |
+| 155 | [Underline Rail](demo.html?control=marble-underline-rail) | A bead rolls along its rail as real text decoration is enabled or disabled. |
+| 156 | [Font Weight](demo.html?control=marble-font-weight) | A pair of glass dies compress according to actual CSS font weight. |
 
 ## Use in any website
 Download a single module, load it with `type="module"`, and use its custom element inside your real form. MIT · Brajesh Kumar.
