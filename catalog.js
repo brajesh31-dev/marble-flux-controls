@@ -128,5 +128,8 @@ export const ITEMS=[
 {"slug": "marble-time-interval", "tag": "marble-time-interval", "title": "Time Interval", "description": "A 24-hour glass dial displays the true duration of a civil time interval, including overnight."},
 {"slug": "marble-week-compass", "tag": "marble-week-compass", "title": "Week Compass", "description": "Native ISO week selection computes actual Monday and Sunday dates."},
 {"slug": "marble-duration-nudge", "tag": "marble-duration-nudge", "title": "Duration Nudge", "description": "Exact integer-minute changes drive the glass duration position and formatted display."},
-{"slug": "marble-interval-selector", "tag": "marble-interval-selector", "title": "Interval Selector", "description": "The selected recurring interval computes actual intervals per hour without triggering background work."}
+{"slug": "marble-interval-selector", "tag": "marble-interval-selector", "title": "Interval Selector", "description": "The selected recurring interval computes actual intervals per hour without triggering background work."},
+{"slug": "marble-schedule-preference", "tag": "marble-schedule-preference", "title": "Schedule Preference", "description": "A glass marker highlights an actual selected civil time window preference."},
+{"slug": "marble-recurrence-disc", "tag": "marble-recurrence-disc", "title": "Recurrence Disc", "description": "A glass orbit selects a real daily, weekly or calendar-month recurrence and computes next date."},
+{"slug": "marble-repeat-days", "tag": "marble-repeat-days", "title": "Repeat Days", "description": "An orbital weekday chooser computes the next actual repeat dates after a reference."}
 ];
