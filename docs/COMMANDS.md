@@ -61,3 +61,6 @@ Umbrella: `npm install @brajesh31-dev/marble-flux-controls`.
 | Badge Picker | `npm install @brajesh31-dev/marble-badge-picker` | `<marble-badge-picker>` |
 | Avatar Lens | `npm install @brajesh31-dev/marble-avatar-lens` | `<marble-avatar-lens>` |
 | Tag Tray | `npm install @brajesh31-dev/marble-tag-tray` | `<marble-tag-tray>` |
+| Weekday Rail | `npm install @brajesh31-dev/marble-weekday-rail` | `<marble-weekday-rail>` |
+| Size Ring | `npm install @brajesh31-dev/marble-size-ring` | `<marble-size-ring>` |
+| Aspect Frame | `npm install @brajesh31-dev/marble-aspect-frame` | `<marble-aspect-frame>` |
