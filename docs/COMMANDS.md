@@ -163,3 +163,6 @@ Umbrella: `npm install @brajesh31-dev/marble-flux-controls`.
 | Focus Depth | `npm install @brajesh31-dev/marble-focus-depth` | `<marble-focus-depth>` |
 | Text Alignment | `npm install @brajesh31-dev/marble-text-alignment` | `<marble-text-alignment>` |
 | Text Case | `npm install @brajesh31-dev/marble-text-case` | `<marble-text-case>` |
+| Bold Latch | `npm install @brajesh31-dev/marble-bold-latch` | `<marble-bold-latch>` |
+| Underline Rail | `npm install @brajesh31-dev/marble-underline-rail` | `<marble-underline-rail>` |
+| Font Weight | `npm install @brajesh31-dev/marble-font-weight` | `<marble-font-weight>` |
