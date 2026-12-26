@@ -46,3 +46,6 @@ Umbrella: `npm install @brajesh31-dev/marble-flux-controls`.
 | Direction Compass | `npm install @brajesh31-dev/marble-direction-compass` | `<marble-direction-compass>` |
 | Nine-Point Anchor | `npm install @brajesh31-dev/marble-nine-point-anchor` | `<marble-nine-point-anchor>` |
 | Multi-Bead Select | `npm install @brajesh31-dev/marble-multi-bead-select` | `<marble-multi-bead-select>` |
+| Select All Tray | `npm install @brajesh31-dev/marble-select-all-tray` | `<marble-select-all-tray>` |
+| Mixed State Clutch | `npm install @brajesh31-dev/marble-mixed-state-clutch` | `<marble-mixed-state-clutch>` |
+| Token Radio | `npm install @brajesh31-dev/marble-token-radio` | `<marble-token-radio>` |
