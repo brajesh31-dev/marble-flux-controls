@@ -6,3 +6,18 @@ Cool porcelain casings, recessed cobalt grooves, reflective amber and sea-glass 
 | Orbital range | Pointer or keyboard range | Real selected angle moves bead and arc; direct drag snaps to input | Signed direction and boundary respected |
 | Gate latch check | Checkbox change | Glass bead drops into latch; two jaws close | Uncheck raises ball and separates jaws |
 Reduced motion skips transitions and maintains final pose. All art is embedded vector or CSS.
+
+## Movement families through component 60
+
+| Family | Functional action | Material choreography |
+|---|---|---|
+| Gesture actions (13–18) | History reversal, confirmation and actual press/repeat gestures | Detents, chutes and gates follow the real activation state. Release ends the gesture. |
+| Local state (19–27) | Disclosure, masking, bookmark, mute, retry, refresh | The working aperture/contact reveals, seats or releases; async operation outcomes are not simulated network responses. |
+| Timing (28–30) | Play/pause, spring charge/reset and measured press | Motion follows elapsed time or measured press, rather than a decorative loop. |
+| Selection (31–39) | Depth, integer/half rating, compass, anchor, multiple and mixed selection | Glass well occupancy and directional position follow selected values. |
+| Formatting (40–45) | Real color, theme, typeface, locale, currency, length | The optical sample is updated together with the actual formatted value. No currency conversion claim. |
+| Options (46–51) | Priority, status, icon, badge, avatar, tags | The weighted rocker tilts, socket seats, glyph bead rotates, stamp presses and portrait lens flips. |
+| Measurement (52–57) | Weekdays, diameter, aspect, duration, intensity, hundredths | A weekly track seats the chosen days; frames change geometry; duration controls the sample travel; an optical iris follows normalized light intensity. |
+| Continuous motion (58–60) | Signed x/y tilt, hue degrees, saturation | Drag and native keyboard controls update the same coordinate state; the hue prism and saturation tube follow the actual HSL values. |
+
+Decorative surfaces must not intercept clicks intended for the control. Weekday Rail uses an explicit input stacking layer and non-interactive decorative wells so both check and uncheck work. Test selectors use exact accessible names whenever labels overlap (e.g. 0, 50 and 100 percent). Every animation has an immediate reduced-motion equivalent.
