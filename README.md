@@ -5,7 +5,7 @@
 - [Installation](docs/INSTALL.md) · [API](docs/API.md) · [Individual commands](docs/COMMANDS.md) · [Motion design](docs/CHOREOGRAPHY.md) · [Accessibility](docs/ACCESSIBILITY.md) · [Architecture](docs/ARCHITECTURE.md) · [Testing](docs/TESTING.md)
 
 ## Catalog
-99 of 217 planned controls. This number describes the source catalog, not release status.
+102 of 217 planned controls. This number describes the source catalog, not release status.
 
 | No. | Control | Function |
 |---:|---|---|
@@ -108,6 +108,9 @@
 | 97 | [Breadcrumb Path](demo.html?control=marble-breadcrumb-path) | Glass markers highlight the actual selected navigable fragment path. |
 | 98 | [Page Wheel](demo.html?control=marble-page-wheel) | The glass wheel rotates to the real bounded page number. |
 | 99 | [Mobile Nav Gate](demo.html?control=marble-mobile-nav-gate) | A mechanical gate opens actual fragment links with native keyboard dismissal. |
+| 100 | [Search Aperture](demo.html?control=marble-search-aperture) | An optical iris opens as real local search matches host-provided labels. |
+| 101 | [Suggestion Track](demo.html?control=marble-suggestion-track) | Editable native input with an accessible local suggestions list and keyboard selection. |
+| 102 | [History Return](demo.html?control=marble-history-return) | A glass marker follows real local back and forward history, including branching. |
 
 ## Use in any website
 Download a single module, load it with `type="module"`, and use its custom element inside your real form. MIT · Brajesh Kumar.
