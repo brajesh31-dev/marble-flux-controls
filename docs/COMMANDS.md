@@ -175,3 +175,6 @@ Umbrella: `npm install @brajesh31-dev/marble-flux-controls`.
 | Email Seal | `npm install @brajesh31-dev/marble-email-seal` | `<marble-email-seal>` |
 | URL Bridge | `npm install @brajesh31-dev/marble-url-bridge` | `<marble-url-bridge>` |
 | Number Entry | `npm install @brajesh31-dev/marble-number-entry` | `<marble-number-entry>` |
+| Phone Format | `npm install @brajesh31-dev/marble-phone-format` | `<marble-phone-format>` |
+| Inventory Mask | `npm install @brajesh31-dev/marble-inventory-mask` | `<marble-inventory-mask>` |
+| Required Latch | `npm install @brajesh31-dev/marble-required-latch` | `<marble-required-latch>` |
