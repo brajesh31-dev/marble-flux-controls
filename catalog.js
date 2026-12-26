@@ -32,5 +32,8 @@ export const ITEMS=[
 {"slug": "marble-press-momentum", "tag": "marble-press-momentum", "title": "Press Momentum", "description": "Measured hold duration determines the actual 0\u2013100 committed intensity on release."},
 {"slug": "marble-three-well-choice", "tag": "marble-three-well-choice", "title": "Three-Well Choice", "description": "One glass selection bead travels vertically to a real native depth choice."},
 {"slug": "marble-five-well-rating", "tag": "marble-five-well-rating", "title": "Five-Well Rating", "description": "Five original amber wells fill according to actual native integer rating."},
-{"slug": "marble-half-step-rating", "tag": "marble-half-step-rating", "title": "Half-Step Rating", "description": "The optical glass wells fill exactly to the actual native half-step rating."}
+{"slug": "marble-half-step-rating", "tag": "marble-half-step-rating", "title": "Half-Step Rating", "description": "The optical glass wells fill exactly to the actual native half-step rating."},
+{"slug": "marble-direction-compass", "tag": "marble-direction-compass", "title": "Direction Compass", "description": "A magnetic glass needle points to the real cardinal heading selected by native radio."},
+{"slug": "marble-nine-point-anchor", "tag": "marble-nine-point-anchor", "title": "Nine-Point Anchor", "description": "The glass reticle moves to exact native 3\u00d73 anchor coordinates."},
+{"slug": "marble-multi-bead-select", "tag": "marble-multi-bead-select", "title": "Multi-Bead Select", "description": "Individual glass tokens seat into separate wells according to true checkbox selections."}
 ];
