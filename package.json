@@ -159,7 +159,10 @@
     "./marble-subtitle-shutter": "./controls/marble-subtitle-shutter.js",
     "./marble-image-fit-frame": "./controls/marble-image-fit-frame.js",
     "./marble-caption-anchor": "./controls/marble-caption-anchor.js",
-    "./marble-layer-clutch": "./controls/marble-layer-clutch.js"
+    "./marble-layer-clutch": "./controls/marble-layer-clutch.js",
+    "./marble-focus-depth": "./controls/marble-focus-depth.js",
+    "./marble-text-alignment": "./controls/marble-text-alignment.js",
+    "./marble-text-case": "./controls/marble-text-case.js"
   },
   "files": [
     "controls",
