@@ -5,7 +5,7 @@
 - [Installation](docs/INSTALL.md) · [API](docs/API.md) · [Individual commands](docs/COMMANDS.md) · [Motion design](docs/CHOREOGRAPHY.md) · [Accessibility](docs/ACCESSIBILITY.md) · [Architecture](docs/ARCHITECTURE.md) · [Testing](docs/TESTING.md)
 
 ## Catalog
-48 of 217 planned controls. This number describes the source catalog, not release status.
+51 of 217 planned controls. This number describes the source catalog, not release status.
 
 | No. | Control | Function |
 |---:|---|---|
@@ -57,6 +57,9 @@
 | 46 | [Priority Weight](demo.html?control=marble-priority-weight) | A weighted glass rocker reflects native low, normal and high priority. |
 | 47 | [Status Socket](demo.html?control=marble-status-socket) | A glass contact seats into the chosen status socket. |
 | 48 | [Icon Selector](demo.html?control=marble-icon-selector) | The selected glyph is etched onto an optical bead that rotates between choices. |
+| 49 | [Badge Picker](demo.html?control=marble-badge-picker) | A glass stamp prints the actual selected badge on a local medallion. |
+| 50 | [Avatar Lens](demo.html?control=marble-avatar-lens) | An optical lens flips between original SVG avatar choices. |
+| 51 | [Tag Tray](demo.html?control=marble-tag-tray) | Native multi-selection tags seat individual glass chips into a tray. |
 
 ## Use in any website
 Download a single module, load it with `type="module"`, and use its custom element inside your real form. MIT · Brajesh Kumar.
