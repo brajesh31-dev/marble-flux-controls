@@ -71,5 +71,8 @@ export const ITEMS=[
 {"slug": "marble-volume-resonator", "tag": "marble-volume-resonator", "title": "Volume Resonator", "description": "Optical rings follow real media volume without starting audio playback."},
 {"slug": "marble-speed-scale", "tag": "marble-speed-scale", "title": "Speed Scale", "description": "The calibrated needle follows canonical km/h and calculates true mph."},
 {"slug": "marble-temperature-column", "tag": "marble-temperature-column", "title": "Temperature Column", "description": "A glass column rises with Celsius setting and converts to Fahrenheit."},
-{"slug": "marble-percent-tube", "tag": "marble-percent-tube", "title": "Percent Tube", "description": "A real percent range drives a fluid meniscus from empty to full."}
+{"slug": "marble-percent-tube", "tag": "marble-percent-tube", "title": "Percent Tube", "description": "A real percent range drives a fluid meniscus from empty to full."},
+{"slug": "marble-capacity-split", "tag": "marble-capacity-split", "title": "Capacity Split", "description": "Exactly twelve glass units move reversibly between two shared vessels."},
+{"slug": "marble-threshold-gate", "tag": "marble-threshold-gate", "title": "Threshold Gate", "description": "A real hysteresis gate opens at an upper threshold and closes at a lower threshold."},
+{"slug": "marble-step-quantizer", "tag": "marble-step-quantizer", "title": "Step Quantizer", "description": "The glass bead snaps to the nearest real increment while preserving the original reading."}
 ];
