@@ -5,7 +5,7 @@
 - [Installation](docs/INSTALL.md) · [API](docs/API.md) · [Individual commands](docs/COMMANDS.md) · [Motion design](docs/CHOREOGRAPHY.md) · [Accessibility](docs/ACCESSIBILITY.md) · [Architecture](docs/ARCHITECTURE.md) · [Testing](docs/TESTING.md)
 
 ## Catalog
-21 of 217 planned controls. This number describes the source catalog, not release status.
+24 of 217 planned controls. This number describes the source catalog, not release status.
 
 | No. | Control | Function |
 |---:|---|---|
@@ -30,6 +30,9 @@
 | 19 | [Focus Shutter](demo.html?control=marble-focus-shutter) | A glass shutter hides or returns actual secondary slotted content with the native focus preference. |
 | 20 | [Reveal Window](demo.html?control=marble-reveal-window) | Glass-ball shutters expose genuine supplied disclosure content and reverse on close. |
 | 21 | [Hide Lens](demo.html?control=marble-hide-lens) | An opaque moving lens masks actual supplied text visually, not as encryption. |
+| 22 | [Bookmark Bead](demo.html?control=marble-bookmark-bead) | The glass bookmark token docks precisely on a genuine native bookmark state. |
+| 23 | [Mute Clutch](demo.html?control=marble-mute-clutch) | The clutch separates on real mute preference, optionally controlling a caller-supplied media element. |
+| 24 | [Lock Cam](demo.html?control=marble-lock-cam) | A glass cam rotates and shackle seats to reflect actual local lock preference. |
 
 ## Use in any website
 Download a single module, load it with `type="module"`, and use its custom element inside your real form. MIT · Brajesh Kumar.
