@@ -168,7 +168,10 @@
     "./marble-font-weight": "./controls/marble-font-weight.js",
     "./marble-letter-tracking": "./controls/marble-letter-tracking.js",
     "./marble-wrap-preference": "./controls/marble-wrap-preference.js",
-    "./marble-character-counter": "./controls/marble-character-counter.js"
+    "./marble-character-counter": "./controls/marble-character-counter.js",
+    "./marble-password-iris": "./controls/marble-password-iris.js",
+    "./marble-copy-value": "./controls/marble-copy-value.js",
+    "./marble-input-clear": "./controls/marble-input-clear.js"
   },
   "files": [
     "controls",
