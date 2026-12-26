@@ -5,7 +5,7 @@
 - [Installation](docs/INSTALL.md) · [API](docs/API.md) · [Individual commands](docs/COMMANDS.md) · [Motion design](docs/CHOREOGRAPHY.md) · [Accessibility](docs/ACCESSIBILITY.md) · [Architecture](docs/ARCHITECTURE.md) · [Testing](docs/TESTING.md)
 
 ## Catalog
-27 of 217 planned controls. This number describes the source catalog, not release status.
+30 of 217 planned controls. This number describes the source catalog, not release status.
 
 | No. | Control | Function |
 |---:|---|---|
@@ -36,6 +36,9 @@
 | 25 | [Pin Socket](demo.html?control=marble-pin-socket) | A glass-headed pin seats into its socket following genuine native pinned state. |
 | 26 | [Retry Bearing](demo.html?control=marble-retry-bearing) | A bearing rotates only during a real caller-supplied asynchronous operation, reporting the actual outcome. |
 | 27 | [Refresh Turbine](demo.html?control=marble-refresh-turbine) | A glass turbine turns with actual refresh request events and activation count. |
+| 28 | [Play Freeze](demo.html?control=marble-play-freeze) | A glass orb advances only during actual local monotonic playback, and freezes on pause. |
+| 29 | [Reset Spring](demo.html?control=marble-reset-spring) | An actual accumulated local charge compresses a working spring indicator and releases to zero. |
+| 30 | [Press Momentum](demo.html?control=marble-press-momentum) | Measured hold duration determines the actual 0–100 committed intensity on release. |
 
 ## Use in any website
 Download a single module, load it with `type="module"`, and use its custom element inside your real form. MIT · Brajesh Kumar.
