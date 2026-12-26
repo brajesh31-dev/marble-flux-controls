@@ -5,7 +5,7 @@
 - [Installation](docs/INSTALL.md) · [API](docs/API.md) · [Individual commands](docs/COMMANDS.md) · [Motion design](docs/CHOREOGRAPHY.md) · [Accessibility](docs/ACCESSIBILITY.md) · [Architecture](docs/ARCHITECTURE.md) · [Testing](docs/TESTING.md)
 
 ## Catalog
-78 of 217 planned controls. This number describes the source catalog, not release status.
+81 of 217 planned controls. This number describes the source catalog, not release status.
 
 | No. | Control | Function |
 |---:|---|---|
@@ -87,6 +87,9 @@
 | 76 | [Frame Nudge](demo.html?control=marble-frame-nudge) | The glass frame moves by actual signed pixel offsets from a fixed origin. |
 | 77 | [Cell Grid Size](demo.html?control=marble-cell-grid-size) | Native row and column selectors rebuild the exact number of optical cells. |
 | 78 | [Gap Caliper](demo.html?control=marble-gap-caliper) | Two glass jaws move apart by the actual chosen pixel gap. |
+| 79 | [Radius Cam](demo.html?control=marble-radius-cam) | A calibrated glass die changes its actual CSS corner radius in pixels. |
+| 80 | [Text Scale](demo.html?control=marble-text-scale) | The specimen displays its actual selected pixel font size. |
+| 81 | [Line Spacing](demo.html?control=marble-line-spacing) | The measuring rails and text rhythm follow the actual numeric CSS line-height. |
 
 ## Use in any website
 Download a single module, load it with `type="module"`, and use its custom element inside your real form. MIT · Brajesh Kumar.
