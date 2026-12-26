@@ -164,5 +164,8 @@ export const ITEMS=[
 {"slug": "marble-input-clear", "tag": "marble-input-clear", "title": "Input Clear", "description": "The glass bead moves when actual input is cleared, then restores the preceding value on undo."},
 {"slug": "marble-email-seal", "tag": "marble-email-seal", "title": "Email Seal", "description": "A real email-format result seats the glass seal; it does not verify address ownership."},
 {"slug": "marble-url-bridge", "tag": "marble-url-bridge", "title": "URL Bridge", "description": "Two glass bridge spans connect when the supplied HTTP(S) address has valid syntax."},
-{"slug": "marble-number-entry", "tag": "marble-number-entry", "title": "Number Entry", "description": "A native integer field moves a glass bead within real bounds and reports invalid input."}
+{"slug": "marble-number-entry", "tag": "marble-number-entry", "title": "Number Entry", "description": "A native integer field moves a glass bead within real bounds and reports invalid input."},
+{"slug": "marble-phone-format", "tag": "marble-phone-format", "title": "Phone Format", "description": "Ten glass sockets fill with actual local numeric digits and display grouped formatting."},
+{"slug": "marble-inventory-mask", "tag": "marble-inventory-mask", "title": "Inventory Mask", "description": "Glass cells show the literal local inventory code and validate the AA-0000 pattern."},
+{"slug": "marble-required-latch", "tag": "marble-required-latch", "title": "Required Latch", "description": "A glass lock seats only when a real required local acknowledgement is checked."}
 ];
