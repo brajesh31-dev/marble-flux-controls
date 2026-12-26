@@ -130,3 +130,6 @@ Umbrella: `npm install @brajesh31-dev/marble-flux-controls`.
 | Split Marker | `npm install @brajesh31-dev/marble-split-marker` | `<marble-split-marker>` |
 | Lap Socket | `npm install @brajesh31-dev/marble-lap-socket` | `<marble-lap-socket>` |
 | Progress Column | `npm install @brajesh31-dev/marble-progress-column` | `<marble-progress-column>` |
+| Complete Stage | `npm install @brajesh31-dev/marble-complete-stage` | `<marble-complete-stage>` |
+| Date Disc | `npm install @brajesh31-dev/marble-date-disc` | `<marble-date-disc>` |
+| Month Wheel | `npm install @brajesh31-dev/marble-month-wheel` | `<marble-month-wheel>` |
