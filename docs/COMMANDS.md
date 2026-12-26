@@ -37,3 +37,6 @@ Umbrella: `npm install @brajesh31-dev/marble-flux-controls`.
 | Pin Socket | `npm install @brajesh31-dev/marble-pin-socket` | `<marble-pin-socket>` |
 | Retry Bearing | `npm install @brajesh31-dev/marble-retry-bearing` | `<marble-retry-bearing>` |
 | Refresh Turbine | `npm install @brajesh31-dev/marble-refresh-turbine` | `<marble-refresh-turbine>` |
+| Play Freeze | `npm install @brajesh31-dev/marble-play-freeze` | `<marble-play-freeze>` |
+| Reset Spring | `npm install @brajesh31-dev/marble-reset-spring` | `<marble-reset-spring>` |
+| Press Momentum | `npm install @brajesh31-dev/marble-press-momentum` | `<marble-press-momentum>` |
