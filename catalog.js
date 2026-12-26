@@ -192,5 +192,9 @@ export const ITEMS=[
 {"slug": "marble-chip-shift", "tag": "marble-chip-shift", "title": "Chip Shift", "description": "Shift the actual selected token left or right within a bounded ordered list."},
 {"slug": "marble-item-swap", "tag": "marble-item-swap", "title": "Item Swap", "description": "Two original glass balls exchange actual local record IDs and reverse on the next swap."},
 {"slug": "marble-slot-allocation", "tag": "marble-slot-allocation", "title": "Slot Allocation", "description": "Move two unique tokens among three sockets, with identities and capacity preserved."},
-{"slug": "marble-capacity-counter", "tag": "marble-capacity-counter", "title": "Capacity Counter", "description": "Glass sockets fill only for real bounded integer occupation."}
+{"slug": "marble-capacity-counter", "tag": "marble-capacity-counter", "title": "Capacity Counter", "description": "Glass sockets fill only for real bounded integer occupation."},
+{"slug": "marble-add-record", "tag": "marble-add-record", "title": "Add Record", "description": "A glass bead seats for each actual unique local record within bounded capacity."},
+{"slug": "marble-remove-confirm", "tag": "marble-remove-confirm", "title": "Remove Confirm", "description": "A glass token moves to a gate for explicit confirmation before local removal."},
+{"slug": "marble-undo-removal", "tag": "marble-undo-removal", "title": "Undo Removal", "description": "A glass token withdraws on local removal and is reinserted at its exact prior index on undo."},
+{"slug": "marble-rename-draft", "tag": "marble-rename-draft", "title": "Rename Draft", "description": "A glass indicator marks an unapplied name; the actual stored name changes only on apply."}
 ];
