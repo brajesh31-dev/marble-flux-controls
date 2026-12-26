@@ -158,5 +158,8 @@ export const ITEMS=[
 {"slug": "marble-font-weight", "tag": "marble-font-weight", "title": "Font Weight", "description": "A pair of glass dies compress according to actual CSS font weight."},
 {"slug": "marble-letter-tracking", "tag": "marble-letter-tracking", "title": "Letter Tracking", "description": "Glass calipers indicate actual CSS letter spacing in half-pixel increments."},
 {"slug": "marble-wrap-preference", "tag": "marble-wrap-preference", "title": "Wrap Preference", "description": "A moving glass roller toggles actual text wrapping without deleting content."},
-{"slug": "marble-character-counter", "tag": "marble-character-counter", "title": "Character Counter", "description": "A glass fill rail counts real Unicode code points and reports over-limit input."}
+{"slug": "marble-character-counter", "tag": "marble-character-counter", "title": "Character Counter", "description": "A glass fill rail counts real Unicode code points and reports over-limit input."},
+{"slug": "marble-password-iris", "tag": "marble-password-iris", "title": "Password Iris", "description": "A glass iris opens and closes actual password visibility; the demo hides submitted text."},
+{"slug": "marble-copy-value", "tag": "marble-copy-value", "title": "Copy Value", "description": "A glass stack seats when an explicit local clipboard write actually succeeds."},
+{"slug": "marble-input-clear", "tag": "marble-input-clear", "title": "Input Clear", "description": "The glass bead moves when actual input is cleared, then restores the preceding value on undo."}
 ];
