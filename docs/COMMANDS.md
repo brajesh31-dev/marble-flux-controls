@@ -106,3 +106,6 @@ Umbrella: `npm install @brajesh31-dev/marble-flux-controls`.
 | Drop Menu | `npm install @brajesh31-dev/marble-drop-menu` | `<marble-drop-menu>` |
 | Context Funnel | `npm install @brajesh31-dev/marble-context-funnel` | `<marble-context-funnel>` |
 | Tooltip Shutter | `npm install @brajesh31-dev/marble-tooltip-shutter` | `<marble-tooltip-shutter>` |
+| Breadcrumb Path | `npm install @brajesh31-dev/marble-breadcrumb-path` | `<marble-breadcrumb-path>` |
+| Page Wheel | `npm install @brajesh31-dev/marble-page-wheel` | `<marble-page-wheel>` |
+| Mobile Nav Gate | `npm install @brajesh31-dev/marble-mobile-nav-gate` | `<marble-mobile-nav-gate>` |
