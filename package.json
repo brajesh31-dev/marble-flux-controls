@@ -39,7 +39,10 @@
     "./marble-refresh-turbine": "./controls/marble-refresh-turbine.js",
     "./marble-play-freeze": "./controls/marble-play-freeze.js",
     "./marble-reset-spring": "./controls/marble-reset-spring.js",
-    "./marble-press-momentum": "./controls/marble-press-momentum.js"
+    "./marble-press-momentum": "./controls/marble-press-momentum.js",
+    "./marble-three-well-choice": "./controls/marble-three-well-choice.js",
+    "./marble-five-well-rating": "./controls/marble-five-well-rating.js",
+    "./marble-half-step-rating": "./controls/marble-half-step-rating.js"
   },
   "files": [
     "controls",
