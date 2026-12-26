@@ -184,3 +184,6 @@ Umbrella: `npm install @brajesh31-dev/marble-flux-controls`.
 | Tag Entry | `npm install @brajesh31-dev/marble-tag-entry` | `<marble-tag-entry>` |
 | File Intake | `npm install @brajesh31-dev/marble-file-intake` | `<marble-file-intake>` |
 | File Remove | `npm install @brajesh31-dev/marble-file-remove` | `<marble-file-remove>` |
+| Extension Gate | `npm install @brajesh31-dev/marble-extension-gate` | `<marble-extension-gate>` |
+| Image Attachment | `npm install @brajesh31-dev/marble-image-attachment` | `<marble-image-attachment>` |
+| Text Import | `npm install @brajesh31-dev/marble-text-import` | `<marble-text-import>` |
