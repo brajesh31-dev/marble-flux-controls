@@ -196,3 +196,6 @@ Umbrella: `npm install @brajesh31-dev/marble-flux-controls`.
 | Row Check | `npm install @brajesh31-dev/marble-row-check` | `<marble-row-check>` |
 | Form Reset | `npm install @brajesh31-dev/marble-form-reset` | `<marble-form-reset>` |
 | Range Reset | `npm install @brajesh31-dev/marble-range-reset` | `<marble-range-reset>` |
+| Focus Return | `npm install @brajesh31-dev/marble-focus-return` | `<marble-focus-return>` |
+| Drag Reorder | `npm install @brajesh31-dev/marble-drag-reorder` | `<marble-drag-reorder>` |
+| Keyboard Reorder | `npm install @brajesh31-dev/marble-keyboard-reorder` | `<marble-keyboard-reorder>` |
