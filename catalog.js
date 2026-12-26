@@ -26,5 +26,8 @@ export const ITEMS=[
 {"slug": "marble-lock-cam", "tag": "marble-lock-cam", "title": "Lock Cam", "description": "A glass cam rotates and shackle seats to reflect actual local lock preference."},
 {"slug": "marble-pin-socket", "tag": "marble-pin-socket", "title": "Pin Socket", "description": "A glass-headed pin seats into its socket following genuine native pinned state."},
 {"slug": "marble-retry-bearing", "tag": "marble-retry-bearing", "title": "Retry Bearing", "description": "A bearing rotates only during a real caller-supplied asynchronous operation, reporting the actual outcome."},
-{"slug": "marble-refresh-turbine", "tag": "marble-refresh-turbine", "title": "Refresh Turbine", "description": "A glass turbine turns with actual refresh request events and activation count."}
+{"slug": "marble-refresh-turbine", "tag": "marble-refresh-turbine", "title": "Refresh Turbine", "description": "A glass turbine turns with actual refresh request events and activation count."},
+{"slug": "marble-play-freeze", "tag": "marble-play-freeze", "title": "Play Freeze", "description": "A glass orb advances only during actual local monotonic playback, and freezes on pause."},
+{"slug": "marble-reset-spring", "tag": "marble-reset-spring", "title": "Reset Spring", "description": "An actual accumulated local charge compresses a working spring indicator and releases to zero."},
+{"slug": "marble-press-momentum", "tag": "marble-press-momentum", "title": "Press Momentum", "description": "Measured hold duration determines the actual 0\u2013100 committed intensity on release."}
 ];
