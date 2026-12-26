@@ -122,5 +122,8 @@ export const ITEMS=[
 {"slug": "marble-progress-column", "tag": "marble-progress-column", "title": "Progress Column", "description": "The glass column reflects an actual supplied progress value and native progress element."},
 {"slug": "marble-complete-stage", "tag": "marble-complete-stage", "title": "Complete Stage", "description": "The glass socket latches actual local completion only when host readiness permits."},
 {"slug": "marble-date-disc", "tag": "marble-date-disc", "title": "Date Disc", "description": "An actual validated ISO civil date drives the day disc and calendar month length."},
-{"slug": "marble-month-wheel", "tag": "marble-month-wheel", "title": "Month Wheel", "description": "The real month and configurable year determine actual month length and the optical marker."}
+{"slug": "marble-month-wheel", "tag": "marble-month-wheel", "title": "Month Wheel", "description": "The real month and configurable year determine actual month length and the optical marker."},
+{"slug": "marble-year-drum", "tag": "marble-year-drum", "title": "Year Drum", "description": "Four glass odometer drums show the chosen civil year and real leap-year day count."},
+{"slug": "marble-time-dial", "tag": "marble-time-dial", "title": "Time Dial", "description": "Clock hands rotate with the actual native minute-precision time value."},
+{"slug": "marble-time-interval", "tag": "marble-time-interval", "title": "Time Interval", "description": "A 24-hour glass dial displays the true duration of a civil time interval, including overnight."}
 ];
