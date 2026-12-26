@@ -183,7 +183,10 @@
     "./marble-text-area": "./controls/marble-text-area.js",
     "./marble-tag-entry": "./controls/marble-tag-entry.js",
     "./marble-file-intake": "./controls/marble-file-intake.js",
-    "./marble-file-remove": "./controls/marble-file-remove.js"
+    "./marble-file-remove": "./controls/marble-file-remove.js",
+    "./marble-extension-gate": "./controls/marble-extension-gate.js",
+    "./marble-image-attachment": "./controls/marble-image-attachment.js",
+    "./marble-text-import": "./controls/marble-text-import.js"
   },
   "files": [
     "controls",
