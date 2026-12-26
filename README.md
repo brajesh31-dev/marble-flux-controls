@@ -5,7 +5,7 @@
 - [Installation](docs/INSTALL.md) · [API](docs/API.md) · [Individual commands](docs/COMMANDS.md) · [Motion design](docs/CHOREOGRAPHY.md) · [Accessibility](docs/ACCESSIBILITY.md) · [Architecture](docs/ARCHITECTURE.md) · [Testing](docs/TESTING.md)
 
 ## Catalog
-201 of 217 planned controls. This number describes the source catalog, not release status.
+205 of 217 planned controls. This number describes the source catalog, not release status.
 
 | No. | Control | Function |
 |---:|---|---|
@@ -210,6 +210,10 @@
 | 199 | [Draft Restore](demo.html?control=marble-draft-restore) | A glass return rail restores the exact supplied local snapshot to the editable draft. |
 | 200 | [Editable Caption](demo.html?control=marble-editable-caption) | A live original scene shows real plain-text caption edits and hides empty captions. |
 | 201 | [Record Search](demo.html?control=marble-record-search) | An optical lens reacts to real local record filtering, without network access. |
+| 202 | [Stable Sort](demo.html?control=marble-stable-sort) | Glass tracks represent actual numeric records in stable ascending, descending or original order. |
+| 203 | [Category Filter](demo.html?control=marble-category-filter) | Local category filtering seats only matching record tokens, preserving source data. |
+| 204 | [Record Bookmark](demo.html?control=marble-record-bookmark) | Glass bookmark tokens seat only for real selected record IDs. |
+| 205 | [Notice Dismiss](demo.html?control=marble-notice-dismiss) | An actual local notice slides out of view and returns on request. |
 
 ## Use in any website
 Download a single module, load it with `type="module"`, and use its custom element inside your real form. MIT · Brajesh Kumar.
