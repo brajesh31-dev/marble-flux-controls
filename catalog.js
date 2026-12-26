@@ -194,7 +194,7 @@ export const ITEMS=[
 {"slug": "marble-slot-allocation", "tag": "marble-slot-allocation", "title": "Slot Allocation", "description": "Move two unique tokens among three sockets, with identities and capacity preserved."},
 {"slug": "marble-capacity-counter", "tag": "marble-capacity-counter", "title": "Capacity Counter", "description": "Glass sockets fill only for real bounded integer occupation."},
 {"slug": "marble-add-record", "tag": "marble-add-record", "title": "Add Record", "description": "A glass bead seats for each actual unique local record within bounded capacity."},
-{"slug": "marble-remove-confirm", "tag": "marble-remove-confirm", "title": "Remove Confirm", "description": "A glass token moves to a gate for explicit confirmation before local removal."},
+{"slug": "marble-remove-confirm", "tag": "marble-remove-confirm", "version": 2, "title": "Remove Confirm", "description": "A glass token moves to a gate for explicit confirmation before local removal."},
 {"slug": "marble-undo-removal", "tag": "marble-undo-removal", "title": "Undo Removal", "description": "A glass token withdraws on local removal and is reinserted at its exact prior index on undo."},
 {"slug": "marble-rename-draft", "tag": "marble-rename-draft", "title": "Rename Draft", "description": "A glass indicator marks an unapplied name; the actual stored name changes only on apply."},
 {"slug": "marble-draft-save", "tag": "marble-draft-save", "title": "Draft Save", "description": "A glass bead seats only when the local draft is explicitly committed to its snapshot."},
@@ -212,5 +212,9 @@ export const ITEMS=[
 {"slug": "marble-review-revoke", "tag": "marble-review-revoke", "title": "Review Revoke", "description": "A glass approval seal lifts when its genuine local review is revoked and seats again on approval."},
 {"slug": "marble-action-history", "tag": "marble-action-history", "title": "Action History", "description": "A glass timeline records actual local action labels, back/forward and branch truncation."},
 {"slug": "marble-selection-count", "tag": "marble-selection-count", "title": "Selection Count", "description": "Glass beads show exact local selected-token count and real select-all and clear."},
-{"slug": "marble-preference-group", "tag": "marble-preference-group", "title": "Preference Group", "description": "Independent glass switches toggle actual local boolean settings without changing system settings."}
+{"slug": "marble-preference-group", "tag": "marble-preference-group", "title": "Preference Group", "description": "Independent glass switches toggle actual local boolean settings without changing system settings."},
+{"slug": "marble-snapshot-store", "tag": "marble-snapshot-store", "title": "Snapshot Store", "description": "A glass bead seats on explicit local snapshot storage; restore preserves exact saved text."},
+{"slug": "marble-value-restore", "tag": "marble-value-restore", "title": "Value Restore", "description": "A glass bead moves through actual bounded edits and restores the exact previous value."},
+{"slug": "marble-review-summary", "tag": "marble-review-summary", "title": "Review Summary", "description": "Glass selection beads update actual integer-backed local subtotal and item count."},
+{"slug": "marble-final-review", "tag": "marble-final-review", "title": "Final Review", "description": "A glass seal joins only after review of exact material and quantity, then confirms or revokes locally."}
 ];
