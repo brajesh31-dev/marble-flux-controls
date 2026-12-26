@@ -94,3 +94,6 @@ Umbrella: `npm install @brajesh31-dev/marble-flux-controls`.
 | Rotation Plate | `npm install @brajesh31-dev/marble-rotation-plate` | `<marble-rotation-plate>` |
 | Magnification Ring | `npm install @brajesh31-dev/marble-magnification-ring` | `<marble-magnification-ring>` |
 | Pan Carriage | `npm install @brajesh31-dev/marble-pan-carriage` | `<marble-pan-carriage>` |
+| Crop Jaws | `npm install @brajesh31-dev/marble-crop-jaws` | `<marble-crop-jaws>` |
+| Precision Decimal | `npm install @brajesh31-dev/marble-precision-decimal` | `<marble-precision-decimal>` |
+| Pressure Preference | `npm install @brajesh31-dev/marble-pressure-preference` | `<marble-pressure-preference>` |
