@@ -85,3 +85,6 @@ Umbrella: `npm install @brajesh31-dev/marble-flux-controls`.
 | Capacity Split | `npm install @brajesh31-dev/marble-capacity-split` | `<marble-capacity-split>` |
 | Threshold Gate | `npm install @brajesh31-dev/marble-threshold-gate` | `<marble-threshold-gate>` |
 | Step Quantizer | `npm install @brajesh31-dev/marble-step-quantizer` | `<marble-step-quantizer>` |
+| Frame Nudge | `npm install @brajesh31-dev/marble-frame-nudge` | `<marble-frame-nudge>` |
+| Cell Grid Size | `npm install @brajesh31-dev/marble-cell-grid-size` | `<marble-cell-grid-size>` |
+| Gap Caliper | `npm install @brajesh31-dev/marble-gap-caliper` | `<marble-gap-caliper>` |
