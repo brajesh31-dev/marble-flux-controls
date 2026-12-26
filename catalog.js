@@ -110,5 +110,8 @@ export const ITEMS=[
 {"slug": "marble-step-trail", "tag": "marble-step-trail", "title": "Step Trail", "description": "The glass trail shows true completed prerequisites and reversible ordered step state."},
 {"slug": "marble-carousel-rail", "tag": "marble-carousel-rail", "title": "Carousel Rail", "description": "Three original illustrated slides move under real bounded carousel navigation."},
 {"slug": "marble-pager-gauge", "tag": "marble-pager-gauge", "title": "Pager Gauge", "description": "Page size determines actual page count and visible record interval."},
-{"slug": "marble-filter-clear", "tag": "marble-filter-clear", "title": "Filter Clear", "description": "Clears true selected facets and restores the exact previous selection on Undo."}
+{"slug": "marble-filter-clear", "tag": "marble-filter-clear", "title": "Filter Clear", "description": "Clears true selected facets and restores the exact previous selection on Undo."},
+{"slug": "marble-horizontal-tab-rail", "tag": "marble-horizontal-tab-rail", "title": "Horizontal Tab Rail", "description": "A glass bead slides along actual horizontal accessible tabs."},
+{"slug": "marble-vertical-tab-rail", "tag": "marble-vertical-tab-rail", "title": "Vertical Tab Rail", "description": "The glass bead descends a shaft as the selected real vertical panel changes."},
+{"slug": "marble-anchor-lift", "tag": "marble-anchor-lift", "title": "Anchor Lift", "description": "A glass lift moves with named sections as an actual local scroll container changes position."}
 ];
