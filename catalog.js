@@ -140,5 +140,8 @@ export const ITEMS=[
 {"slug": "marble-compare-lens", "tag": "marble-compare-lens", "title": "Compare Lens", "description": "Two original illustrated views reveal the actual percentage selected with a native comparison slider."},
 {"slug": "marble-film-scrubber", "tag": "marble-film-scrubber", "title": "Film Scrubber", "description": "The selected real frame updates an original illustrated scene, with optional host media seeking."},
 {"slug": "marble-trim-in", "tag": "marble-trim-in", "title": "Trim In", "description": "The moving glass jaw marks the actual bounded start before an exclusive end."},
-{"slug": "marble-trim-out", "tag": "marble-trim-out", "title": "Trim Out", "description": "The right glass jaw marks an actual bounded exclusive end after the start."}
+{"slug": "marble-trim-out", "tag": "marble-trim-out", "title": "Trim Out", "description": "The right glass jaw marks an actual bounded exclusive end after the start."},
+{"slug": "marble-frame-stepper", "tag": "marble-frame-stepper", "title": "Frame Stepper", "description": "A glass film frame moves through exact bounded frame indices and frame-time conversion."},
+{"slug": "marble-play-pause-lens", "tag": "marble-play-pause-lens", "title": "Play Pause Lens", "description": "A real local illustrated animation runs at monotonic frame timing and freezes on pause."},
+{"slug": "marble-loop-toggle", "tag": "marble-loop-toggle", "title": "Loop Toggle", "description": "A glass repeat switch sets actual local state and an optional supplied media loop property."}
 ];
