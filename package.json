@@ -162,7 +162,10 @@
     "./marble-layer-clutch": "./controls/marble-layer-clutch.js",
     "./marble-focus-depth": "./controls/marble-focus-depth.js",
     "./marble-text-alignment": "./controls/marble-text-alignment.js",
-    "./marble-text-case": "./controls/marble-text-case.js"
+    "./marble-text-case": "./controls/marble-text-case.js",
+    "./marble-bold-latch": "./controls/marble-bold-latch.js",
+    "./marble-underline-rail": "./controls/marble-underline-rail.js",
+    "./marble-font-weight": "./controls/marble-font-weight.js"
   },
   "files": [
     "controls",
