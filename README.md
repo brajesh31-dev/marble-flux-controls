@@ -5,7 +5,7 @@
 - [Installation](docs/INSTALL.md) · [API](docs/API.md) · [Individual commands](docs/COMMANDS.md) · [Motion design](docs/CHOREOGRAPHY.md) · [Accessibility](docs/ACCESSIBILITY.md) · [Architecture](docs/ARCHITECTURE.md) · [Testing](docs/TESTING.md)
 
 ## Catalog
-15 of 217 planned controls. This number describes the source catalog, not release status.
+18 of 217 planned controls. This number describes the source catalog, not release status.
 
 | No. | Control | Function |
 |---:|---|---|
@@ -24,6 +24,9 @@
 | 13 | [Return Orbit](demo.html?control=marble-return-orbit) | A glass bead follows actual back and redo through supplied local history. |
 | 14 | [Snap Confirm](demo.html?control=marble-snap-confirm) | Two glass halves seat into one sphere on real local confirmation and reverse on revocation. |
 | 15 | [Cancel Chute](demo.html?control=marble-cancel-chute) | The glass ball follows actual cancellation and restoration of a local pending action. |
+| 16 | [Push Release](demo.html?control=marble-push-release) | A glass plunger compresses only while a genuine momentary input is pressed. |
+| 17 | [Twin Tap](demo.html?control=marble-twin-tap) | The bead travels through two detents only on real successive native taps within 1.2 seconds. |
+| 18 | [Repeat Press](demo.html?control=marble-repeat-press) | An actual bounded count fills a marble tray while a press is held, then stops upon release. |
 
 ## Use in any website
 Download a single module, load it with `type="module"`, and use its custom element inside your real form. MIT · Brajesh Kumar.
