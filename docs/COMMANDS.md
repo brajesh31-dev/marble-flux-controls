@@ -160,3 +160,6 @@ Umbrella: `npm install @brajesh31-dev/marble-flux-controls`.
 | Image Fit Frame | `npm install @brajesh31-dev/marble-image-fit-frame` | `<marble-image-fit-frame>` |
 | Caption Anchor | `npm install @brajesh31-dev/marble-caption-anchor` | `<marble-caption-anchor>` |
 | Layer Clutch | `npm install @brajesh31-dev/marble-layer-clutch` | `<marble-layer-clutch>` |
+| Focus Depth | `npm install @brajesh31-dev/marble-focus-depth` | `<marble-focus-depth>` |
+| Text Alignment | `npm install @brajesh31-dev/marble-text-alignment` | `<marble-text-alignment>` |
+| Text Case | `npm install @brajesh31-dev/marble-text-case` | `<marble-text-case>` |
