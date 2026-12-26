@@ -199,3 +199,7 @@ Umbrella: `npm install @brajesh31-dev/marble-flux-controls`.
 | Focus Return | `npm install @brajesh31-dev/marble-focus-return` | `<marble-focus-return>` |
 | Drag Reorder | `npm install @brajesh31-dev/marble-drag-reorder` | `<marble-drag-reorder>` |
 | Keyboard Reorder | `npm install @brajesh31-dev/marble-keyboard-reorder` | `<marble-keyboard-reorder>` |
+| Chip Shift | `npm install @brajesh31-dev/marble-chip-shift` | `<marble-chip-shift>` |
+| Item Swap | `npm install @brajesh31-dev/marble-item-swap` | `<marble-item-swap>` |
+| Slot Allocation | `npm install @brajesh31-dev/marble-slot-allocation` | `<marble-slot-allocation>` |
+| Capacity Counter | `npm install @brajesh31-dev/marble-capacity-counter` | `<marble-capacity-counter>` |
