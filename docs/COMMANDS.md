@@ -203,3 +203,7 @@ Umbrella: `npm install @brajesh31-dev/marble-flux-controls`.
 | Item Swap | `npm install @brajesh31-dev/marble-item-swap` | `<marble-item-swap>` |
 | Slot Allocation | `npm install @brajesh31-dev/marble-slot-allocation` | `<marble-slot-allocation>` |
 | Capacity Counter | `npm install @brajesh31-dev/marble-capacity-counter` | `<marble-capacity-counter>` |
+| Add Record | `npm install @brajesh31-dev/marble-add-record` | `<marble-add-record>` |
+| Remove Confirm | `npm install @brajesh31-dev/marble-remove-confirm` | `<marble-remove-confirm>` |
+| Undo Removal | `npm install @brajesh31-dev/marble-undo-removal` | `<marble-undo-removal>` |
+| Rename Draft | `npm install @brajesh31-dev/marble-rename-draft` | `<marble-rename-draft>` |
