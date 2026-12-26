@@ -136,3 +136,6 @@ Umbrella: `npm install @brajesh31-dev/marble-flux-controls`.
 | Year Drum | `npm install @brajesh31-dev/marble-year-drum` | `<marble-year-drum>` |
 | Time Dial | `npm install @brajesh31-dev/marble-time-dial` | `<marble-time-dial>` |
 | Time Interval | `npm install @brajesh31-dev/marble-time-interval` | `<marble-time-interval>` |
+| Week Compass | `npm install @brajesh31-dev/marble-week-compass` | `<marble-week-compass>` |
+| Duration Nudge | `npm install @brajesh31-dev/marble-duration-nudge` | `<marble-duration-nudge>` |
+| Interval Selector | `npm install @brajesh31-dev/marble-interval-selector` | `<marble-interval-selector>` |
