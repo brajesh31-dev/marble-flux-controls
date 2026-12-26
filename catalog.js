@@ -47,5 +47,8 @@ export const ITEMS=[
 {"slug": "marble-unit-converter", "tag": "marble-unit-converter", "title": "Unit Converter", "description": "A glass ruler changes scale as the true canonical length converts across units."},
 {"slug": "marble-priority-weight", "tag": "marble-priority-weight", "title": "Priority Weight", "description": "A weighted glass rocker reflects native low, normal and high priority."},
 {"slug": "marble-status-socket", "tag": "marble-status-socket", "title": "Status Socket", "description": "A glass contact seats into the chosen status socket."},
-{"slug": "marble-icon-selector", "tag": "marble-icon-selector", "title": "Icon Selector", "description": "The selected glyph is etched onto an optical bead that rotates between choices."}
+{"slug": "marble-icon-selector", "tag": "marble-icon-selector", "title": "Icon Selector", "description": "The selected glyph is etched onto an optical bead that rotates between choices."},
+{"slug": "marble-badge-picker", "tag": "marble-badge-picker", "title": "Badge Picker", "description": "A glass stamp prints the actual selected badge on a local medallion."},
+{"slug": "marble-avatar-lens", "tag": "marble-avatar-lens", "title": "Avatar Lens", "description": "An optical lens flips between original SVG avatar choices."},
+{"slug": "marble-tag-tray", "tag": "marble-tag-tray", "title": "Tag Tray", "description": "Native multi-selection tags seat individual glass chips into a tray."}
 ];
