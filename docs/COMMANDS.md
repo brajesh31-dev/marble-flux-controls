@@ -88,3 +88,6 @@ Umbrella: `npm install @brajesh31-dev/marble-flux-controls`.
 | Frame Nudge | `npm install @brajesh31-dev/marble-frame-nudge` | `<marble-frame-nudge>` |
 | Cell Grid Size | `npm install @brajesh31-dev/marble-cell-grid-size` | `<marble-cell-grid-size>` |
 | Gap Caliper | `npm install @brajesh31-dev/marble-gap-caliper` | `<marble-gap-caliper>` |
+| Radius Cam | `npm install @brajesh31-dev/marble-radius-cam` | `<marble-radius-cam>` |
+| Text Scale | `npm install @brajesh31-dev/marble-text-scale` | `<marble-text-scale>` |
+| Line Spacing | `npm install @brajesh31-dev/marble-line-spacing` | `<marble-line-spacing>` |
