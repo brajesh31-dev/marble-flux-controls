@@ -202,7 +202,11 @@
     "./marble-chip-shift": "./controls/marble-chip-shift.js",
     "./marble-item-swap": "./controls/marble-item-swap.js",
     "./marble-slot-allocation": "./controls/marble-slot-allocation.js",
-    "./marble-capacity-counter": "./controls/marble-capacity-counter.js"
+    "./marble-capacity-counter": "./controls/marble-capacity-counter.js",
+    "./marble-add-record": "./controls/marble-add-record.js",
+    "./marble-remove-confirm": "./controls/marble-remove-confirm.js",
+    "./marble-undo-removal": "./controls/marble-undo-removal.js",
+    "./marble-rename-draft": "./controls/marble-rename-draft.js"
   },
   "files": [
     "controls",
