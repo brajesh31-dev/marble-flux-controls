@@ -206,7 +206,11 @@
     "./marble-add-record": "./controls/marble-add-record.js",
     "./marble-remove-confirm": "./controls/marble-remove-confirm.js",
     "./marble-undo-removal": "./controls/marble-undo-removal.js",
-    "./marble-rename-draft": "./controls/marble-rename-draft.js"
+    "./marble-rename-draft": "./controls/marble-rename-draft.js",
+    "./marble-draft-save": "./controls/marble-draft-save.js",
+    "./marble-draft-restore": "./controls/marble-draft-restore.js",
+    "./marble-editable-caption": "./controls/marble-editable-caption.js",
+    "./marble-record-search": "./controls/marble-record-search.js"
   },
   "files": [
     "controls",
