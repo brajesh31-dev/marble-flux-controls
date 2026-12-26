@@ -196,5 +196,9 @@ export const ITEMS=[
 {"slug": "marble-add-record", "tag": "marble-add-record", "title": "Add Record", "description": "A glass bead seats for each actual unique local record within bounded capacity."},
 {"slug": "marble-remove-confirm", "tag": "marble-remove-confirm", "title": "Remove Confirm", "description": "A glass token moves to a gate for explicit confirmation before local removal."},
 {"slug": "marble-undo-removal", "tag": "marble-undo-removal", "title": "Undo Removal", "description": "A glass token withdraws on local removal and is reinserted at its exact prior index on undo."},
-{"slug": "marble-rename-draft", "tag": "marble-rename-draft", "title": "Rename Draft", "description": "A glass indicator marks an unapplied name; the actual stored name changes only on apply."}
+{"slug": "marble-rename-draft", "tag": "marble-rename-draft", "title": "Rename Draft", "description": "A glass indicator marks an unapplied name; the actual stored name changes only on apply."},
+{"slug": "marble-draft-save", "tag": "marble-draft-save", "title": "Draft Save", "description": "A glass bead seats only when the local draft is explicitly committed to its snapshot."},
+{"slug": "marble-draft-restore", "tag": "marble-draft-restore", "title": "Draft Restore", "description": "A glass return rail restores the exact supplied local snapshot to the editable draft."},
+{"slug": "marble-editable-caption", "tag": "marble-editable-caption", "title": "Editable Caption", "description": "A live original scene shows real plain-text caption edits and hides empty captions."},
+{"slug": "marble-record-search", "tag": "marble-record-search", "title": "Record Search", "description": "An optical lens reacts to real local record filtering, without network access."}
 ];
