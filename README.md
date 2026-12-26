@@ -5,7 +5,7 @@
 - [Installation](docs/INSTALL.md) · [API](docs/API.md) · [Individual commands](docs/COMMANDS.md) · [Motion design](docs/CHOREOGRAPHY.md) · [Accessibility](docs/ACCESSIBILITY.md) · [Architecture](docs/ARCHITECTURE.md) · [Testing](docs/TESTING.md)
 
 ## Catalog
-108 of 217 planned controls. This number describes the source catalog, not release status.
+111 of 217 planned controls. This number describes the source catalog, not release status.
 
 | No. | Control | Function |
 |---:|---|---|
@@ -117,6 +117,9 @@
 | 106 | [Section Compass](demo.html?control=marble-section-compass) | The glass compass points to an actual selected local section link. |
 | 107 | [Page Dial](demo.html?control=marble-page-dial) | Enter a real page number or use a native slider to move the optical dial. |
 | 108 | [Step Trail](demo.html?control=marble-step-trail) | The glass trail shows true completed prerequisites and reversible ordered step state. |
+| 109 | [Carousel Rail](demo.html?control=marble-carousel-rail) | Three original illustrated slides move under real bounded carousel navigation. |
+| 110 | [Pager Gauge](demo.html?control=marble-pager-gauge) | Page size determines actual page count and visible record interval. |
+| 111 | [Filter Clear](demo.html?control=marble-filter-clear) | Clears true selected facets and restores the exact previous selection on Undo. |
 
 ## Use in any website
 Download a single module, load it with `type="module"`, and use its custom element inside your real form. MIT · Brajesh Kumar.
