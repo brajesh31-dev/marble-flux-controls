@@ -5,7 +5,7 @@
 - [Installation](docs/INSTALL.md) · [API](docs/API.md) · [Individual commands](docs/COMMANDS.md) · [Motion design](docs/CHOREOGRAPHY.md) · [Accessibility](docs/ACCESSIBILITY.md) · [Architecture](docs/ARCHITECTURE.md) · [Testing](docs/TESTING.md)
 
 ## Catalog
-69 of 217 planned controls. This number describes the source catalog, not release status.
+72 of 217 planned controls. This number describes the source catalog, not release status.
 
 | No. | Control | Function |
 |---:|---|---|
@@ -78,6 +78,9 @@
 | 67 | [Distance Counter](demo.html?control=marble-distance-counter) | Glass odometer drums roll with real canonical meter increments and reversible distance steps. |
 | 68 | [Quantity Cylinder](demo.html?control=marble-quantity-cylinder) | A glass magazine fills exactly one sphere per selected integer quantity. |
 | 69 | [Volume Resonator](demo.html?control=marble-volume-resonator) | Optical rings follow real media volume without starting audio playback. |
+| 70 | [Speed Scale](demo.html?control=marble-speed-scale) | The calibrated needle follows canonical km/h and calculates true mph. |
+| 71 | [Temperature Column](demo.html?control=marble-temperature-column) | A glass column rises with Celsius setting and converts to Fahrenheit. |
+| 72 | [Percent Tube](demo.html?control=marble-percent-tube) | A real percent range drives a fluid meniscus from empty to full. |
 
 ## Use in any website
 Download a single module, load it with `type="module"`, and use its custom element inside your real form. MIT · Brajesh Kumar.
