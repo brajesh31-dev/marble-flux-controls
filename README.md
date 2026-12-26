@@ -5,7 +5,7 @@
 - [Installation](docs/INSTALL.md) · [API](docs/API.md) · [Individual commands](docs/COMMANDS.md) · [Motion design](docs/CHOREOGRAPHY.md) · [Accessibility](docs/ACCESSIBILITY.md) · [Architecture](docs/ARCHITECTURE.md) · [Testing](docs/TESTING.md)
 
 ## Catalog
-60 of 217 planned controls. This number describes the source catalog, not release status.
+63 of 217 planned controls. This number describes the source catalog, not release status.
 
 | No. | Control | Function |
 |---:|---|---|
@@ -69,6 +69,9 @@
 | 58 | [Two-Axis Tilt Pad](demo.html?control=marble-two-axis-tilt-pad) | Drag a glass sphere across a calibrated plane or adjust signed X/Y values with native sliders. |
 | 59 | [Hue Refraction](demo.html?control=marble-hue-refraction) | The optical dial selects actual hue degrees through a pointer gesture or native keys. |
 | 60 | [Saturation Depth](demo.html?control=marble-saturation-depth) | The vertical glass bead changes actual HSL saturation as it travels. |
+| 61 | [Lightness Iris](demo.html?control=marble-lightness-iris) | An optical iris expands with real HSL lightness from black to white. |
+| 62 | [Opacity Lens](demo.html?control=marble-opacity-lens) | A real alpha value changes glass transparency over a checkerboard. |
+| 63 | [Contrast Gauge](demo.html?control=marble-contrast-gauge) | Native color inputs calculate the WCAG relative-luminance contrast and move a glass indicator. |
 
 ## Use in any website
 Download a single module, load it with `type="module"`, and use its custom element inside your real form. MIT · Brajesh Kumar.
