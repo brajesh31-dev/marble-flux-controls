@@ -143,5 +143,8 @@ export const ITEMS=[
 {"slug": "marble-trim-out", "tag": "marble-trim-out", "title": "Trim Out", "description": "The right glass jaw marks an actual bounded exclusive end after the start."},
 {"slug": "marble-frame-stepper", "tag": "marble-frame-stepper", "title": "Frame Stepper", "description": "A glass film frame moves through exact bounded frame indices and frame-time conversion."},
 {"slug": "marble-play-pause-lens", "tag": "marble-play-pause-lens", "title": "Play Pause Lens", "description": "A real local illustrated animation runs at monotonic frame timing and freezes on pause."},
-{"slug": "marble-loop-toggle", "tag": "marble-loop-toggle", "title": "Loop Toggle", "description": "A glass repeat switch sets actual local state and an optional supplied media loop property."}
+{"slug": "marble-loop-toggle", "tag": "marble-loop-toggle", "title": "Loop Toggle", "description": "A glass repeat switch sets actual local state and an optional supplied media loop property."},
+{"slug": "marble-direction-reverse", "tag": "marble-direction-reverse", "title": "Direction Reverse", "description": "Reverse the actual signed direction and step the glass frame in either direction."},
+{"slug": "marble-timeline-lens", "tag": "marble-timeline-lens", "title": "Timeline Lens", "description": "A glass timeline lens maps actual seconds to frame numbers with a bounded scrubber."},
+{"slug": "marble-subtitle-shutter", "tag": "marble-subtitle-shutter", "title": "Subtitle Shutter", "description": "A glass shutter reveals or restores actual caller-supplied captions."}
 ];
