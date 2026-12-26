@@ -75,7 +75,10 @@
     "./marble-contrast-gauge": "./controls/marble-contrast-gauge.js",
     "./marble-optical-zoom": "./controls/marble-optical-zoom.js",
     "./marble-angle-detent": "./controls/marble-angle-detent.js",
-    "./marble-coordinate-grid": "./controls/marble-coordinate-grid.js"
+    "./marble-coordinate-grid": "./controls/marble-coordinate-grid.js",
+    "./marble-distance-counter": "./controls/marble-distance-counter.js",
+    "./marble-quantity-cylinder": "./controls/marble-quantity-cylinder.js",
+    "./marble-volume-resonator": "./controls/marble-volume-resonator.js"
   },
   "files": [
     "controls",
