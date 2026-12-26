@@ -55,3 +55,6 @@ Umbrella: `npm install @brajesh31-dev/marble-flux-controls`.
 | Locale Ring | `npm install @brajesh31-dev/marble-locale-ring` | `<marble-locale-ring>` |
 | Currency Formatter | `npm install @brajesh31-dev/marble-currency-formatter` | `<marble-currency-formatter>` |
 | Unit Converter | `npm install @brajesh31-dev/marble-unit-converter` | `<marble-unit-converter>` |
+| Priority Weight | `npm install @brajesh31-dev/marble-priority-weight` | `<marble-priority-weight>` |
+| Status Socket | `npm install @brajesh31-dev/marble-status-socket` | `<marble-status-socket>` |
+| Icon Selector | `npm install @brajesh31-dev/marble-icon-selector` | `<marble-icon-selector>` |
