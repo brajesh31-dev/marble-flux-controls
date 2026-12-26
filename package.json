@@ -210,7 +210,11 @@
     "./marble-draft-save": "./controls/marble-draft-save.js",
     "./marble-draft-restore": "./controls/marble-draft-restore.js",
     "./marble-editable-caption": "./controls/marble-editable-caption.js",
-    "./marble-record-search": "./controls/marble-record-search.js"
+    "./marble-record-search": "./controls/marble-record-search.js",
+    "./marble-stable-sort": "./controls/marble-stable-sort.js",
+    "./marble-category-filter": "./controls/marble-category-filter.js",
+    "./marble-record-bookmark": "./controls/marble-record-bookmark.js",
+    "./marble-notice-dismiss": "./controls/marble-notice-dismiss.js"
   },
   "files": [
     "controls",
