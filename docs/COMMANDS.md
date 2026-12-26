@@ -127,3 +127,6 @@ Umbrella: `npm install @brajesh31-dev/marble-flux-controls`.
 | Overflow Cluster | `npm install @brajesh31-dev/marble-overflow-cluster` | `<marble-overflow-cluster>` |
 | Count Down | `npm install @brajesh31-dev/marble-count-down` | `<marble-count-down>` |
 | Stopwatch Ring | `npm install @brajesh31-dev/marble-stopwatch-ring` | `<marble-stopwatch-ring>` |
+| Split Marker | `npm install @brajesh31-dev/marble-split-marker` | `<marble-split-marker>` |
+| Lap Socket | `npm install @brajesh31-dev/marble-lap-socket` | `<marble-lap-socket>` |
+| Progress Column | `npm install @brajesh31-dev/marble-progress-column` | `<marble-progress-column>` |
