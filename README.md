@@ -5,7 +5,7 @@
 - [Installation](docs/INSTALL.md) · [API](docs/API.md) · [Individual commands](docs/COMMANDS.md) · [Motion design](docs/CHOREOGRAPHY.md) · [Accessibility](docs/ACCESSIBILITY.md) · [Architecture](docs/ARCHITECTURE.md) · [Testing](docs/TESTING.md)
 
 ## Catalog
-39 of 217 planned controls. This number describes the source catalog, not release status.
+42 of 217 planned controls. This number describes the source catalog, not release status.
 
 | No. | Control | Function |
 |---:|---|---|
@@ -48,6 +48,9 @@
 | 37 | [Select All Tray](demo.html?control=marble-select-all-tray) | A master native checkbox reflects mixed or complete selection of actual glass beads. |
 | 38 | [Mixed State Clutch](demo.html?control=marble-mixed-state-clutch) | A glass clutch cycles real native unchecked, indeterminate and checked states. |
 | 39 | [Token Radio](demo.html?control=marble-token-radio) | Caller-supplied token records are selectable through genuine single-selection native radios. |
+| 40 | [Color Lens Choice](demo.html?control=marble-color-lens-choice) | Actual native hex selection refracts the original glass lens with the chosen color. |
+| 41 | [Theme Disc](demo.html?control=marble-theme-disc) | A glass disc and real palette sample follow light, dark or system auto preference. |
+| 42 | [Typeface Sample](demo.html?control=marble-typeface-sample) | A glass magnifier travels across text as its actual system typeface changes. |
 
 ## Use in any website
 Download a single module, load it with `type="module"`, and use its custom element inside your real form. MIT · Brajesh Kumar.
