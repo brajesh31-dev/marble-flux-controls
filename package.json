@@ -222,7 +222,11 @@
     "./marble-review-revoke": "./controls/marble-review-revoke.js",
     "./marble-action-history": "./controls/marble-action-history.js",
     "./marble-selection-count": "./controls/marble-selection-count.js",
-    "./marble-preference-group": "./controls/marble-preference-group.js"
+    "./marble-preference-group": "./controls/marble-preference-group.js",
+    "./marble-snapshot-store": "./controls/marble-snapshot-store.js",
+    "./marble-value-restore": "./controls/marble-value-restore.js",
+    "./marble-review-summary": "./controls/marble-review-summary.js",
+    "./marble-final-review": "./controls/marble-final-review.js"
   },
   "files": [
     "controls",
